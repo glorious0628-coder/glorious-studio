@@ -3,91 +3,201 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>A Good Home: Shelter Desk — Free 5-Day Demo</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232a2623'/%3E%3Cpath d='M16 32L32 18l16 14v16H37V37H27v11H16z' fill='%23f6efe2'/%3E%3Ccircle cx='32' cy='29' r='3.5' fill='%23b8844c'/%3E%3C/svg%3E" />
-  <meta name="description" content="Municipal shelter adoption desk. Cross-check applications, weigh city quotas against living dogs, and live with the letters that come back." />
+  <title>A Good Home: Shelter Desk — Play Free Online</title>
+  <link rel="canonical" href="https://glorious.ai.kr/" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232a2623'/%3E%3Cpath d='M16 32L32 18l16 14v16H37V37H27v11H16z' fill='%23f6efe2'/%3E%3Ccircle cx='32' cy='29' r='3.5' fill='%23b8844c'/%3E%3C/svg%3E" />
+  <meta name="description" content="Play A Good Home: Shelter Desk free in your browser. Run a municipal animal shelter adoption desk across 15 days — cross-check leases, call landlords, meet the dogs, and live with the letters that come back." />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="A Good Home: Shelter Desk — Free 5-Day Demo" />
-  <meta property="og:image" content="https://glorious.ai.kr/og.png" />
   <meta property="og:url" content="https://glorious.ai.kr/" />
-  <meta property="og:description" content="Municipal shelter adoption desk game. Cross-check applications, weigh city quotas against living dogs, and live with the letters that come back." />
+  <meta property="og:title" content="A Good Home: Shelter Desk" />
+  <meta property="og:description" content="Twelve kennels. Fifteen days behind the shelter glass. Read the papers, call the landlord, and decide who takes a dog home." />
+  <meta property="og:image" content="https://glorious.ai.kr/og.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="A Good Home: Shelter Desk" />
+  <meta name="twitter:description" content="Narrative shelter adoption desk game playable free in your browser." />
+  <meta name="twitter:image" content="https://glorious.ai.kr/og.png" />
+  <!-- Google AdSense: paste your <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXX" crossorigin="anonymous"></script> tag here -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoGame",
+    "name": "A Good Home: Shelter Desk",
+    "url": "https://glorious.ai.kr/",
+    "image": "https://glorious.ai.kr/og.png",
+    "description": "A 15-day narrative municipal animal shelter adoption desk game playable in web browsers. Cross-check applications, leases, consent forms, and pet registries to decide which homes dogs go to.",
+    "genre": ["Simulation", "Narrative", "Indie"],
+    "playMode": "SinglePlayer",
+    "applicationCategory": "Game",
+    "operatingSystem": "Web Browser (Desktop & Mobile)",
+    "inLanguage": "en",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock"
+    }
+  }
+  </script>
   <style>
     :root {
-      --bg: #1d1b19;
+      --bg-dark: #1c1815;
+      --bg-wood: #2a221c;
       --paper: #f6efe2;
-      --paper-muted: #c9beac;
+      --paper-card: #fbf7ef;
+      --paper-line: #d7ccb8;
+      --ink: #34312c;
+      --ink-soft: #665e53;
       --accent: #b8844c;
-      --track: rgba(246, 239, 226, 0.14);
+      --accent-dark: #8c6030;
+      --green: #355e44;
+      --red: #a84b3e;
+      --track: rgba(246, 239, 226, 0.16);
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    html, body {
-      width: 100%;
-      height: 100%;
-      overflow: hidden;
-      background: var(--bg);
-      color: var(--paper);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", sans-serif;
-      user-select: none;
-      -webkit-user-select: none;
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--paper);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", sans-serif;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
     }
-    #stage {
-      position: fixed;
+    a { color: var(--green); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* Top Bar */
+    .site-header {
+      background: var(--bg-dark);
+      border-bottom: 2px solid rgba(184, 132, 76, 0.45);
+      color: var(--paper);
+      position: sticky;
       top: 0;
-      left: 0;
-      width: 100vw;
-      height: 100vh;
-      margin: 0;
-      padding: 0;
-      overflow: hidden;
+      z-index: 30;
+    }
+    .header-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 12px 20px;
       display: flex;
       align-items: center;
-      justify-content: center;
-      background: radial-gradient(circle at 50% 42%, #2a2623 0%, #171513 100%);
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      color: var(--paper);
+      text-decoration: none;
+    }
+    .brand:hover { text-decoration: none; }
+    .brand-title {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+    }
+    .brand-sub {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: #e4cca0;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      flex-wrap: wrap;
+      font-size: 14px;
+    }
+    .nav-links a {
+      color: #dfd3be;
+      font-weight: 500;
+    }
+    .nav-links a:hover { color: #fff7e8; }
+    .nav-cta {
+      padding: 6px 14px;
+      border-radius: 6px;
+      background: var(--green);
+      border: 1px solid #d4a85d;
+      color: #fbf6ea !important;
+      font-weight: 600;
+    }
+    .nav-cta:hover {
+      background: #407052;
+      text-decoration: none;
+    }
+
+    /* Game Theater Stage */
+    .theater {
+      background: radial-gradient(circle at 50% 35%, #2d2620 0%, #171412 100%);
+      padding: 18px 16px 24px;
+      border-bottom: 3px solid #6e543a;
+    }
+    .stage-wrap {
+      max-width: 1280px;
+      margin: 0 auto;
+    }
+    .stage-frame {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      max-height: calc(100vh - 118px);
+      margin: 0 auto;
+      background: #e6dfd3;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 18px 52px rgba(0, 0, 0, 0.55);
+      border: 1px solid rgba(212, 168, 93, 0.28);
     }
     #unity-canvas {
       display: block;
-      width: min(100vw, calc(100vh * 16 / 9));
-      height: min(100vh, calc(100vw * 9 / 16));
-      max-width: 100vw;
-      max-height: 100vh;
+      width: 100%;
+      height: 100%;
       background: #e6dfd3;
-      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.55);
       outline: none;
+      user-select: none;
+      -webkit-user-select: none;
     }
     #loader {
-      position: fixed;
+      position: absolute;
       inset: 0;
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      gap: 16px;
+      gap: 14px;
       background: radial-gradient(circle at 50% 40%, #2d2925 0%, #181614 100%);
       transition: opacity 0.35s ease;
       z-index: 10;
+      color: var(--paper);
+      padding: 20px;
+      text-align: center;
     }
     #loader.hidden {
       opacity: 0;
       pointer-events: none;
     }
-    .title {
-      font-size: clamp(28px, 4vw, 44px);
-      font-weight: 600;
+    .loader-title {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(26px, 3.6vw, 42px);
+      font-weight: 700;
       letter-spacing: 0.02em;
-      color: var(--paper);
     }
-    .subtitle {
-      font-size: clamp(13px, 1.4vw, 16px);
-      color: var(--paper-muted);
-      letter-spacing: 0.04em;
+    .loader-sub {
+      font-size: clamp(12px, 1.3vw, 15px);
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #e4cca0;
     }
     .bar-wrap {
-      width: min(360px, 76vw);
+      width: min(360px, 76%);
       height: 8px;
       border-radius: 99px;
       background: var(--track);
       overflow: hidden;
-      margin-top: 8px;
+      margin-top: 6px;
     }
     .bar-fill {
       width: 0%;
@@ -98,52 +208,23 @@
     }
     .pct {
       font-size: 13px;
-      color: var(--paper-muted);
+      color: #c9beac;
       font-variant-numeric: tabular-nums;
     }
     #error-box {
       display: none;
       max-width: 480px;
-      padding: 14px 18px;
+      padding: 12px 16px;
       border-radius: 8px;
-      background: rgba(154, 72, 62, 0.24);
-      border: 1px solid rgba(214, 126, 114, 0.45);
+      background: rgba(154, 72, 62, 0.28);
+      border: 1px solid rgba(214, 126, 114, 0.5);
       color: #f8e5e2;
       font-size: 14px;
       line-height: 1.5;
-      text-align: center;
-    }
-    #fs-btn {
-      position: fixed;
-      left: 8px;
-      bottom: 8px;
-      z-index: 5;
-      width: 30px;
-      height: 30px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      border-radius: 6px;
-      border: 1px solid rgba(246, 239, 226, 0.18);
-      background: rgba(24, 22, 20, 0.45);
-      color: rgba(246, 239, 226, 0.75);
-      font-size: 14px;
-      line-height: 1;
-      cursor: pointer;
-      opacity: 0.28;
-      transition: opacity 0.2s ease, background 0.2s ease;
-    }
-    #fs-btn:hover {
-      opacity: 1;
-      background: rgba(24, 22, 20, 0.85);
     }
     #mood-video-wrap {
-      position: fixed;
-      left: 50%;
-      top: 50%;
-      transform: translate(-50%, -50%);
-      width: min(100vw, calc(100vh * 16 / 9));
-      height: min(100vh, calc(100vw * 9 / 16));
+      position: absolute;
+      inset: 0;
       z-index: 8;
       background: #171513;
       opacity: 0;
@@ -156,12 +237,7 @@
       pointer-events: auto;
       cursor: pointer;
     }
-    #mood-video {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-    }
+    #mood-video { width: 100%; height: 100%; object-fit: cover; display: block; }
     #mood-video-vignette {
       position: absolute;
       inset: 0;
@@ -173,8 +249,7 @@
       left: 3.5%;
       bottom: 4.5%;
       color: #f6efe2;
-      font-size: clamp(14px, 1.5vw, 22px);
-      letter-spacing: 0.03em;
+      font-size: clamp(14px, 1.5vw, 20px);
       text-shadow: 0 2px 10px rgba(0, 0, 0, 0.72);
       pointer-events: none;
     }
@@ -187,30 +262,363 @@
       border: 1px solid rgba(246, 239, 226, 0.28);
       background: rgba(24, 22, 20, 0.55);
       color: rgba(246, 239, 226, 0.88);
-      font-size: clamp(11px, 1vw, 13px);
-      letter-spacing: 0.02em;
+      font-size: 12px;
       pointer-events: none;
     }
+    .stage-bar {
+      max-width: 1280px;
+      margin: 12px auto 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      color: #d7cab5;
+      font-size: 13px;
+    }
+    .stage-meta {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    .pill {
+      padding: 3px 10px;
+      border-radius: 99px;
+      background: rgba(246, 239, 226, 0.08);
+      border: 1px solid rgba(212, 168, 93, 0.25);
+      color: #e9dcc6;
+      font-size: 12px;
+    }
+    .stage-actions {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+    .btn-fs {
+      padding: 6px 14px;
+      border-radius: 6px;
+      border: 1px solid rgba(212, 168, 93, 0.45);
+      background: #352a21;
+      color: #fbf4e6;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .btn-fs:hover { background: #4a3a2d; }
+
+    /* Editorial Article Content */
+    .content {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 48px 20px 64px;
+    }
+    .hero-blurb {
+      background: var(--paper-card);
+      border: 1px solid var(--paper-line);
+      border-left: 5px solid var(--accent);
+      border-radius: 8px;
+      padding: 28px 30px;
+      margin-bottom: 40px;
+      box-shadow: 0 4px 16px rgba(52, 49, 44, 0.06);
+    }
+    .hero-blurb h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(26px, 3.2vw, 36px);
+      color: var(--ink);
+      margin-bottom: 12px;
+      line-height: 1.25;
+    }
+    .hero-blurb p {
+      font-size: 16px;
+      color: var(--ink);
+      margin-bottom: 12px;
+    }
+    .hero-blurb p:last-child { margin-bottom: 0; }
+
+    section { margin-bottom: 48px; }
+    h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 26px;
+      color: var(--ink);
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--paper-line);
+      margin-bottom: 20px;
+    }
+    h3 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 18px;
+      color: var(--ink);
+      margin-bottom: 8px;
+    }
+    p { margin-bottom: 14px; color: var(--ink); }
+
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: var(--paper-card);
+      border: 1px solid var(--paper-line);
+      border-radius: 8px;
+      padding: 20px 22px;
+      box-shadow: 0 2px 10px rgba(52, 49, 44, 0.04);
+    }
+    .card-tag {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent-dark);
+      margin-bottom: 6px;
+    }
+    .card p { font-size: 14.5px; color: var(--ink-soft); margin-bottom: 0; }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+    }
+    .info-box {
+      background: var(--paper-card);
+      border: 1px solid var(--paper-line);
+      border-radius: 8px;
+      padding: 22px 24px;
+    }
+    .info-box ul {
+      padding-left: 20px;
+      color: var(--ink);
+      font-size: 15px;
+    }
+    .info-box li { margin-bottom: 8px; }
+
+    .faq-item {
+      background: var(--paper-card);
+      border: 1px solid var(--paper-line);
+      border-radius: 8px;
+      padding: 18px 22px;
+      margin-bottom: 12px;
+    }
+    .faq-item p { margin-bottom: 0; color: var(--ink-soft); font-size: 15px; }
+
+    .support-banner {
+      background: linear-gradient(135deg, #2d3d32 0%, #24201c 100%);
+      color: #fbf6ea;
+      border-radius: 10px;
+      padding: 28px 30px;
+      border: 1px solid rgba(212, 168, 93, 0.45);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .support-banner h3 { color: #fbf6ea; font-size: 22px; margin-bottom: 6px; }
+    .support-banner p { color: #dfd4c2; margin-bottom: 0; font-size: 15px; max-width: 640px; }
+    .support-btn {
+      display: inline-block;
+      padding: 12px 22px;
+      border-radius: 8px;
+      background: #c88e42;
+      color: #1f1914 !important;
+      font-weight: 700;
+      font-size: 15px;
+      white-space: nowrap;
+    }
+    .support-btn:hover { background: #dca152; text-decoration: none; }
+
+    /* Footer */
+    .site-footer {
+      background: var(--bg-dark);
+      color: #c7bba6;
+      border-top: 2px solid rgba(184, 132, 76, 0.35);
+      padding: 28px 20px;
+      font-size: 14px;
+    }
+    .footer-inner {
+      max-width: 1040px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .footer-links {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .footer-links a { color: #e4d6be; }
   </style>
 </head>
 <body>
-  <div id="stage">
-    <canvas id="unity-canvas" width="1920" height="1080" tabindex="-1"></canvas>
-  </div>
-  <div id="mood-video-wrap" aria-hidden="true">
-    <video id="mood-video" muted playsinline preload="none"></video>
-    <div id="mood-video-vignette"></div>
-    <div id="mood-video-caption"></div>
-    <div id="mood-video-skip">Click / Space to skip</div>
-  </div>
-  <div id="loader">
-    <div class="title">A Good Home</div>
-    <div class="subtitle">Shelter Desk &middot; Free 5-Day Demo</div>
-    <div class="bar-wrap"><div class="bar-fill" id="bar-fill"></div></div>
-    <div class="pct" id="pct">Loading 0%</div>
-    <div id="error-box"></div>
-  </div>
-  <button id="fs-btn" type="button" title="Toggle fullscreen" aria-label="Fullscreen">&#x26F6;</button>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/">
+        <span class="brand-title">A Good Home</span>
+        <span class="brand-sub">Shelter Desk</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#play">Play</a>
+        <a href="#how-to-play">How to Play</a>
+        <a href="#guide">Desk Guide</a>
+        <a href="#faq">FAQ</a>
+        <a href="/about.html">About</a>
+        <a href="/privacy.html">Privacy</a>
+        <a class="nav-cta" href="https://glorious0628-coder.itch.io/a-good-home-shelter-desk" target="_blank" rel="noopener">Support on itch.io</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="theater" id="play">
+      <div class="stage-wrap">
+        <div class="stage-frame">
+          <canvas id="unity-canvas" width="1920" height="1080" tabindex="-1"></canvas>
+          <div id="mood-video-wrap" aria-hidden="true">
+            <video id="mood-video" muted playsinline preload="none"></video>
+            <div id="mood-video-vignette"></div>
+            <div id="mood-video-caption"></div>
+            <div id="mood-video-skip">Click / Space to skip</div>
+          </div>
+          <div id="loader">
+            <div class="loader-title">A Good Home</div>
+            <div class="loader-sub">Shelter Desk</div>
+            <div class="bar-wrap"><div class="bar-fill" id="bar-fill"></div></div>
+            <div class="pct" id="pct">Loading 0%</div>
+            <div id="error-box"></div>
+          </div>
+        </div>
+        <div class="stage-bar">
+          <div class="stage-meta">
+            <span class="pill">Full 15-Day Release</span>
+            <span class="pill">Mouse &amp; Touch Supported</span>
+            <span>Auto-saves each morning in your browser</span>
+          </div>
+          <div class="stage-actions">
+            <button id="fs-btn" class="btn-fs" type="button" title="Toggle fullscreen">Fullscreen</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <article class="content">
+      <div class="hero-blurb">
+        <h1>A Good Home: Shelter Desk</h1>
+        <p><strong>Twelve kennels. A city van dropping off two more strays every morning. And a stack of leases on your desk.</strong></p>
+        <p>You work behind the adoption window at a small municipal animal shelter. Before opening the shutter each morning, you walk the cages, greet the dogs, and check how many days each one has left before the dawn list. Every afternoon, visitors step up to the glass asking to take one home — and almost every folder hides a catch you can only uncover by reading carefully, calling the landlord, and watching how the dog reacts at the counter.</p>
+      </div>
+
+      <section id="how-to-play">
+        <h2>How to Work the Shelter Desk</h2>
+        <p>Each day moves through four grounded phases: the <strong>Morning Board</strong> (where you check new city rules, kennel countdowns, and say hello to the dogs), the <strong>Adoption Desk</strong> (where you interview visitors and stamp verdicts), the <strong>Day Result</strong>, and your <strong>Evening Table</strong> at home (where incoming letters, the evening radio, and family bills wait).</p>
+        <div class="card-grid">
+          <div class="card">
+            <div class="card-tag">Step 1 · Paperwork</div>
+            <h3>Cross-Check Every Line</h3>
+            <p>Compare the adoption application against the lease front, <strong>back-page special terms</strong>, ID card, household consent signatures, and municipal pet registry. Press <strong>Cross-check</strong> (or right-click / <code>C</code>) and click any two conflicting lines to question the applicant directly.</p>
+          </div>
+          <div class="card">
+            <div class="card-tag">Step 2 · Observation</div>
+            <h3>Bring the Dog to the Window</h3>
+            <p>Click <strong>Bring Dog</strong> to call the requested dog onto the counter mat before stamping. Dogs notice what forms omit: a steady pair of hands, an unfamiliar coat scent, or an impatient step back from the glass.</p>
+          </div>
+          <div class="card">
+            <div class="card-tag">Step 3 · Verification</div>
+            <h3>Use the Wall Phone</h3>
+            <p>Your focus is limited each interview, so spend calls wisely. Dial the <strong>Landlord</strong>, <strong>Work / local</strong> contact, <strong>Guarantor</strong>, or <strong>City / vet</strong> desk to verify exceptions, past pets, and neighborhood complaints.</p>
+          </div>
+          <div class="card">
+            <div class="card-tag">Step 4 · Judgment</div>
+            <h3>Approve, Reject, or Foster</h3>
+            <p>Click or drag the wooden <strong>Approve</strong> and <strong>Reject</strong> stamps onto the application. When a decent home is one sheet short, use your limited <strong>3-Day Foster</strong> pass to waive paperwork warnings and pull a dog off the list.</p>
+          </div>
+          <div class="card">
+            <div class="card-tag">Step 5 · Matchmaking</div>
+            <h3>Offer Another Dog</h3>
+            <p>If an applicant's apartment weight cap or staircase makes their first choice a bad match, click <strong>Offer another</strong> to propose a better-fitting dog from the kennels — especially older dogs running out of days.</p>
+          </div>
+          <div class="card">
+            <div class="card-tag">Step 6 · Consequences</div>
+            <h3>Emergency Reports &amp; Letters</h3>
+            <p>Reserve the red <strong>Report</strong> switch strictly for active crimes such as unlicensed breeders, bribery envelopes, or forged IDs. Days later, letters and polaroids arrive at your table showing how each dog fared.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="guide">
+        <h2>Controls, Progression &amp; Design Notes</h2>
+        <div class="two-col">
+          <div class="info-box">
+            <h3>Controls &amp; Shortcuts</h3>
+            <ul>
+              <li><strong>Left-Click / Tap</strong>: Flip lease pages, drag papers, click stamps, pick kennel rows, and unseal letters.</li>
+              <li><strong>Right-Click or <code>C</code></strong>: Toggle <strong>Cross-check</strong> mode on or off at any time while interviewing.</li>
+              <li><strong><code>Esc</code></strong>: Close the Rulebook or exit Cross-check mode.</li>
+              <li><strong><code>Space</code> / <code>Enter</code></strong>: Advance prologue beats and move to the next guest after stamping.</li>
+              <li><strong>Mouse Wheel</strong>: Scroll the steno pad log (even while Cross-check mode is active) and long registry lists.</li>
+              <li><strong>Sound Toggle</strong>: Use the top-right <code>Sound On / Muted</code> button at any screen.</li>
+            </ul>
+          </div>
+          <div class="info-box">
+            <h3>What Is Inside the 15-Day Campaign</h3>
+            <ul>
+              <li><strong>15 escalating days</strong> across winter turning to early spring, with 3 City Hall shelter evaluations (Days 5, 10, and 15).</li>
+              <li><strong>30+ individual dogs</strong> with distinct ages, weights, temperaments, and hold-period countdowns.</li>
+              <li><strong>60+ visitors</strong> spanning ordinary neighbors, returning applicants, nervous first-timers, and unlawful breeders.</li>
+              <li><strong>Home visits &amp; guarantor forms</strong> introduced in later weeks as municipal oversight tightens.</li>
+              <li><strong>Household ledger</strong>: balance base pay, adoption bonuses, and warning slip fines against groceries and Mom's pharmacy bills.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-item">
+          <h3>How long does a full playthrough take?</h3>
+          <p>A complete 15-day run typically takes 2 to 3 hours depending on how thoroughly you cross-check paperwork, interview visitors, and inspect morning kennels. The game auto-saves every morning so you can close the tab and resume later.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Where is my save progress stored?</h3>
+          <p>Your morning saves and audio preferences are stored locally in your browser's IndexedDB/Web Storage on this device. Nothing is uploaded to external servers. Using the "Choose a Day" option on the title screen lets you replay from any previously reached morning.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Is there spoken voice acting?</h3>
+          <p>No. The game intentionally uses an atmospheric non-verbal soundscape — warm room ambience, tactile rubber-stamp thuds, paper rustles, wall-phone rings, kennel collar chimes, and soft rhythmic speech ticks — so you can read every dialogue bubble at your own pace.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Does it work on mobile phones and tablets?</h3>
+          <p>Yes. The interface scales to 16:9 across desktop and mobile screens and supports touch tapping, stamp clicks, and fullscreen mode. On phones, rotating to landscape mode gives the clearest view of all desk documents.</p>
+        </div>
+      </section>
+
+      <section>
+        <div class="support-banner">
+          <div>
+            <h3>Enjoyed Your Shift Behind the Glass?</h3>
+            <p>A Good Home: Shelter Desk is free to play right here in your browser. If a dog's story stayed with you, you can leave a comment, rate the game, or send an optional tip on itch.io.</p>
+          </div>
+          <a class="support-btn" href="https://glorious0628-coder.itch.io/a-good-home-shelter-desk" target="_blank" rel="noopener">Visit itch.io Page</a>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>&copy; 2026 A Good Home: Shelter Desk &middot; glorious.ai.kr</div>
+      <div class="footer-links">
+        <a href="/">Play Game</a>
+        <a href="/about.html">About &amp; Contact</a>
+        <a href="/privacy.html">Privacy Policy</a>
+        <a href="https://glorious0628-coder.itch.io/a-good-home-shelter-desk" target="_blank" rel="noopener">itch.io</a>
+      </div>
+    </div>
+  </footer>
 
   <script>
     // Track WebAudio AudioContexts created by Unity WebGL and resume them on any user gesture.
@@ -250,6 +658,11 @@
     const moodVideo = document.getElementById("mood-video");
     const moodCaption = document.getElementById("mood-video-caption");
 
+    // Prevent wheel inside canvas from scrolling the outer article page while playing.
+    canvas.addEventListener("wheel", function(ev) {
+      ev.preventDefault();
+    }, { passive: false });
+
     const availableClips = new Set();
     const playedClips = new Set();
     fetch("videos/manifest.json", { cache: "no-cache" })
@@ -273,7 +686,6 @@
         }
       }, 430);
     }
-
     moodWrap.addEventListener("click", stopMoodVideo);
     moodVideo.addEventListener("ended", stopMoodVideo);
     moodVideo.addEventListener("error", stopMoodVideo);
@@ -294,99 +706,32 @@
         moodWrap.classList.add("active");
         moodWrap.setAttribute("aria-hidden", "false");
         const p = moodVideo.play();
-        if (p && typeof p.catch === "function") {
-          p.catch(stopMoodVideo);
-        }
+        if (p && typeof p.catch === "function") p.catch(stopMoodVideo);
       },
       stop: stopMoodVideo
     };
 
-    // YouTube Playables SDK bridge (safe no-op fallback when running locally or on itch.io).
-    (function() {
-      const yt = (typeof window.ytgame !== "undefined" && window.ytgame) ? window.ytgame : null;
-      let firstSent = false;
-      let readySent = false;
-      let cloudCache = "";
-      let saveTimer = null;
-
-      window.GoodHomeYT = {
-        inPlayables: !!(yt && yt.IN_PLAYABLES_ENV),
-        firstFrameReady: function() {
-          if (firstSent) return;
-          firstSent = true;
-          try { if (yt && yt.game && yt.game.firstFrameReady) yt.game.firstFrameReady(); } catch (_) {}
-        },
-        gameReady: function() {
-          this.firstFrameReady();
-          if (readySent) return;
-          readySent = true;
-          try { if (yt && yt.game && yt.game.gameReady) yt.game.gameReady(); } catch (_) {}
-        },
-        isAudioEnabled: function() {
-          try { if (this.inPlayables && yt && yt.system && yt.system.isAudioEnabled) return !!yt.system.isAudioEnabled(); } catch (_) {}
-          return true;
-        },
-        getCloudData: function() {
-          return cloudCache || "";
-        },
-        saveData: function(str) {
-          cloudCache = String(str || "");
-          if (!yt || !yt.game || !yt.game.saveData) return;
-          if (saveTimer) clearTimeout(saveTimer);
-          saveTimer = setTimeout(function() {
-            try { yt.game.saveData(cloudCache).catch(function() {}); } catch (_) {}
-          }, 300);
-        },
-        preloadCloud: function() {
-          if (!yt || !yt.game || !yt.game.loadData) return Promise.resolve();
-          return new Promise(function(resolve) {
-            const done = setTimeout(resolve, 1500);
-            try {
-              yt.game.loadData().then(function(data) {
-                if (typeof data === "string" && data.length > 0) cloudCache = data;
-                clearTimeout(done);
-                resolve();
-              }).catch(function() { clearTimeout(done); resolve(); });
-            } catch (_) { clearTimeout(done); resolve(); }
-          });
-        },
-        bindInstance: function(unityInstance) {
-          if (!this.inPlayables || !yt || !yt.system) return;
-          try {
-            if (yt.system.onAudioEnabledChange) {
-              yt.system.onAudioEnabledChange(function(enabled) {
-                try { unityInstance.SendMessage("Main", "OnYTAudioEnabledChanged", enabled ? "1" : "0"); } catch (_) {}
-              });
-            }
-            if (yt.system.onPause) {
-              yt.system.onPause(function() {
-                try { unityInstance.SendMessage("Main", "OnYTPause", ""); } catch (_) {}
-              });
-            }
-            if (yt.system.onResume) {
-              yt.system.onResume(function() {
-                try { unityInstance.SendMessage("Main", "OnYTResume", ""); } catch (_) {}
-              });
-            }
-          } catch (_) {}
-        }
-      };
-
-      if (window.GoodHomeYT.inPlayables) {
-        const fs = document.getElementById("fs-btn");
-        if (fs) fs.style.display = "none";
-      }
-    })();
+    // Safe no-op YT bridge stub for standalone web hosting.
+    window.GoodHomeYT = {
+      inPlayables: false,
+      firstFrameReady: function() {},
+      gameReady: function() {},
+      isAudioEnabled: function() { return true; },
+      getCloudData: function() { return ""; },
+      saveData: function() {},
+      preloadCloud: function() { return Promise.resolve(); },
+      bindInstance: function() {}
+    };
 
     const buildUrl = "Build";
-    const loaderUrl = buildUrl + "/WebGL_Demo.loader.js";
+    const loaderUrl = buildUrl + "/WebGL_Pages.loader.js";
     const config = {
-      dataUrl: buildUrl + "/WebGL_Demo.data.unityweb",
-      frameworkUrl: buildUrl + "/WebGL_Demo.framework.js.unityweb",
-      codeUrl: buildUrl + "/WebGL_Demo.wasm.unityweb",
+      dataUrl: buildUrl + "/WebGL_Pages.data.unityweb",
+      frameworkUrl: buildUrl + "/WebGL_Pages.framework.js.unityweb",
+      codeUrl: buildUrl + "/WebGL_Pages.wasm.unityweb",
       streamingAssetsUrl: "StreamingAssets",
-      companyName: "GoodHome",
-      productName: "Good Home",
+      companyName: "DefaultCompany",
+      productName: "A Good Home: Shelter Desk",
       productVersion: "1.0",
       matchWebGLToCanvasSize: true,
       devicePixelRatio: Math.min(window.devicePixelRatio || 1, 2),
@@ -401,15 +746,11 @@
     const script = document.createElement("script");
     script.src = loaderUrl;
     script.onload = function() {
-      window.GoodHomeYT.preloadCloud().then(function() {
-        return createUnityInstance(canvas, config, function(progress) {
-          const p = Math.round(progress * 100);
-          barFill.style.width = p + "%";
-          pct.textContent = "Loading " + p + "%";
-        });
+      createUnityInstance(canvas, config, function(progress) {
+        const p = Math.round(progress * 100);
+        barFill.style.width = p + "%";
+        pct.textContent = "Loading " + p + "%";
       }).then(function(unityInstance) {
-        window.GoodHomeYT.bindInstance(unityInstance);
-        window.GoodHomeYT.firstFrameReady();
         loader.classList.add("hidden");
         setTimeout(function() { loader.style.display = "none"; }, 400);
         fsBtn.addEventListener("click", function() {
