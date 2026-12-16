@@ -454,9 +454,98 @@
       flex-wrap: wrap;
     }
     .footer-links a { color: #e4d6be; }
+
+    /* Mobile Portrait Rotate Prompt */
+    #rotate-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 60;
+      background: rgba(24, 20, 17, 0.94);
+      padding: 24px;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+    .rotate-card {
+      max-width: 340px;
+      width: 100%;
+      background: var(--paper);
+      color: var(--ink);
+      border: 2px solid var(--accent);
+      border-radius: 12px;
+      padding: 28px 24px 22px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
+    }
+    .rotate-icon {
+      width: 56px;
+      height: 56px;
+      margin: 0 auto 14px;
+      color: var(--green);
+      animation: tiltPhone 2.2s ease-in-out infinite;
+    }
+    @keyframes tiltPhone {
+      0%, 20% { transform: rotate(0deg); }
+      55%, 80% { transform: rotate(-90deg); }
+      100% { transform: rotate(0deg); }
+    }
+    .rotate-title {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 22px;
+      font-weight: 700;
+      margin-bottom: 8px;
+      color: #2c241d;
+    }
+    .rotate-body {
+      font-size: 14.5px;
+      line-height: 1.55;
+      color: var(--ink-soft);
+      margin-bottom: 18px;
+    }
+    #rotate-dismiss {
+      appearance: none;
+      border: 1px solid #b8a383;
+      background: #ede3cf;
+      color: #463a2c;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 8px 16px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    @media (orientation: portrait) and (max-width: 900px) {
+      #rotate-overlay:not([data-dismissed="1"]) {
+        display: flex;
+      }
+    }
   </style>
 </head>
 <body>
+  <div id="rotate-overlay" role="dialog" aria-label="Rotate your phone sideways">
+    <div class="rotate-card">
+      <svg class="rotate-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="19" y="8" width="26" height="48" rx="4" fill="#fbf7ef"></rect>
+        <line x1="29" y1="49" x2="35" y2="49"></line>
+        <path d="M9 36 A23 23 0 0 1 16 15" stroke="#b8844c"></path>
+        <polyline points="11,16 16,15 17,20" stroke="#b8844c"></polyline>
+      </svg>
+      <div class="rotate-title">Turn your phone sideways</div>
+      <div class="rotate-body">A Good Home: Shelter Desk is built for landscape so the adoption forms and dialogue log stay easy to read.</div>
+      <button id="rotate-dismiss" type="button">Continue in portrait anyway</button>
+    </div>
+  </div>
+  <script>
+    (function() {
+      var ov = document.getElementById("rotate-overlay");
+      var btn = document.getElementById("rotate-dismiss");
+      if (btn && ov) {
+        btn.addEventListener("click", function() { ov.setAttribute("data-dismissed", "1"); });
+      }
+      window.addEventListener("orientationchange", function() {
+        if (ov && window.innerWidth > window.innerHeight) ov.removeAttribute("data-dismissed");
+      });
+    })();
+  </script>
   <header class="site-header">
     <div class="header-inner">
       <a class="brand" href="/">
