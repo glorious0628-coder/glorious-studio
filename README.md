@@ -1,6 +1,8 @@
 # glorious.ai.kr 사이트
 
-https://glorious.ai.kr/ 에서 **A Good Home: Shelter Desk** (1~15일 완전체 영문 WebGL)를 바로 플레이할 수 있다.
+https://glorious.ai.kr/ 에서 **A Good Home: Shelter Desk**의 무료 5일 체험 데모(1~5일차 + 첫 시청 평가)를 바로 플레이할 수 있다.
+
+1~15일 전체 풀버전은 itch.io(https://glorious0628-coder.itch.io/a-good-home-shelter-desk)에서 플레이할 수 있다.
 
 GitHub Pages가 `main` 브랜치의 정적 파일을 그대로 공개한다. `CNAME`이 도메인을 유지하고, `.nojekyll`은 파일을 있는 그대로 내보내게 한다.
 
