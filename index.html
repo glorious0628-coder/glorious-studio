@@ -603,7 +603,7 @@
         <p>Before opening the shutter each day, you walk the cages, greet the dogs, and check how many days each one has left before the dawn list. Every afternoon, visitors step up to the glass asking to take one home, and almost every folder hides a catch you can only uncover by reading carefully, calling the landlord, and watching how the dog reacts at the counter.</p>
       </div>
 
-      <figure style="margin:0 0 36px;"><img src="/assets/dogs_polaroid_strip.png" alt="Shelter dogs waiting on the kennel board: Barley, Tofu, Spud, Button, and Bun" style="width:100%;height:auto;border-radius:8px;box-shadow:0 8px 24px rgba(34,26,18,0.16);display:block;" /></figure>
+      <figure style="margin:0 0 36px;"><img src="/assets/dogs_polaroid_strip.png" alt="Shelter dogs waiting on the kennel board: Hank, Cooper, Milo, Tilly, and Baxter" style="width:100%;height:auto;border-radius:8px;box-shadow:0 8px 24px rgba(34,26,18,0.16);display:block;" /></figure>
 
       <section id="how-to-play">
         <h2>How to Work the Shelter Desk</h2>
@@ -822,15 +822,16 @@
     };
 
     const buildUrl = "Build";
-    const loaderUrl = buildUrl + "/WebGL_Pages.loader.js";
+    const buildVer = "20261217";
+    const loaderUrl = buildUrl + "/WebGL_Pages.loader.js?v=" + buildVer;
     const config = {
-      dataUrl: buildUrl + "/WebGL_Pages.data.unityweb",
-      frameworkUrl: buildUrl + "/WebGL_Pages.framework.js.unityweb",
-      codeUrl: buildUrl + "/WebGL_Pages.wasm.unityweb",
+      dataUrl: buildUrl + "/WebGL_Pages.data.unityweb?v=" + buildVer,
+      frameworkUrl: buildUrl + "/WebGL_Pages.framework.js.unityweb?v=" + buildVer,
+      codeUrl: buildUrl + "/WebGL_Pages.wasm.unityweb?v=" + buildVer,
       streamingAssetsUrl: "StreamingAssets",
       companyName: "DefaultCompany",
       productName: "A Good Home: Shelter Desk",
-      productVersion: "1.0",
+      productVersion: "1.1",
       matchWebGLToCanvasSize: true,
       devicePixelRatio: Math.min(window.devicePixelRatio || 1, 2),
       showBanner: function(msg, type) {
