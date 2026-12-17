@@ -1,0 +1,104 @@
+{
+  "notes": [
+    {
+      "id": "sibling_work",
+      "day": 12,
+      "when": "food_unpaid_3",
+      "text": {
+        "ko": "싱크대 옆에 준이 쪽지가 있었다. '나 내일부터 편의점 밤 알바 함. 학교는 낮에 가면 됨. 화내지 말고.'",
+        "en": "Danny left a sticky note by the sink. 'got closing stock shifts at the Sunoco till 11 starting tomorrow. i can still make first period so dont be mad'"
+      },
+      "choices": [
+        {
+          "id": "keep",
+          "text": {
+            "ko": "그러라고 하기",
+            "en": "Let him take it"
+          },
+          "result": {
+            "ko": "준이는 고개를 끄덕이고 알람을 밤 열한 시에 맞췄다.",
+            "en": "Danny nodded and set his alarm for eleven at night."
+          }
+        },
+        {
+          "id": "stop",
+          "text": {
+            "ko": "말리기",
+            "en": "Tell him no"
+          },
+          "result": {
+            "ko": "준이가 쪽지를 구겼다. '알았어.' 이쪽은 안 봤다.",
+            "en": "Danny crumpled up the note. 'Fine.' He didn't look up."
+          }
+        }
+      ]
+    },
+    {
+      "id": "sibling_trip",
+      "day": 12,
+      "text": {
+        "ko": "식탁에 가정통신문이 있었다. 화요일에 가는 수학여행, 참가비 40, 월요일 아침까지. 준이가 쪽지를 붙여 놨다. '안 가도 되는 거임. 가면 화요일 알바는 뺄 수 있음.'",
+        "en": "There was a science camp slip on the table: bus and cabin fee, $40, due Monday morning. Danny stuck a note on it. 'its optional btw, i can just stay home and help mom'"
+      },
+      "choices": [
+        {
+          "id": "pay",
+          "text": {
+            "ko": "내기",
+            "en": "Pay the $40"
+          },
+          "result": {
+            "ko": "준이가 벽장에서 가방을 꺼내 먼지를 털었다.",
+            "en": "Danny got his old backpack down from the closet and beat the dust off it."
+          },
+          "bill": "trip"
+        },
+        {
+          "id": "skip",
+          "text": {
+            "ko": "안 내기",
+            "en": "Skip it"
+          },
+          "result": {
+            "ko": "준이가 통신문을 도로 접어 넣었다. '원래 안 가려고 했어.'",
+            "en": "Danny folded the slip and put it back in his pocket. 'I wasn't going to go anyway.'"
+          }
+        }
+      ]
+    },
+    {
+      "id": "director_move",
+      "day": 14,
+      "when": "listed_unsent",
+      "text": {
+        "ko": "소장이 퇴근한 뒤 내 컵 밑에서 쪽지가 나왔다. 이름은 없는데 소장 글씨다. '오늘 명단에 있던 애들, 기록에는 다른 보호소로 옮겼다고 적어 줘요. 내일 평가만 넘기면 돼요. 부탁해요.'",
+        "en": "After Heather Whitman went home I found a note under my mug. No name on it, but I know her handwriting. 'Mark today's listed dogs as Transferred to Oakridge in the log. We just have to get through tomorrow's review. Please.'"
+      },
+      "choices": [
+        {
+          "id": "follow",
+          "text": {
+            "ko": "따르기",
+            "en": "Write 'Transferred'"
+          },
+          "result": {
+            "ko": "기록 칸에 '옮김'이라고 적었다.",
+            "en": "I wrote 'Transferred' in the log."
+          },
+          "mark_moved": true
+        },
+        {
+          "id": "refuse",
+          "text": {
+            "ko": "안 따르기",
+            "en": "Leave the log as it is"
+          },
+          "result": {
+            "ko": "쪽지를 서랍에 넣었다. 기록은 그대로 뒀다.",
+            "en": "I put the note in a drawer. The log stayed the way it was."
+          }
+        }
+      ]
+    }
+  ]
+}

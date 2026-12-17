@@ -1,0 +1,721 @@
+keys,ko,en
+WINDOW_TITLE,좋은 집 (가제),A Good Home
+TITLE_NAME,좋은 집,A Good Home
+TITLE_SUB,보호소 창구,Shelter Desk
+TITLE_DEMO_BADGE,무료 5일 데모,FREE 5-DAY DEMO
+DEMO_GET_FULL,15일 풀버전 ($5),Full 15-Day Edition ($5)
+DEMO_GET_FULL_LONG,itch.io에서 15일 풀버전 플레이 ($5),Get Full 15-Day Edition on itch.io ($5)
+TITLE_NEW,새로 하기,New Game
+TITLE_CONTINUE,이어 하기,Continue
+TITLE_CONFIRM_NEW,처음부터 다시 할까요? 지금까지 한 것이 지워져요.,Start over from the beginning? Your progress will be erased.
+TITLE_CONFIRM_YES,예,Yes
+TITLE_CONFIRM_NO,아니요,No
+TITLE_PICK_DAY,날 고르기,Choose a Day
+TITLE_PICK_HEADER,어느 날 아침부터 할까요?,Which morning do you want to start from?
+TITLE_PICK_MONEY,가진 돈 {n},Money: {n}
+TITLE_PICK_BACK,돌아가기,Back
+TITLE_CONFIRM_PICK,{date} 아침부터 다시 할까요? 그 뒤 날짜의 저장은 지워져요.,Start again from the morning of {date}? Saves from later days will be erased.
+BOARD_NOTE_FROM,소장 쪽지,Note from the director
+BOARD_RULES,오늘 규칙,Today's rules
+BOARD_OPEN,창구 열기,Open the desk
+BOARD_CAGES,케이지,Kennels
+BOARD_CAGE_EMPTY,비어 있음,Empty
+BOARD_CAGE_CLOSED,닫힘,Closed
+BOARD_CAGE_MOVED,(옮김),(moved)
+BOARD_EUTHANASIA,안락사 명단,Euthanasia list
+BOARD_LISTED_LINE,{n}번 {name},#{n} {name}
+BOARD_LISTED_SHRINK,(칸이 줄어서),(kennels cut)
+BOARD_TURNED_AWAY,{name}: 자리가 없어 보호소에 들이지 못함,"{name}: no room, could not be taken in"
+BOARD_BACK_NO_ROOM,{name}: 돌아왔지만 자리가 없어 들이지 못함,"{name}: came back, but there was no room"
+BOARD_NEW_RULE,새 규칙,New rule
+BOARD_NEW_THING,새로 생긴 것: {what},New: {what}
+BOARD_EVALUATION_TODAY,오늘 시청 평가,City Hall review today
+BOARD_CITY_NOTICE_TITLE,시청 공문,City Hall notice
+BOARD_CITY_NOTICE,다음 평가에서도 결과가 나아지지 않으면 보호소 운영을 멈춥니다.,"If the next review shows no improvement, shelter operations will be suspended."
+HOME_NOTE_TITLE,집에서 온 쪽지,Note from home
+HOME_NOTE_CLOSE,눌러서 닫기,Click to close
+HOME_NOTE_COLLAPSED,새벽에 엄마가 부엌에서 쓰러졌다. 준이가 구급차를 불렀다.,Mom went down in the kitchen before dawn. Danny called the ambulance.
+HOME_NOTE_DISCHARGED,엄마가 퇴원했다. 3층까지 두 번 쉬고 올라왔다.,"Mom came home from the hospital. Three floors, two rests."
+HOME_NOTE_DIED,새벽 네 시에 병원에서 전화가 왔다. 동생이 받았다. 내가 일어났을 때 동생은 신발을 다 신고 있었다. 엄마는 벌써 돌아가신 뒤였다.,The hospital called at four. Danny picked up. When I came out he already had his shoes on. Mom was gone before either of us got there.
+BOARD_BAND_CAGE,케이지,Kennels
+BOARD_BAND_TOWN,동네 소식,Around town
+DOG_DAYS_LEFT,{n}일 남음,Days left: {n}
+DOG_ACTIVITY_HIGH,많음,High
+DOG_ACTIVITY_NORMAL,보통,Medium
+DOG_ACTIVITY_LOW,적음,Low
+DOG_KIDS_OK,괜찮음,OK
+DOG_KIDS_HARD,어려움,Difficult
+DOG_NOT_IN_CAGE,케이지에 없음,Not here
+DESK_DOG_GONE,"어. 그 개, 벌써 갔어요?",Oh... that dog's already gone?
+DESK_DOG_REFUSED,그 개는. 저희 집엔 좀 어려울 것 같아요.,That dog... I don't think that'd work for us.
+ENVELOPE_TITLE,봉투,Envelope
+ENVELOPE_TAKE,받기,Take
+ENVELOPE_RETURN,돌려주기,Give back
+ENVELOPE_HAND_OVER,소장에게 넘기기,Hand to the director
+ENVELOPE_CLOSE,닫기,Close
+ENVELOPE_STATE_TAKE,받음,Taken
+ENVELOPE_STATE_RETURN,돌려줌,Given back
+ENVELOPE_STATE_HAND_OVER,소장에게 넘김,Handed to the director
+PICK_TITLE,보낼 개 고르기,Choose a dog to send
+PICK_WANTED,신청한 개: {name},Requested: {name}
+PICK_WANTED_TAG,신청한 개,Requested
+PICK_SENT_TODAY,오늘 보냄,Sent today
+PICK_SEND,보내기,Send
+PICK_CANCEL,취소,Cancel
+DESK_SENT,보낸 개 {sent} / {goal},Dogs sent {sent} / {goal}
+DESK_HELP,"도장을 찍기 전에 서류를 읽으세요. 교차 확인으로 어긋나는 두 곳을 짚거나, 창구에서 직접 물어볼 수 있어요.","Read the papers before you stamp. Use Cross-check on lines that disagree, or Ask directly at the window."
+DESK_RULEBOOK,규칙집,Rulebook
+DESK_POINT,따져 보기,Cross-check
+DESK_ASK,질문하기,Ask
+DESK_QUESTIONS_LEFT,남은 질문 {n},Questions left: {n}
+DESK_APPROVE,승인,Approve
+DESK_REJECT,거절,Reject
+DESK_PHONE,전화 (남은 {n}통),Call ({n} left)
+DESK_VISIT,방문,Visit
+DESK_VISIT_EXIT,집에 와 보신다고요? …네. 기다릴게요.,You're coming to see the place? ...Okay. I'll be waiting.
+DESK_REPORT,신고,Report
+DESK_REPORT_EXIT,신고요? 제가 뭘 했다고요.,...Report me? What did I do?
+DESK_REPORT_POLICE,동물관리과 직원이 와서 신청자를 데리고 나갔다.,Animal Control officers arrived and escorted the applicant out.
+STAMP_APPROVE,승인,APPROVED
+STAMP_REJECT,거절,REJECTED
+STAMP_VISIT,방문,VISIT
+STAMP_REPORT,신고,REPORTED
+WARNING_WRONG_REPORT,"경고. 죄 없는 사람을 신고했어요. 신고는 불법 번식, 뇌물, 위조에만 써요. 규칙 위반은 거절로 충분해요.","Warning. You reported someone who broke no law. Reports are for illegal breeding, bribes and forged papers. For anything else, reject."
+TOAST_NO_MATCH,두 항목 사이에 어긋나는 내용이 없어요.,Those two lines don't conflict. Check another pair or read the back page.
+TOAST_ALREADY_ASKED,이미 물어봤어요.,Already asked.
+TOAST_CALL_SELF,본인 번호에는 걸 수 없어요.,You can't call the applicant's own number.
+TOAST_CALL_NONE_LEFT,오늘 전화는 다 썼어요.,No calls left today.
+TOAST_CALL_AGAIN,이미 건 곳이에요.,Already called that number.
+DOC_APPLICATION,입양 신청서,Adoption application
+DOC_CONTRACT,집 계약서,Lease
+DOC_PAGE_FRONT,앞장,Front
+DOC_PAGE_BACK,뒷장,Back
+DOC_FLIP_TO_BACK,뒷장 보기,See back
+DOC_FLIP_TO_FRONT,앞장 보기,See front
+DOC_FLIP_CORNER,뒷면 특약 · 서명 보기 >,Back: Terms & signature >
+DOC_DOG_CARD,개 카드,Dog card
+DOC_SHORT_APPLICATION,신청서,Application
+DOC_SHORT_CONTRACT,계약서,Lease
+DOC_SHORT_DOG_CARD,개 카드,Dog card
+DOC_ID_CARD,신분증,ID card
+DOC_SHORT_ID_CARD,신분증,ID card
+DOC_CONSENT,가족 동의서,Household consent form
+DOC_SHORT_CONSENT,가족 동의서,Consent form
+DOC_REGISTRY,동물 등록 기록,Pet registration record
+DOC_SHORT_REGISTRY,등록 기록,Registration
+DOC_EMPLOYMENT,재직 증명서,Proof of employment
+DOC_SHORT_EMPLOYMENT,재직 증명서,Employment
+DOC_GUARANTEE,보증서,Guarantor form
+DOC_SHORT_GUARANTEE,보증서,Guarantor form
+DOC_VISIT,방문 기록,Home visit report
+DOC_SHORT_VISIT,방문 기록,Home visit
+DOC_CALL_MEMO,통화 메모,Call notes
+DOC_SHORT_CALL_MEMO,통화 메모,Call notes
+FIELD_APP_NAME,이름,Name
+FIELD_APP_AGE,나이,Age
+FIELD_APP_ADDRESS,주소,Address
+FIELD_APP_PHONE,연락처,Phone
+FIELD_APP_HOUSING,주거 형태,Housing
+FIELD_APP_HOUSEHOLD,함께 사는 사람,Lives with
+FIELD_APP_PETS_OK,반려동물 허용,Pets allowed?
+FIELD_APP_PAST_PETS,전에 키운 동물,Past pets
+FIELD_APP_WANTED_DOG,원하는 개,Dog wanted
+FIELD_APP_HOURS_AWAY,하루 집을 비우는 시간,Hours away per day
+FIELD_FRONT_TENANT,임차인,Tenant
+FIELD_FRONT_ADDRESS,주소,Address
+FIELD_FRONT_HOUSING,주거 형태와 넓이,Type and size
+FIELD_FRONT_TERM,계약 기간,Term
+FIELD_FRONT_CLAUSE7,제7조(반려동물),Clause 7 (Pets)
+FIELD_BACK_SPECIAL,특약,Special terms
+FIELD_BACK_LANDLORD,집주인 서명,Landlord signature
+FIELD_BACK_LANDLORD_PHONE,집주인 연락처,Landlord phone
+FIELD_DOG_NAME,이름,Name
+FIELD_DOG_BREED,견종,Breed
+FIELD_DOG_AGE,나이,Age
+FIELD_DOG_WEIGHT,몸무게,Weight
+FIELD_DOG_ACTIVITY,활동량,Activity
+FIELD_DOG_KIDS,아이와 지내기,With children
+FIELD_DOG_MEMO,메모,Notes
+FIELD_DOG_DAYS_LEFT,보호 기간,Hold period
+FIELD_ID_NAME,이름,Name
+FIELD_ID_BIRTH,생년월일,Born
+FIELD_ID_ADDRESS,주소,Address
+FIELD_ID_ISSUED,발급일,Issued
+FIELD_CONSENT_APPLICANT,신청인,Applicant
+FIELD_CONSENT_ADDRESS,주소,Address
+FIELD_CONSENT_PEOPLE,함께 사는 사람,Lives with
+FIELD_CONSENT_DATE,쓴 날,Date signed
+FIELD_REG_OWNER,소유자,Owner
+FIELD_REG_BIRTH,생년월일,Born
+FIELD_REG_RECORDS,기록,Records
+FIELD_REG_ISSUED,뗀 날,Issued
+FIELD_JOB_NAME,이름,Name
+FIELD_JOB_WORKPLACE,직장,Workplace
+FIELD_JOB_HOURS,근무 시간,Working hours
+FIELD_JOB_ISSUED,발급일,Issued
+FIELD_JOB_PHONE,직장 연락처,Work phone
+FIELD_GUAR_NAME,보증인 이름,Guarantor
+FIELD_GUAR_RELATION,관계,Relationship
+FIELD_GUAR_PHONE,연락처,Phone
+FIELD_GUAR_ADDRESS,주소,Address
+FIELD_GUAR_SIGNATURE,서명,Signature
+FIELD_GUAR_DATE,쓴 날,Date signed
+FIELD_VISIT_DATE,방문한 날,Date of visit
+FIELD_VISIT_AREA,실제 넓이,Actual size
+FIELD_VISIT_PEOPLE,집에서 본 사람,People at home
+FIELD_VISIT_PETS,다른 동물,Other animals
+FIELD_VISIT_MEMO,메모,Notes
+FIELD_VISIT_SIGNER,방문 담당,Visited by
+FIELD_CALL_LANDLORD,집주인,Landlord
+FIELD_CALL_WORK,직장,Work
+FIELD_CALL_GUARANTOR,보증인,Guarantor
+FIELD_CALL_REGISTRY,시청·병원,City / vet
+CALL_MEMO_LINE,({number}) {words},({number}) {words}
+CALL_DEFAULT_LANDLORD,"네, 그 집 세입자 맞아요. 그 밖엔 잘 몰라요.","Yes, that's my tenant. I don't know much else."
+CALL_DEFAULT_WORK,"네, 저희 직원 맞습니다.","Yes, that person is on our staff."
+CALL_DEFAULT_GUARANTOR,"네, 제가 보증 섰어요.","Yes, I'm the guarantor."
+CALL_NO_ANSWER,신호만 가고 받지 않는다.,"It rings, but nobody picks up."
+VISIT_DATE,{m}월 {d}일,{mon} {d}
+VISIT_AREA,{n} m²,{n} m²
+VISIT_PETS_NONE,없음,None
+VISIT_MEMO_SAME,서류와 같음,Matches the papers
+VISIT_SIGNER,방문 담당 직원,Shelter staff
+CONSENT_SIGNATURE,서명,Signature
+REG_DATE,{y}년 {m}월,{mon} {y}
+REG_EVENT_REGISTERED,등록,Registered
+REG_EVENT_DIED,죽음,Died
+REG_EVENT_SURRENDERED,파양,Surrendered
+REG_EVENT_LOST,잃어버림,Lost
+REG_EVENT_TRANSFERRED,양도({to}),Transferred ({to})
+REG_EVENT_FOUND,찾음,Found
+REG_NONE,기록 없음,No records
+RESULT_HEADER,하루 결과,End of day
+RESULT_COL_NAME,이름,Name
+RESULT_COL_VERDICT,판정,Verdict
+RESULT_COL_WARNING,경고,Warning
+RESULT_COL_FOUND,확인,Outcome
+RESULT_VERDICT_APPROVE,승인,Approved
+RESULT_VERDICT_REJECT,거절,Rejected
+RESULT_VERDICT_APPROVE_DOG,승인 ({dog}),Approved ({dog})
+RESULT_VERDICT_REFUSED,손님이 안 받음 (두 번),Applicant declined (twice)
+RESULT_VERDICT_VISIT,방문 (내일 다시 옴),Visit (back tomorrow)
+RESULT_VERDICT_REPORT,신고,Reported
+RESULT_CALLED,전화: {places},Called: {places}
+RESULT_WARNED,경고,Warning
+RESULT_FOUND,{found} / {total},{found} / {total}
+RESULT_SENT,보낸 개 {sent} / {goal},Dogs sent {sent} / {goal}
+RESULT_DIRECTOR,소장,Director
+RESULT_DIRECTOR_NONE,한 마리도 안 나갔네요. 빈 칸도 없는데. 내일 구조차에서 내리는 애들은 복도에 세워 둘까요?,"Not one out, and not one kennel free. Where would you like tomorrow's van to park them, the hallway?"
+RESULT_NEXT,저녁으로,On to evening
+RESULT_EXPAND_HINT,눌러서 모순 보기,Click to see mismatches
+RESULT_SPOT_FIELD,{doc} {field},{doc}: {field}
+RESULT_SPOT_ROW,{doc} {field} ({row}),{doc}: {field} ({row})
+RESULT_SPOT_SAY,"말 ""{text}""","Said ""{text}"""
+RESULT_SPOT_ANSWER,"답 ""{text}""","Answer ""{text}"""
+RESULT_PAIR,{a} · {b} 불일치,{a} conflicts with {b}
+RESULT_MARK_FOUND,찾음,Found
+RESULT_MARK_MISSED,놓침,Missed
+RESULT_QUESTION,질문: {text},Q: {text}
+RESULT_ANSWER,답: {text},A: {text}
+RESULT_FOUND_NONE,없음,None
+RESULT_CHECKS_TITLE,더 물어볼 수 있었던 것,What you could have asked
+RESULT_MARK_ASKED,물어봄,Asked
+RESULT_MARK_NOT_ASKED,안 물어봄,Not asked
+EVENING_HEADER,저녁,Evening
+EVENING_MAIL,편지함,Mailbox
+EVENING_LEDGER,가계부,Ledger
+EVENING_NEXT,다음 날,Next day
+EVENING_MAIL_EMPTY,오늘 온 편지는 없다.,No letters today.
+EVENING_FAMILY,가족,Family
+EVENING_NOTE,쪽지,Note
+EVENING_NOTE_FIRST,쪽지에 먼저 답하세요.,Answer the note first.
+LEDGER_TODAY,오늘 번 돈,Earned today
+LEDGER_BASE,기본급,Base pay
+LEDGER_ADOPTION,입양 수당 ({n}마리),Adoption bonus ({n})
+LEDGER_WARNINGS,경고 ({n}장),Warnings ({n})
+LEDGER_ENVELOPE,받은 봉투,Envelope taken
+LEDGER_SIBLING,동생이 번 돈,Brother's pay
+LEDGER_REPORT,신고 포상 ({n}건),Report reward ({n})
+LEDGER_TOTAL,합계,Total
+LEDGER_MONEY,가진 돈,Money
+LEDGER_BILLS,낼 것,Bills
+LEDGER_BILLS_HINT,눌러서 고르기,Click to choose
+LEDGER_BILL_FOOD,밥,Groceries
+LEDGER_BILL_MEDICINE,엄마 약값,Mom's medicine
+LEDGER_BILL_HOSPITAL,엄마 병원비,Mom's clinic bill
+LEDGER_BILL_RENT,집세,Rent
+LEDGER_BILL_TRIP,동생 수학여행비,Brother's school trip
+LEDGER_LEFT,내고 남는 돈,Left after bills
+FAMILY_SIBLING_0,동생 준이가 저녁을 다 먹고 보호소 개들은 원래 이름이 있냐고 물었다.,My brother Danny ate everything and asked if the dogs come with names or if we make them up.
+FAMILY_SIBLING_1,준이가 저녁을 걸렀다. 학교에서 먹었다고 했다. 오늘 급식 없는 날이다.,Danny skipped dinner. He said he ate at school. School was a half day.
+FAMILY_SIBLING_2,오늘도 저녁이 없다. 준이가 친구 집에서 자고 와도 되냐고 물었다. 거긴 저녁을 준다고.,No dinner again. Danny asked if he could sleep at his friend's. They have dinner there.
+FAMILY_MOTHER_0,엄마가 날씨 예보를 보다 잠들었다. 안경을 낀 채로.,Mom fell asleep in front of the weather with her glasses on.
+FAMILY_MOTHER_1,엄마가 밤새 기침했다. 아침에 보니 내 셔츠가 다려져 있었다.,Mom coughed all night. In the morning my shirt was ironed.
+FAMILY_MOTHER_2,엄마가 아침에 못 일어났다. 준이한테는 눈만 감고 있는 거라고 했다.,Mom couldn't get up this morning. She told Danny she was only resting her eyes.
+FAMILY_MOTHER_3,엄마 숨소리가 거칠다. 병원에 가야 할 것 같다.,Mom's breathing is rough. I think she needs to go to the hospital.
+FAMILY_RENT_LATE,"집주인이 며칠만 기다려 주겠다고 했지만, 두 번은 안 된다고 못 박았다.","The landlord agreed to hold off a few days, though he made it clear he won't wait twice."
+FAMILY_MOTHER_MARKET,엄마가 오늘 시장까지 걸어 나갔다.,Mom walked all the way to the corner store today.
+FAMILY_HOSPITAL_PAID,엄마가 병원에서 흰죽을 조금 먹었다.,Mom ate a little broth and toast at the hospital.
+FAMILY_HOSPITAL_UNPAID,병원에서 청구서가 왔다. 준이가 그 봉투로 책상 다리를 괴어 놨다.,The hospital sent a bill. Danny has the envelope folded under the short leg of the table.
+FAMILY_HOSPITAL_CALLED,병원에서 보호자를 찾았다. 내일은 꼭 오라고 했다.,The hospital called asking for family. They said to come in as soon as visiting hours open.
+FAMILY_SIBLING_SILENT,준이가 하루 종일 나한테 말을 안 했다. 엄마 방 문을 닫아 두고 왔다 갔다 했다.,Danny hasn't said a word to me all day. He keeps checking that Mom's door is shut.
+FAMILY_SIBLING_WORKING,준이가 새벽에 들어와 앞치마도 안 벗고 잠들었다.,Danny got back from his late stock shift and fell asleep in his store apron.
+EVAL_HEADER,시청 평가,City Hall review
+EVAL_COUNTS_TITLE,시청에 올라간 숫자,Numbers sent to City Hall
+EVAL_ADOPTED,입양,Adopted
+EVAL_EUTHANIZED,안락사,Euthanized
+EVAL_RETURNED,돌아온 개,Returned
+EVAL_WARNINGS,경고,Warnings
+EVAL_HANDED,넘긴 봉투,Envelopes handed over
+EVAL_REPORTED,신고,Reported
+EVAL_DIRECTOR,소장,Director
+EVAL_DIRECTOR_GOOD,시청에서 고개를 끄덕였어요. 예산은 그대로래요. 닷새 뒤에 같은 표 들고 또 와요.,We passed. Same budget as before. They'll be back in five days with the same sheet.
+EVAL_DIRECTOR_FAIR,그럭저럭 넘겼어요. 깎지도 않고 칭찬도 안 해요. 다음 표는 줄마다 뜯어볼 거예요.,"We held steady. No cuts this round, no compliments either. Next time they'll read every line slower."
+EVAL_DIRECTOR_POOR,숫자가 나쁘대요. 이번엔 적어만 두고 갔어요. 다음에도 이러면 케이지를 줄인대요.,"We came up short. This one just goes on file. Next time, they take kennels."
+EVAL_DIRECTOR_GOOD_UP,시청에서 예산을 조금 돌려준대요. 닫았던 칸을 내일 다시 열어요.,They gave some money back. We open the closed kennels tomorrow. Bring a hose; they've been sitting.
+EVAL_DIRECTOR_GOOD_NOTICE_OFF,시청에서 공문을 거둬 간대요. 닫은 칸은 아직 그대로예요.,"They pulled the closure notice. The closed kennels stay closed, but the front door stays open. I'll take it."
+EVAL_DIRECTOR_POOR_DOWN,숫자가 나쁘대요. 내일부터 케이지 두 칸을 닫아요. 어느 칸인지는 내가 고를게요.,"We came up short. Two kennels close tomorrow. I'll pick which ones tonight, so you don't have to."
+EVAL_DIRECTOR_POOR_ZERO,숫자가 나쁘대요. 시청에서 공문이 온대요. 문 닫는 얘기요.,Short again. There's a letter coming about shutting us down. Go home. I'll open it when it comes.
+EVAL_DIRECTOR_POOR_FLOOR,숫자가 나쁘대요. 더 닫을 칸도 없대요.,Short again. There's nothing left for them to close except the building.
+EVAL_CAGES_CHANGE,케이지 {from}칸 → {to}칸,Kennels: {from} → {to}
+EVAL_CAGES_SAME,케이지 {n}칸 그대로,"Kennels: {n}, unchanged"
+EVAL_NEXT,저녁으로,On to evening
+NEWS_WELL,{owner} 씨가 사진을 보내왔다. {dog}가 소파를 차지했다고 한다.,{owner} sent a photo. {dog} has taken over the sofa.
+NEWS_STRUGGLING,{owner} 씨에게서 짧은 편지가 왔다. {dog}가 밤마다 운다고 한다.,A short letter came from {owner}. {dog} cries every night.
+NEWS_RETURNED,{dog}가 보호소로 돌아왔다. {owner} 씨는 미안하다는 말만 했다.,{dog} came back to the shelter. {owner} only said sorry.
+NEWS_DOG_SUFFIX,이,
+END_HEADER,여기까지 만들었어요,Fifteen days behind the glass
+END_PENDING_NEWS,아직 오지 않은 소식 {n}통,Letters still to come: {n}
+END_TO_TITLE,처음 화면으로,Back to title
+COMMON_Q_KIDS,이 애는 아이와 지내기 어렵다고 되어 있어요. 집에 아이가 있네요.,This one is marked difficult with children. And you have a child at home.
+COMMON_Q_ACTIVE,이 애는 활동량이 많아요. 집을 오래 비우시는데 괜찮을까요?,This one is very active. You're away from home a lot. Will that be okay?
+DESK_REFUSE_WEIGHT_OVER,그 개는 저희 집엔 너무 커요.,That dog's too big for our place.
+DESK_REFUSE_WEIGHT_UNDER,그 개는 너무 작아요. 좀 더 큰 애였으면 해요.,That dog's too small. I was hoping for a bigger one.
+DESK_REFUSE_AGE_OVER,그 개는 나이가 너무 많아요.,That dog's too old.
+DESK_REFUSE_AGE_UNDER,그 개는 너무 어려요. 좀 더 나이 든 애가 좋아요.,That dog's too young. I'd like an older one.
+DESK_REFUSE_TWICE,…다음에 다시 올게요.,...I'll come back another time.
+DESK_ANNOYED_1,뭘 그렇게 보세요?,...What are you staring at?
+DESK_ANNOYED_2,서류에 구멍 나겠어요.,You'll wear a hole in those papers.
+DESK_ANNOYED_3,그거 아까도 보셨잖아요.,You already looked at that.
+PICK_REFUSED,받지 않음,Turned down
+PICK_HINT,"신청한 개 대신 다른 개를 권해 볼 수 있어요. 받을지는 손님 마음이고, 거절하면 한 번 더 권할 수 있어요.","You can offer a different dog instead of the one they asked for. They may say no, and if they do, you get one more offer."
+WARNING_FIRST_FREE,소장: 오늘 첫 장은 월급에서 안 깎아요. 둘째부터 깎여요.,"Director: First one today won't come off your pay. From the second one, it will."
+WARNING_SLIP_COST,소장: 이번 건 {n} 깎여요.,Director: This one costs you {n}.
+RESULT_BY_PHONE,전화하면 알 수 있었던 것,What a call would have shown
+RESULT_BY_VISIT,방문하면 알 수 있었던 것,What a visit would have shown
+RESULT_CITY_TODAY,"오늘 시청에 보고되는 것: 입양 {adopted}, 안락사 {listed}, 경고 {warnings}","To City Hall today: Adopted {adopted}, Euthanized {listed}, Warnings {warnings}"
+COMMON_Q_ACTIVE_WORK,이 애는 활동량이 많아요. 일하는 시간이 긴데 괜찮을까요?,This one is very active. You work long hours. Will that be okay?
+COMMON_Q_ROOM,이 애는 20kg이 넘어요. 집이 30 m²가 안 되는데요.,This one is over 20 kg. Your place is under 30 m².
+COMMON_Q_WEIGHT,특약에 몸무게 조건이 있어요. 이 애는 그보다 무거워요.,The special terms have a weight limit. This one is heavier than that.
+COMMON_A_KIDS_1,만지면 안 되는 데는 안 만지게 아이한테 잘 가르칠게요.,I'll teach the kids not to touch where they shouldn't.
+COMMON_A_KIDS_2,그건 못 봤어요. 집에 가서 얘기해 볼게요.,...I didn't see that. I'll talk it over at home.
+COMMON_A_KIDS_3,"애들이 다 그렇죠, 뭐. 금방 친해질 거예요.",Kids are like that. They'll be friends in no time.
+COMMON_A_ACTIVE_1,"출근 전에 한 바퀴, 퇴근하고 한 바퀴. 그렇게 할게요.","One walk before work, one after. That's what I'll do."
+COMMON_A_ACTIVE_2,주말에 일주일 치를 몰아서 놀아 줄게요.,I'll make up for the whole week on weekends.
+COMMON_A_ACTIVE_3,개는 원래 다 뛰잖아요. 집에서도 뛰겠죠.,All dogs run around. It can run around at home.
+COMMON_A_ROOM_1,집은 좁아도 산책은 길게 할게요.,"The place is small, but the walks will be long."
+COMMON_A_ROOM_2,…그렇게 좁은 줄은 몰랐어요. 그래도 들어가긴 하겠죠.,"...I didn't know it was that small. Still, we'll fit."
+COMMON_A_ROOM_3,큰 애는 가만히 누워 있잖아요. 자리 별로 안 차지해요.,Big dogs just lie around. They don't take up much room.
+COMMON_A_WEIGHT_1,특약은 다시 받아 올게요. 집주인한테 말해 볼게요.,I'll get the special terms redone. I'll talk to the landlord.
+COMMON_A_WEIGHT_2,몸무게까지 보세요? 다이어트시킬게요.,...You check the weight too? I'll put the dog on a diet.
+COMMON_A_WEIGHT_3,조금 넘는 건데요. 집주인도 눈으로 보면 몰라요.,It's only a little over. The landlord can't tell by looking.
+DESK_ANNOYED_4,물어볼 거 있으면 그냥 물어보세요.,"If you've got a question, just ask."
+DESK_ANNOYED_5,제 뒤에도 사람 기다려요.,There are people waiting behind me.
+NEWS_WELL_2,{owner} 씨가 짧은 편지를 보냈다. {dog}가 산책길을 다 외웠다고 한다.,{owner} sent a short letter. {dog} knows the whole walk by heart now.
+NEWS_WELL_3,{owner} 씨에게서 사진이 왔다. {dog}가 현관 신발 사이에서 자고 있다.,A photo came from {owner}. {dog} is asleep among the shoes by the front door.
+NEWS_WELL_4,{owner} 씨가 전화를 했다. {dog}가 밥을 다 먹고 빈 그릇을 물고 온다고 한다.,{owner} called. {dog} finishes every meal and brings the empty bowl over.
+NEWS_WELL_5,창가 볕 드는 자리에 방석이 하나 생겼다. {owner} 씨는 {dog} 자리라고 했다.,A cushion appeared in the sunny spot by the window. {owner} said it was {dog}'s.
+NEWS_WELL_6,{owner} 씨의 편지가 왔다. 요즘은 {dog}가 먼저 문 앞에서 기다린다고 한다.,A letter came from {owner}. These days {dog} is the one waiting at the door.
+NEWS_STRUGGLING_2,{owner} 씨가 전화를 했다. {dog}가 아직 밥을 잘 안 먹는다고 한다.,{owner} called. {dog} still isn't eating much.
+NEWS_STRUGGLING_3,{owner} 씨의 편지가 왔다. 낮에 혼자 있는 동안 {dog}가 문을 긁는다고 한다.,A letter came from {owner}. {dog} scratches at the door when left alone during the day.
+NEWS_STRUGGLING_4,{owner} 씨에게서 짧은 편지가 왔다. 이웃이 {dog} 소리 때문에 문을 두드렸다고 한다.,A short letter came from {owner}. A neighbor came knocking about {dog}'s noise.
+NEWS_STRUGGLING_5,{owner} 씨가 사진을 보냈다. 뒷면에 '{dog}가 구석에서 안 나와요'라고 적혀 있었다.,{owner} sent a photo. On the back: '{dog} won't come out of the corner.'
+NEWS_STRUGGLING_6,"{owner} 씨가 전화를 했다. 생각보다 힘들다고, 그래도 조금 더 해 보겠다고 했다.","{owner} called to say it was harder than expected, but wanted to try a little longer."
+NEWS_RETURNED_2,{dog}가 돌아왔다. 목줄과 밥그릇이 함께 왔다. {owner} 씨는 오지 않았다.,{dog} came back. The leash and food bowl came too. {owner} did not.
+NEWS_RETURNED_3,{owner} 씨가 {dog}를 데리고 왔다. 사정이 생겼다고만 했다.,{owner} brought {dog} back and said only that something had come up.
+NEWS_RETURNED_4,{dog}가 돌아왔다. 같이 온 상자에 쓰던 담요가 들어 있었다.,{dog} came back with a box. The old blanket was inside.
+NEWS_RETURNED_5,{owner} 씨가 전화로 오늘 데려다 놓겠다고 했다. 저녁에 {dog}가 왔다.,{owner} called to say the dog would be brought back that day. {dog} came that evening.
+NEWS_RETURNED_6,{dog}가 돌아왔다. 목줄에 {owner} 씨의 쪽지가 묶여 있었다. '잘 부탁합니다.',{dog} came back. A note from {owner} was tied to the leash. 'Please look after this one.'
+WARNING_SLIP_COST_LATER,소장: 또요? {n} 깎여요. 월급에서 나가요.,Director: Again? {n} off. Out of your pay.
+RESULT_CITY_TODAY_REPORTS,"오늘 시청에 보고되는 것: 입양 {adopted}, 안락사 {listed}, 경고 {warnings}, 신고 {reported}","To City Hall today: Adopted {adopted}, Euthanized {listed}, Warnings {warnings}, Reported {reported}"
+RESULT_MARK_USED_UP,전화를 다 씀,Out of calls
+RESULT_MARK_NOT_CALLED,걸지 않음,Not called
+RESULT_MARK_NOT_VISITED,방문하지 않음,Not visited
+REOFFER_HINT,다른 개를 한 번 더 권할 수 있어요. 거절 도장을 찍어도 돼요.,You can offer one more dog. Or stamp it rejected.
+REOFFER_STAMP,한 번 더 권하기,Offer another
+PICK_REFUSED_LINE,{name} 씨가 받지 않은 개: {dogs},Dogs {name} turned down: {dogs}
+STAMP_REFUSED,받지 않음,DECLINED
+BOARD_LISTED_NONE,오늘은 없음,None today
+BOARD_EVAL_IN,시청 평가까지 {n}일,Review in {n} days
+BOARD_EVAL_TOMORROW,내일 시청 평가,Review tomorrow
+NEWS_WHY_ACTIVE_ALONE,그렇게 에너지가 넘치는 개를 하루 {hours}시간씩 혼자 두기는 버거웠던 모양이다.,Being alone {hours} hours a day proved far too long for a dog that restless.
+NEWS_WHY_LONG_ALONE,평일마다 {hours}시간씩 빈집을 지키는 건 무리였다.,Staying alone in an empty house for {hours} hours every weekday wore the dog down.
+NEWS_WHY_SMALL_HOME,{weight}kg짜리 개가 {area}m² 집에서 버티기엔 너무 좁았다.,{area} m² was simply too cramped a floor for a {weight} kg dog.
+NEWS_WHY_KIDS,작은 소리에도 예민한 개가 아이들과 부딪히며 지내기는 어려웠다.,Living around young children was too much for a dog that startles easily.
+DEMO_END_TITLE,데모 끝,End of demo
+DEMO_END_LINE_1,첫 시청 평가가 끝났어요.,The first City Hall review is over.
+DEMO_END_LINE_2,데모는 여기까지예요.,That's the end of the demo.
+DEMO_END_LINE_3,끝까지 해 주셔서 고맙습니다.,Thank you for playing.
+DEMO_END_BACK,처음 화면으로,Back to title
+EVAL_NEXT_DEMO,닷새 기록 보기,See five-day record
+MONTH_SHORT_1,1월,Jan
+MONTH_SHORT_2,2월,Feb
+MONTH_SHORT_3,3월,Mar
+MONTH_SHORT_4,4월,Apr
+MONTH_SHORT_5,5월,May
+MONTH_SHORT_6,6월,Jun
+MONTH_SHORT_7,7월,Jul
+MONTH_SHORT_8,8월,Aug
+MONTH_SHORT_9,9월,Sep
+MONTH_SHORT_10,10월,Oct
+MONTH_SHORT_11,11월,Nov
+MONTH_SHORT_12,12월,Dec
+LANG_KO,한국어,한국어
+LANG_EN,English,English
+AUDIO_ON,소리 켜짐,Sound On
+AUDIO_OFF,음소거,Muted
+DESK_KENNELS,견사 보기,Kennels
+PICK_BROWSE_TITLE,오늘 견사,Today's kennels
+PICK_CLOSE,닫기,Close
+PICK_DETAIL_NONE,개를 고르면 메모가 보여요.,Select a dog to read its notes.
+PICK_DETAIL_META,{breed} · 아이와 지내기: {kids},{breed} · With kids: {kids}
+WALL_TITLE,입양 사진판,Adoption board
+WALL_COUNT,보낸 집 {sent} · 떠난 이름 {lost},Homes {sent} · Lost {lost}
+WALL_OPEN_HINT,눌러서 보호소 일지 보기,Click to open shelter log
+CHRONICLE_TITLE,보호소 일지,Shelter log
+CHRONICLE_HOMES,보낸 개,Dogs sent home
+CHRONICLE_LOST,지키지 못한 이름,Names left behind
+CHRONICLE_NONE_SENT,아직 보낸 개가 없어요.,No dogs sent home yet.
+CHRONICLE_NONE_LOST,아직 떠난 개가 없어요.,No names lost yet.
+CHRONICLE_STATUS_WELL,잘 지냄,Doing well
+CHRONICLE_STATUS_STRUGGLING,힘들어함,Struggling
+CHRONICLE_STATUS_RETURNED,돌아옴,Returned
+CHRONICLE_STATUS_WAITING,소식 기다림,Waiting
+CHRONICLE_DAY_SENT,{day}일 차 · {owner},Day {day} · {owner}
+CHRONICLE_DAY_LISTED,{day}일 차 명단,Listed day {day}
+CHRONICLE_CLOSE,닫기,Close
+EPILOGUE_TITLE,첫 닷새,The first five days
+EPILOGUE_SUB,첫 시청 평가가 끝났다. 아직 오지 않은 편지가 있다.,The first City Hall review is done. Some letters haven't come yet.
+EPILOGUE_WALL_TITLE,보낸 집들,Homes I chose
+EPILOGUE_LOST_TITLE,남겨진 자리,Empty kennels
+EPILOGUE_PENDING_TITLE,아직 오지 않은 편지,Letters still on the way
+EPILOGUE_PENDING_EMPTY,더 올 편지가 없어요.,No more letters are due.
+EPILOGUE_SEALED,{owner} 씨의 봉투,Envelope from {owner}
+EPILOGUE_UNSEAL,열어 보기,Open
+EPILOGUE_ARRIVES,{day}일 차 저녁 도착 예정,Due evening of Day {day}
+EPILOGUE_ARRIVES_END,한참 뒤에 온 편지,Came a long while later
+EPILOGUE_SUMMARY,보낸 개 {sent} · 돌아온 개 {returned} · 떠난 이름 {lost},Sent {sent} · Returned {returned} · Lost {lost}
+EPILOGUE_TEASER,편지는 보낸 날에서 며칠이 지나야 온다. 먼저 열어 봐도 된다.,Letters come a few days after the dog goes home. You can open them now.
+EPILOGUE_REPLAY_DAY,다른 날로 돌아가기,Revisit a morning
+DESK_KENNELS_LISTED,견사 보기 (명단 {n}),Kennels ({n} on list)
+WALL_COUNT_PENDING,보낸 집 {sent} · 오는 편지 {pending},Homes {sent} · Awaiting {pending}
+EVENING_MAIL_WAITING,아직 도착한 편지가 없어요. {dogs} 소식을 기다리고 있어요.,No letters yet. Waiting on news of {dogs}.
+EPILOGUE_MIRROR_ENVELOPE,봉투를 주머니에 넣었다. 그날 저녁에는 마트에서 동전을 세지 않았다.,I put the envelope in my coat. That night I paid for Mom's prescription without counting coins.
+EPILOGUE_MIRROR_RULES_LOST,내 서류철에는 경고 쪽지가 한 장도 없다. 새벽 명단에 있던 이름을 버스표 뒷면에 적어 본 적이 있다. 자리가 모자랐다.,There isn't one warning slip in my file. I tried writing the dawn-list names on the back of a bus ticket once. I ran out of ticket.
+EPILOGUE_MIRROR_BENT_SAVED,서랍에 빨간 쪽지가 쌓였다. 새벽 명단으로 나간 개는 없다.,There's a stack of red slips in my drawer. Nobody went on the dawn list.
+EPILOGUE_MIRROR_RETURNED,너무 빨리 찍은 도장이 있었다. 같은 목줄이 창구로 돌아왔다.,I stamped at least one folder too fast. The same leash came back over the counter.
+EPILOGUE_MIRROR_CLEAN,"경고 쪽지 없이, 명단으로 나간 개도 없이 끝났다. 소장은 표를 두 번 세어 봤다.","No red slips, and nobody lost to the list. Heather counted the sheet twice."
+EPILOGUE_MIRROR_HESITANT,도장을 들고 오래 망설인 날이 많았다. 뒤쪽 견사에는 아직 기다리는 개들이 있다.,I held the stamp too long over half the folders. Three kennels in the back still smell of wet kibble and unwashed blankets.
+DESK_OFFER_OTHER,다른 개 권하기,Offer another
+DESK_TIDY,정돈,Stack
+DESK_CLICK_NEXT,화면을 누르면 다음 손님을 불러요.,Click anywhere for the next guest.
+PICK_OFFER_TITLE,다른 개 권해 보기,Offer another dog
+BOARD_EMPTY_CAGES,비어 있는 견사 {n}칸,Open kennels: {n}
+RULEBOOK_CLOSE,닫기,Close
+RESULT_COLLAPSE_HINT,눌러서 접기,Click to close
+EVENING_SHELTER_NOTE_1,첫날이 끝났다. 소장이 문을 잠그며 말했다. '나도 첫 주엔 이름을 다 외웠어요. 내일은 날짜부터 봐요.',"First day done. Heather locked up. 'My first week, I knew every dog's name,' she said. 'Start with the dates tomorrow.'"
+EVENING_SHELTER_NOTE_2,불을 끄는데 청소 직원이 물그릇을 쌓고 있었다. 버스에서 나도 모르게 차표 뒷면을 읽었다.,The cleaner was stacking water bowls when I turned off the lights. On the bus I caught myself reading the back of my ticket.
+EVENING_SHELTER_NOTE_3,도장 손잡이를 오래 쥐어서 손목이 뻐근하다. 오늘은 손님이 자리에 앉기도 전에 거절 도장 쪽으로 손이 갔다.,My wrist aches from the wooden stamp handles. Today I caught myself reaching for the red pad before a man had even pulled up his chair.
+EVENING_SHELTER_NOTE_4,내일이 첫 시청 평가다. 복도에서 개한테 '3번 견사'라고 불렀다. 그래도 고개를 들었다.,First City Hall review tomorrow. In the hall I called a dog 'Kennel 3.' It looked up anyway.
+INTRO_DATE,"2026년 3월 4일, 첫 출근","March 4, First Day"
+INTRO_SPEAKER_SELF,나,You
+INTRO_SPEAKER_DIRECTOR,헤더 · 보호소 소장,Heather · Shelter Director
+INTRO_LINE_1,"이 년 동안 주말마다 여기 개들을 산책시켰다. 봉사로는 엄마 약값이 안 나와서, 오늘부터 유리창 안쪽에 앉는다. 전임자는 머그컵만 책상에 남긴 채 돌아오지 않았다.","For two years I came in on weekends to walk these dogs. Volunteering doesn't cover Mom's medicine, so today I'm sitting behind the glass. The last clerk left their mug on the blotter and never came back."
+INTRO_LINE_2,"소장 헤더예요. 견사는 열두 칸. 오늘 다섯 마리 있고, 내일부터 구조차가 매일 두세 마리씩 내려놓고 가요. 금방 차요. 날짜가 다 된 애부터 새벽 명단에 올라가고요.","I'm Heather. Twelve kennels — five are full today, and from tomorrow the county van drops off two or three more every morning. It fills up fast. When a dog's days run out, it goes on the dawn list."
+INTRO_LINE_3,4번 견사 감자는 이틀 남았고 열한 살 보리도 사흘뿐이에요. 다들 개가 좋아서 여기 앉아요. 나도 그랬고. 얼굴 보기 전에 계약서 날짜부터 봐요.,"Milo in Kennel 4 is down to two days, and eleven-year-old Hank only has three. Everybody takes this chair because they like dogs, myself included. Check the lease dates before you look at their faces."
+INTRO_NEXT,다음,Next
+INTRO_START,아침 게시판 보기,See the board
+INTRO_SKIP,건너뛰기 >>,Skip >>
+BOOTH_PROBES_LEFT,창구 {left}/{max},Desk {left}/{max}
+BOOTH_PROBES_EMPTY,이 손님에게 더 시간을 쓸 수 없어요. 이제 판정해야 해요.,No more time for this visitor. Stamp a verdict.
+BOOTH_TOOL_TITLE,창구 메모,Counter note
+BOOTH_TOOL_MEET,개 데려오기,Bring Dog
+BOOTH_TOOL_MEET_DONE,개가 와 있음,Dog at window
+BOOTH_MEET_TAG,"{dog}, 창구 앞",{dog} at the window
+BOOTH_MEET_GONE,"{dog}, 이미 다른 집으로 갔어요.",{dog} already went home with someone.
+BOOTH_MEET_BOND_PREFIX,(아침에 본 버릇) ,(From this morning) 
+BOOTH_MEET_WARM_DOG,"{dog}, 꼬리를 흔들며 매트로 올라와 손 냄새를 맡았다.",{dog} walked onto the mat with a loose tail and smelled the offered hand.
+BOOTH_MEET_WARM_REFLEX,"손님이 쪼그려 앉았다. '어유, 순하네.'","The visitor crouched. 'Oh, hello. You're easy, aren't you.'"
+BOOTH_MEET_UNEASY_DOG,"{dog}, 매트 앞에서 멈추더니 더 오지 않았다.",{dog} stopped short of the mat and stayed there.
+BOOTH_MEET_UNEASY_REFLEX,손님이 내밀었던 손을 거뒀다. '낯을 가리나 봐요.',The visitor took the hand back. 'Shy one.'
+BOOTH_MEET_HOSTILE_DOG,"{dog}, 문 쪽으로 뒷걸음질치며 낮게 으르렁거렸다.","{dog} backed toward the kennel door, growling low."
+BOOTH_MEET_HOSTILE_REFLEX,손님이 한 걸음 물러났다. '얘 원래 이래요?',The visitor stepped back. 'Does it always do that?'
+BOOTH_WALL_PHONE_TITLE,벽걸이 전화,Wall Phone
+BOOTH_CALL_LANDLORD,집주인,Landlord
+BOOTH_CALL_WORK,직장·이웃,Work / local
+BOOTH_CALL_REGISTRY,시청·병원,City / vet
+BOOTH_CALL_TAG,전화: {who},Phone: {who}
+BOOTH_CALL_ALREADY,이미 통화한 곳이에요.,Already called that line.
+BOOTH_CALL_FALLBACK_LANDLORD,계약서 적힌 주소 맞아요. 자세한 사정은 세입자한테 직접 물어보세요.,That's the right address on the lease. Ask the tenant directly for the rest.
+BOOTH_CALL_FALLBACK_WORK,근무는 성실하게 해요. 집안일까지는 저희가 잘 모르겠네요.,Shows up on time here. Couldn't tell you about their home life.
+BOOTH_CALL_FALLBACK_REGISTRY,동물보호 전산에 특이 민원이나 불법 이력은 올라와 있지 않아요.,Nothing flagged under animal welfare or municipal complaint records.
+BOOTH_TOOL_PROBE,직접 묻기,Talk to applicant
+BOOTH_TOOL_PROBE_DONE,물어봄,Already asked
+BOOTH_PROBE_ALREADY,이미 물어본 손님이에요.,You already asked this one.
+BOOTH_PROBE_NUDGE,(책상 위 서류와 방금 한 말이 어딘가 어긋난다.),(Something in their papers doesn't line up with what they just said.)
+BOOTH_PROBE_FALLBACK_Q,데려가시면 평소 하루 일과는 어떻게 되나요?,What does an ordinary weekday look like if you take this dog home?
+BOOTH_PROBE_FALLBACK_A,"별거 있나요. 아침저녁 밥 챙겨 주고, 시간 날 때 동네 한 바퀴 돌고. 남들 다 그렇게 키우잖아요.","Nothing fancy. Morning and evening meals, a walk around the block when I can. Same as everyone else."
+BOOTH_TOOL_INSPECT,모순 찾기,Cross-check
+BOOTH_TOOL_INSPECT_ON,두 곳 고르는 중...,Pick 2 spots...
+BOOTH_TOOL_INSPECT_Q,모순 찾기 (질문 {left}),Cross-check ({left} Qs)
+BOOTH_TOOL_INSPECT_ON_Q,두 곳 고르기 (질문 {left}),Pick 2 spots ({left} Qs)
+BOOTH_VERDICT_FOSTER,3일 임시보호 ({n}),3-day foster ({n})
+BOOTH_VERDICT_FOSTER_NONE,임시보호 소진,No foster left
+BOOTH_FOSTER_EXIT,사흘만 데려가 볼게요. 괜찮으면 서류 챙겨서 다시 올게요.,"Three days, okay. If it goes all right I'll come back with the rest of the papers."
+BOOTH_FOSTER_TOAST,"3일 임시보호: {dog}, 오늘 명단에서 빠졌어요. 수당은 없고 시청 입양 수에도 안 들어가요.","3-day foster: {dog} is off today's list. No bonus, and City Hall doesn't count it."
+BOOTH_STAMP_FOSTER,임시보호,FOSTER
+BOOTH_REPORT_COVER,비상 신고,Report
+BOOTH_REPORT_ARMED,한 번 더 눌러 신고,Click again to report
+BOOTH_REPORT_CANCEL,신고를 취소했어요.,Report cancelled.
+BOOTH_REPORT_RIGHT,신고가 접수됐어요. 동물보호 감시원이 출동해요. (+10),Report taken. Animal Control is on the way. (+10)
+BOOTH_REPORT_WRONG,죄 없는 손님을 신고했어요. 경고 쪽지가 나와요.,That visitor broke no law. A warning slip is coming.
+KENNEL_PET_HINT,강아지를 눌러 아침 인사를 나누세요,Click a dog to say morning hello
+KENNEL_PET_BTN,쓰다듬기,Pet
+KENNEL_PET_DONE,손길을 반긴다,Warms up to you
+KENNEL_PET_DAYS_LEFT,안락사 기한 D-{n},Days left: {n}
+KENNEL_PET_LISTED,오늘 안락사 명단,On today's list
+KENNEL_PET_FALLBACK_1,손등을 내밀자 코를 톡 대고 꼬리를 살랑 흔든다.,Nudges your hand with a cool nose and gives a gentle tail wag.
+KENNEL_PET_FALLBACK_2,귀 뒤를 쓰다듬자 눈을 지그시 감고 숨을 길게 내쉰다.,"Closes its eyes slowly as you scratch behind its ears, letting out a long sigh."
+KENNEL_PET_FALLBACK_3,잠깐 멈칫하더니 조심스럽게 앞발을 철창 가까이로 내민다.,"Pauses a second, then sets one paw near the kennel bars."
+KENNEL_BOND_FALLBACK,사람 손의 온기와 말투에 유난히 민감하게 반응하는 아이다.,Pays close attention to how gently a stranger speaks and moves.
+RADIO_TITLE,보호소 탁상 라디오 · 동네 소식,Desk radio · local news
+RADIO_REPORT_BREEDER,[지역 소식] 갈대밭로의 무허가 번식장이 오늘 단속됐습니다. 나온 개들은 시내 보호소들이 나눠 맡습니다.,[Local news] County officers raided an unlicensed kennel off Reedfield Road today. The dogs are being split between the city's shelters.
+RADIO_REPORT_WRONG,[지역 소식] 엘름가 보호소를 찾은 시민이 잘못 신고를 당했다며 민원을 냈습니다. 시청은 경위를 알아보고 있다고 합니다.,[Local news] A visitor to the Elm Street shelter has filed a complaint after being reported by mistake. City Hall says it is looking into it.
+RADIO_FOSTER_NEWS,[보호소 단신] 엘름가 보호소의 {dog}가 오늘 사흘 임시보호를 나갔습니다. 사흘 뒤 정식 입양 여부가 결정됩니다.,[Shelter notice] A dog named {dog} left the Elm Street shelter today on a three-day trial foster.
+RADIO_ADOPTED_NEWS,[저녁 방송] 오후 마감 전 엘름가 보호소에서 개 {n}마리가 새 가족을 만났습니다. 밤사이 비워 둔 견사를 정리 중입니다.,[Evening radio] {n} dogs left the Elm Street kennels with new owners before closing time. Staff are hosing down the empty runs tonight.
+RADIO_LISTED_SILENCE,[심야 라디오] 새벽엔 영하로 떨어집니다. 엘름가 보호소에서는 아침 6시에 {n}마리의 보호 기한이 끝납니다.,"[Late radio] It drops below freezing before dawn. At the Elm Street shelter, the hold runs out for {n} unclaimed dogs at 6 a.m."
+RADIO_QUIET_DAY,[심야 라디오] 자정 넘어 강변 도로에 안개가 끼겠습니다. 내일 첫차는 정상 운행합니다.,[Late radio] Fog settling over the river road past midnight. Morning buses still running on schedule.
+BOARD_NUMB_CAGE,{n}번 견사 {name},"{name}, kennel {n}"
+BOARD_NUMB_HINT,쓰다듬으면 이름이 떠올라요,Pet a dog to remember the name
+BOOTH_NUMB_STAMP_1,(얼굴을 오래 보지 않고 도장을 찍었다. 첫날보다 손이 빨라졌다.),(Stamped without looking up for long. My hand is faster than it was on the first day.)
+BOOTH_NUMB_STAMP_2,(서류 모서리만 넘기고 도장을 눌렀다. 소장이 이렇게 하는 걸 본 적이 있다.),"(Turned the corners, dropped the stamp. I've seen Heather do it like this.)"
+WALL_DAY1_NOTE,집으로 간 개들 사진을 여기 붙여요.,Photos of the dogs that go home get pinned here.
+WALL_DAY1_BONDED,아침에 인사한 개: {n}마리,Dogs you greeted this morning: {n}
+DESK_STAMP_PAD,도장을 누르거나 서류 위로 끌어 찍으세요,"Click stamp, or drag onto application"
+DESK_ASK_INLINE,질문하기,Ask this
+DESK_ASK_INLINE_Q,질문하기 ({left}회 남음),Ask this ({left} left)
+DESK_SHORTCUTS_TIP,우클릭 · C : 교차 확인\n서류와 나무 도장을 직접 끌어 놓으세요,Right-click or C · Cross-check\nDrag papers & wooden stamps freely
+DAY5_DIR_JESSE_APPROVE,"지우 서류 해 줬네요. 그런 눈으로 보지 마요. 와요, 시청 평가표 왔어요.","You signed Jesse's folder. Don't look at me like that. Come on, City Hall's sheet is here."
+DAY5_DIR_JESSE_REJECT,지우가 주차장에서 문자했어요. 평가 한 시간 전에 내 조카를 돌려보냈더군요. …규칙대로 한 거 알아요. 와서 평가표나 봐요.,"Jesse texted me from the parking lot. You turned down my niece an hour before the review. I know, it's the rule. Come and read the sheet."
+DAY5_DIR_JESSE_FOSTER,조카한테 사흘짜리 임시보호를 끊어 줬네요. 시청은 그거 안 세요. 알고 그런 거죠? 와서 평가표 봐요.,You gave my niece a three-day foster slip. City Hall doesn't count those. I think you knew that. Come and read the sheet.
+DAY5_DIR_JESSE_REPORT,내 조카를 신고했더군요. 네 시부터 계속 경찰이랑 통화했어요. 평가표는 내 책상에 있어요. 혼자 봐요.,You reported my niece. I've been on the phone with the police since four. The sheet's on my desk. Read it without me.
+EVENING_UNFOLD_NOTE,첫날 퇴근 메모 펼치기,Open shift journal (Day 1)
+DESK_HELP_CROSSCHECK,서류나 대화에서 서로 어긋나는 두 곳을 누르세요. 우클릭이나 Esc로 취소해요.,"Click two lines that disagree, on the papers or in the log. Right-click or Esc to cancel."
+DESK_HELP_MATCH,두 곳이 어긋나요. '질문하기'를 누르세요.,Those two disagree. Click 'Ask this'.
+DESK_HELP_NO_Q,두 곳이 어긋나요. 그런데 이 손님에게 물을 기회는 다 썼어요.,"Those two disagree, but you have no questions left for this visitor."
+EPILOGUE_SCROLL_ALL,스크롤해 {n}마리 모두 보기,Scroll to view all {n}
+RULEBOOK_REPORT_NOTE,경찰 신고 기준: 무허가 번식·뇌물·신분증 위조 같은 현행 불법 행위만 신고해요. 규칙 위반이나 과거 파양·유기 이력은 '거절'을 눌러요.,"Emergency Police Report: ONLY for active crimes (unlicensed breeding mills, bribery, forged paperwork or IDs). For rule breaks or past surrenders/abandonment, use Reject."
+BOOTH_REPORT_ARM_HINT,"신고는 불법 번식, 뇌물, 위조에만 써요. 규칙 위반은 거절하세요. 신고하려면 한 번 더 누르세요.","Reports are for illegal breeding, bribes and forged papers. For broken rules, reject. Click again to report."
+RESULT_WARNING_REASON,경고 사유,Warning reason
+KENNEL_SAY_HI,인사하기,Say hi
+KENNEL_BONDED_TAG,♥ 손길을 반긴다,♥ Warms up to you
+DESK_SENT_TOAST,"입양 승인: {dog}, {name} 님과 함께 나갑니다.",Approved: {dog} is going home with {name}.
+EVENING_SHELTER_NOTE_5,첫 평가가 끝났다. 소장이 전화기 옆에 노란 메모지를 붙였다. 내일부터는 통화한 걸 다 적어야 한다.,"First review done. Heather taped a yellow pad next to the desk phone. From tomorrow, every call gets written down."
+EVENING_SHELTER_NOTE_6,내일부터 받을 재직 증명서 견본이 책상에 있다. 예약 장부에 본 적 있는 이름이 하나 있다.,There's a sample employment letter on the desk for tomorrow. One name in the appointment book I've seen before.
+EVENING_SHELTER_NOTE_7,서류함 옆에 군 지도가 붙어 있다. 누가 갈대밭로에 연필로 밑줄을 두 번 그어 놨다. 나는 아니다.,"There's a county map by the filing cabinet. Somebody underlined Reedfield Road twice, in pencil. It wasn't me."
+EVENING_SHELTER_NOTE_8,소장이 복도에서 전화를 받고 오더니 누가 자기 도시락을 먹었느냐고 물었다. 도시락은 소장 책상에 있었다. 두 번째 평가까지 이틀.,"Heather took a call in the back hall, then came out and asked who ate her lunch. It was on her desk. Two days to the second review."
+EVENING_SHELTER_NOTE_9,"내일이 두 번째 평가다. 나올 때 소장 방에 불이 켜져 있었다. 안락사 칸을 지우개로 지우는데, 종이가 벌써 얇아져 있었다.","Second review tomorrow. Heather's light was on when I left. She was erasing something in the euthanasia column, and the paper had already gone thin."
+EVENING_SHELTER_NOTE_10,이제 견사 걸쇠는 안 보고도 건다. 문 옆 고리에 트럭 열쇠가 걸렸다. 내일부터 동구 씨가 하루 한 집은 직접 가 볼 수 있다.,"I can do the kennel latches without looking now. The truck keys are on a hook by the door. From tomorrow, Samir can go and see one home a day."
+EVENING_SHELTER_NOTE_11,동구 씨가 뒷문 앞에 장화를 벗어 뒀다. 끈까지 진흙이다. 집에 오니 소금통 밑에 가정통신문이 작게 접혀 있었다. 준이는 자는 척했다.,"Samir left his boots by the back door, mud up to the laces. At home there was a school flyer folded small under the salt shaker. Danny pretended to be asleep."
+EVENING_SHELTER_NOTE_12,비가 왔다. 시청에서 공문이 왔다. 내일부터 혼자 사는 예순다섯 이상은 보증인이 있어야 한다.,"It rained. A memo came from City Hall. From tomorrow, anybody sixty-five or over who lives alone needs a guarantor."
+EVENING_SHELTER_NOTE_13,"이틀 남았다. 소장 말이, 전임자는 잘린 게 아니란다. 열나흘째 되던 날 사물함에 열쇠를 넣고 집에 갔다고 한다.",Two days left. Heather says the last clerk wasn't fired. He put his keys in the locker on Day 14 and went home.
+EVENING_SHELTER_NOTE_14,"하루 남았다. 외투를 걸다가 봤는데, 옷걸이에 아직 전임자 이름이 붙어 있다. 내 이름표는 그 위에 붙인 거였다.",One day left. When I went to hang up my coat I saw the last clerk's name is still on the hook. Mine was taped over it.
+EVAL_NEXT_FINAL,불 끄기,Lock up
+FULL_END_TITLE,열닷새,Fifteen days
+FULL_END_SUB,평가 세 번이 끝났다. 편지는 아직도 온다.,Three reviews done. The letters are still coming.
+FULL_END_SHELTER_OPEN,보호소는 내일도 문을 연다. 견사 {cages}칸. 소장은 벌써 아침 게시판을 지우고 있다.,"The shelter opens tomorrow, same as today. {cages} kennels. Heather is already wiping the morning board."
+FULL_END_SHELTER_SHRUNK,보호소는 남았다. 견사는 이제 {cages}칸이다. 자물쇠 채운 칸에는 아직 물그릇이 들어 있다.,"The shelter is still here, with {cages} kennels. The padlocked ones still have water bowls inside."
+FULL_END_SHELTER_CLOSED,소장이 유리문 안쪽에 폐쇄 공문을 붙였다. 아침에 군 보호소 차가 와서 남은 개를 실어 간다. 거기가 여기보다 나은지는 아무도 말해 주지 않았다.,Heather taped the closure notice inside the glass. The county van comes in the morning for the dogs that are left. Nobody could tell me if the county is better or worse.
+FULL_END_MOM_HOME,엄마가 식탁까지 걸어 나와 국을 한 그릇 다 먹었다. 싱겁다고 했다.,Mom walked to the table and finished a whole bowl of soup. She said it needed salt.
+FULL_END_MOM_HOSPITAL,엄마는 아직 병실에 있다. 오늘은 산소 줄을 떼고 개들 안부를 물었다.,"Mom is still on the ward. They took the oxygen off today, and she asked about the dogs."
+FULL_END_MOM_GONE,엄마 약통은 아직 못 버렸다. 저녁상에 숟가락을 세 개 놓았다가 하나를 도로 넣었다.,I haven't thrown out Mom's pill bottles. I put three spoons on the table tonight and put one back.
+FULL_END_SIBLING_TRIP,준이가 수학여행에서 무릎까지 흙투성이로 돌아왔다. 선물이라고 휴게소 열쇠고리를 줬다. 개 모양이라는데 귀가 하나 떨어졌다. 집 열쇠를 거기 달았다.,"Danny came back from the class trip with mud up to his knees. He brought me a gas-station keychain, a dog with one ear already gone. My house keys are on it."
+FULL_END_SIBLING_WORK,준이는 편의점 일을 계속한다. 첫 월급으로 자기 운동화를 샀다. 내 양말도 한 켤레 있었다.,Danny kept the store job. He bought himself sneakers with the first pay. There was a pair of socks in the bag for me.
+FULL_END_SIBLING_QUIET,준이가 설거지를 하고 내일 알람을 맞춰 줄지 물었다. 수학여행 얘기는 그 뒤로 한 번도 안 했다.,Danny did the dishes and asked if I wanted the alarm set. He hasn't brought up the class trip again.
+FULL_END_INTEGRITY_CLEAN,"봉투는 하나도 받지 않았다. 장부도 있는 그대로 넘겼다. 사물함에는 전임자가 붙인 쪽지가 아직 있다. ""서류를 먼저 읽을 것.""","I never kept an envelope, and every sheet went to City Hall as stamped. When the county audited every shelter in the district after the Reedfield story broke, our March ledger was the only one that checked out."
+FULL_END_INTEGRITY_MOVED,"장부에는 ""이관""이라고 적힌 줄이 있다. 내가 적었다. 그 개들이 어디로 갔는지 물어본 사람은 없다.",Some lines in the ledger say 'Transferred' in my handwriting. Every morning I open the Citizens' Daily before I pour the coffee.
+FULL_END_INTEGRITY_BRIBE,봉투에 든 돈은 약값과 밥값으로 썼다. 시청은 묻지 않았다. 준이는 물었다.,"Two refills of Mom's inhalers and four bags of groceries came out of that envelope. City Hall never asked about it; Danny did, when he found the pharmacy receipt in my coat before the wash."
+FULL_END_INTEGRITY_BREEDER,"내가 한 신고가 경찰 기록에 남았다. 조서에 이름을 두 번 적었고, 둘째 번에는 글씨가 괜찮았다.",There's a police report with my name on it. I had to sign twice. The second one looks better.
+FULL_END_STATS,보낸 개 {sent} · 돌아온 개 {returned} · 떠난 개 {lost} · 신고 {reported} · 경고 {warnings},Sent home {sent} · Returned {returned} · Lost {lost} · Reported {reported} · Warnings {warnings}
+FULL_END_HOUSEHOLD_HEAD,집과 기록의 결말,Home & Desk Ledger
+BOOTH_CALL_GUARANTOR,보증인,Guarantor
+BOOTH_CALL_FALLBACK_GUARANTOR,"네, 보증인 맞아요. 서류에 적은 내용 그대로예요.","Yes, I'm the guarantor on the form. Everything written there is right."
+DESK_VISIT_LEFT,방문 {n}회,Visit ({n})
+DESK_BACK_VISIT,또 왔어요. 어제 방문한 기록은 올라왔나요?,Hello again. Is the visit report in yet?
+DESK_BACK_NOTES,(어제 받아 적은 쪽을 다시 폈다.),(Turned back to yesterday's page.)
+DESK_VISIT_USED,오늘 가정방문은 이미 사용했습니다.,Already used today's home visit.
+EPILOGUE_MIRROR_CLEAN_BALANCE,규칙을 지켰고 개들도 집에 갔다. 벽에 사진 붙일 자리가 모자란다.,The papers were in order and the dogs still went home. The photo wall is running out of room.
+FULL_END_DIRECTOR_CLOSE,"소장이 불을 끄며 말했다. ""내일 여덟 시."" 뒤에서 개가 한 번 짖었고, 소장이 대답했다. ""너도.""","Heather got the lights. 'Eight o'clock,' she said. A dog barked in the back. 'You too,' she told it."
+KENNEL_PET_PROMPT,문을 열기 전에 철창 너머로 인사를 건네 보세요.,Reach through the kennel gate and say hello before the desk opens.
+RULEBOOK_FOSTER_NOTE,"3일 임시보호는 하루 한 번이에요. 서류에 작은 흠(몸무게, 옛 주소 신분증, 빠진 동의서)이 있는 괜찮은 집에 개를 사흘 맡겨 안락사 명단에서 빼요. 수당이 없고 목표와 시청 입양 수에도 안 들어가요. 남의 계약서나 반려동물 금지 집이면 경고가 나오고 개는 돌아와요.","3-day foster, once a day. For a decent home with a small problem in the papers: weight limit, old ID address, missing consent. It takes the dog off today's list. It pays nothing and doesn't count toward the goal or City Hall's adoptions. Someone else's lease or a no-pets clause still gets a warning, and the dog comes back."
+DAY5_DIR_JESSE_REJECT_DIRTY,지우가 주차장에서 문자했어요. 하필 오늘 그 서류에서 지킬 규칙을 찾았네요. 와서 평가표나 봐요.,"Jesse texted me from the parking lot. All those slips today, and hers is the folder you read properly. Come and see the sheet."
+BOARD_REPRIEVED,빈 칸이 넉넉해서 {names}의 날짜를 하루 미뤘어요.,"Room to spare, so one more day for {names}."
+RADIO_ADOPTED_ONE,[저녁 방송] 오늘 엘름가 보호소 창구에서는 개 한 마리가 집으로 갔습니다. 나머지 견사 불은 일찍 꺼졌습니다.,[Evening radio] Just one adoption cleared the Elm Street desk before five. The kennel lights went off early tonight.
+RADIO_LISTED_SILENCE_ONE,[심야 라디오] 새벽엔 영하로 떨어집니다. 엘름가 보호소에서는 아침 6시에 한 마리의 보호 기한이 끝납니다.,"[Late radio] It drops below freezing before dawn. At the Elm Street shelter, the hold runs out for one unclaimed dog at 6 a.m."
+RADIO_TOWN_D1,[기상 단신] 밤사이 강변 다리 위로 살얼음이 얼겠습니다. 새벽 전 도로가 미끄럽겠습니다.,[Weather] Freezing mist along the river bridge overnight. Roads will glaze before dawn.
+RADIO_TOWN_D2,[시청 공지] 이번 주 시의회 예산 소위원회가 복지·보호소 항목 심사에 들어갑니다.,"[City notice] Town council opens its spring budget review this week, including municipal shelter funding."
+RADIO_TOWN_D3,[동네 소식] 엘름가 제과점이 내일부터 아침 7시 개점으로 시간을 앞당깁니다.,[Town news] Elm Street Bakery moves to a 7 a.m. opening starting tomorrow morning.
+RADIO_TOWN_D4,[분실 공고] 정오쯤 소나무길 근처에서 색 바랜 빨간 목줄을 한 작은 개가 발견됐습니다. 주인은 시청으로 연락하시기 바랍니다.,"[Lost and found] A small dog in a faded red collar was seen near 3rd Street around noon. If it's yours, call City Hall."
+RADIO_TOWN_D5,[기상 단신] 이번 주는 찬바람이 잦아들겠습니다. 낮에는 외투가 필요 없겠습니다.,[Weather] The cold wind lets up this week. You can leave the heavy coat at home by noon.
+RADIO_TOWN_D6,[시청 공지] 최근 위조 임대계약서 민원이 늘어 민원 창구 확인 절차가 강화됩니다.,[City notice] Municipal offices report a rise in altered rental agreements and are tightening phone checks.
+RADIO_TOWN_D7,[교통 안내] 갈대밭로 건널목 보수 공사로 내일 오전 버스가 10분 돌아갑니다.,[Transit] Rail crossing repairs on Reedfield Road will add ten minutes to the morning bus tomorrow.
+RADIO_TOWN_D8,[지역 소식] 동물보호과에 시 외곽 무허가 번식장 제보가 두 건 들어왔습니다.,[Local news] Animal Control has received two tips about unlicensed backyard kennels outside town.
+RADIO_TOWN_D9,[지역 소식] 동물보호과가 갈대밭로 두 집을 찾아갔지만 문을 열어 주는 사람이 없었다고 합니다.,[Local news] Animal Control knocked at two addresses on Reedfield Road today. Nobody came to the door.
+RADIO_TOWN_D10,[분실 공고] 이달 들어 작은 개가 없어졌다는 신고가 네 건째입니다. 마지막은 강가로 세탁소 앞입니다.,[Lost and found] That makes four small dogs reported missing this month. The last one was outside the laundromat on Riverside Drive.
+RADIO_TOWN_D11,[동네 단신] 강변 다리 보수 작업으로 내일 오전까지 한 차선이 통제됩니다.,[Transit] Bridge resurfacing closes one westbound lane until noon tomorrow.
+RADIO_TOWN_D12,[동네 소식] 학교 봄 수학여행 신청서와 참가비는 내일 아침까지입니다.,[Town news] School spring trip slips and fees are due tomorrow morning.
+RADIO_TOWN_D13,[지역 소식] 갈대밭로 창고 건물 두 곳이 빈집 점검 대상에 올라 시청 직원이 방문했습니다.,[Local news] Code officers tagged two vacant outbuildings off Reedfield Road for inspection this week.
+RADIO_TOWN_D14,[기상 단신] 내일 아침 안개가 짙게 끼겠지만 정오 무렵에는 맑은 봄 날씨가 이어집니다.,"[Weather] Heavy morning fog along the creek tomorrow, clearing into mild spring sun by noon."
+RADIO_TOWN_D15,[시청 공지] 시의회가 내일 오전 보호소 예산안을 표결합니다.,[City notice] Town council votes on the shelter's budget tomorrow morning.
+FAMILY_SIBLING_0_V2,준이가 운동화 밑창이 벌어졌다고 보여 줬다. 테이프로 붙여 줬다.,"Danny propped his sneaker on a chair to show me the flapping sole, so we patched it with duct tape."
+FAMILY_SIBLING_0_V3,준이가 국을 두 그릇 먹었다. 수학은 47점이라고 나중에 말했다.,"Danny had two bowls of soup, then told me about the 47 in math."
+FAMILY_SIBLING_0_V4,"식탁에 준이 쪽지가 붙어 있었다. ""국 데워 먹음. 내일 수학 쪽지시험.""","Sticky note on the microwave from Danny: 'Heated the soup. Math quiz first period, don't wake me late.'"
+FAMILY_SIBLING_0_V5,준이가 충전기를 빌려 달라더니 자기 방에 꽂아 두고 잔다.,Danny borrowed my charger. It now lives in his room.
+FAMILY_SIBLING_0_V6,준이가 거실 불을 켜 둔 채 잠들었다. 교과서 옆에 강아지 사진 전단지가 접혀 있었다.,Danny fell asleep with the living room lamp on — math notebook open over a folded shelter flyer.
+FAMILY_SIBLING_0_V7,"준이가 사회 숙제로 식구들 직업을 적어 오라고 했단다. 나는 ""서류""라고 적혔다.",Danny had to fill out a parent-guardian job line on his high school lunch form. Mine says 'papers'.
+FAMILY_SIBLING_0_V8,준이가 엄마 몰래 남은 반찬을 다 먹었다. 나한테는 들켰다.,Caught Danny eating cold noodles straight out of the fridge container with a fork so he wouldn't dirty a bowl.
+FAMILY_MOTHER_0_V2,엄마가 식은 커피로 약을 먹고는 그게 그거라고 했다.,Mom took her pills with cold coffee and said it was the same thing.
+FAMILY_MOTHER_0_V3,엄마가 약을 챙겨 먹고 일찍 불을 껐다. 어제보다 숨소리가 고르다.,Mom took her pills on time and turned in early. Her breathing sounded steadier from the hall.
+FAMILY_MOTHER_0_V4,엄마가 마트 전단지를 보다가 파 값을 보고 웃었다.,Mom spent twenty minutes circling grocery coupons and arguing out loud with the price of eggs.
+FAMILY_MOTHER_0_V5,부엌 싱크대에 씻어 둔 컵이 두 개 엎어져 있었다. 엄마가 저녁을 미리 데워 두고 들어갔다.,Two clean mugs upside down by the sink. Mom had warmed the leftovers before turning in.
+FAMILY_MOTHER_0_V6,엄마가 수건을 다 개어 놓고 잤다. 내 건 아직도 삼등분으로 갠다.,Mom folded all the towels and went to bed. She still folds mine in thirds.
+FAMILY_MOTHER_0_V7,엄마가 오늘 온 개들 얘기를 해 달라고 했다.,"Mom wanted to hear about the dogs, so I told her about the good ones."
+FAMILY_MOTHER_0_V8,엄마가 준이 바지 단을 내렸다. 또 컸다고.,Mom let down the hem on Danny's pants. He grew again.
+FAMILY_SIBLING_1_V2,준이가 물만 마시고 방으로 들어갔다.,Danny drank a glass of water and went to his room.
+FAMILY_SIBLING_1_V3,준이가 배 안 고프다며 먼저 불을 껐다.,Danny said he wasn't hungry and turned his light off early.
+FAMILY_SIBLING_1_V4,준이가 냉장고를 열어 보고 도로 닫았다.,Danny opened the fridge and shut it again.
+FAMILY_MOTHER_1_V2,엄마가 약통을 흔들어 보고 서랍에 다시 넣었다.,Mom checked the empty pill bottle and set it back in the drawer.
+FAMILY_MOTHER_1_V3,새벽에 부엌 물소리가 났다. 엄마가 기침을 참으려고 찬물을 마신 모양이다.,Heard the kitchen tap run twice past midnight. Mom was up trying to settle her cough.
+FAMILY_MOTHER_1_V4,엄마가 괜찮다고 했다. 목이 쉬어 있었다.,Asked how her chest felt. Mom waved me off without opening her eyes.
+DOC_TAB_ENVELOPE,봉투,Envelope
+DESK_AUDIT_BONUS_TOAST,서류 어긋남 확인,Discrepancy noted.
+LEDGER_AUDIT,꼼꼼한 확인 ({n}건),Clean paperwork ({n})
+BOARD_SPARE_AFTER_VAN,"빈 칸 {n}개, 내일 구조차로 {van}마리",Open kennels: {n}. On tomorrow's van: {van}
+FAMILY_RENT_EVICTION,집주인이 현관문에 일주일 안으로 집을 비워 달라는 퇴거 통지서를 붙여 뒀다.,The landlord taped a seven-day vacate notice to the apartment door.
+FULL_END_RENT_EVICTED,"월세가 두 번 밀렸다. 일요일까지 나가야 한다. 준이가 상자에 ""부엌""이라고 쓰고 자기 만화책을 넣었다.",We missed the rent twice. We have until Sunday. Danny wrote KITCHEN on a box and packed his comics in it.
+FULL_END_RENT_LATE,월세 45달러가 밀려 있다. 다음 달 월급에서 나간다.,We're forty-five dollars behind on the rent. It comes out of next month.
+LEDGER_RETURN,반환견 재입소 수수료 ({n}건),Returned dog intake ({n})
+DAY1_CLERK_LETTER_FROM,전임 직원이 남긴 편지 · 창구 인주함 아래,Note from the last clerk · left under the ink pad
+DAY1_CLERK_LETTER_BODY,"계약서는 꼭 뒷장까지 넘겨 봐. 노견들도 챙기고, 보리는 겨울 시멘트 바닥을 싫어해. 누가 계약서 밑으로 두꺼운 봉투를 밀어 넣으면, 소장님 앞에서 망설이는 티 내지 마. 난 딱 2주 버텼어. 행운을 빌어.","Flip every lease to the back page, and keep an eye on the older dogs. Hank hates the winter cement. If someone slides a thick envelope under the lease, don't let Heather see you hesitate. I lasted two weeks behind that glass. Good luck."
+EVENING_MAIL_WAITING_SHORT,소식을 기다리는 중: {dogs},Waiting on news of {dogs}.
+FAMILY_SIBLING_2_V2,준이가 식탁을 안 차렸다. 차릴 게 없으니까.,"Danny stood in front of the open cupboard for a full minute shuffling the salt behind the vinegar, then grabbed his hoodie and went to study on the porch."
+FAMILY_SIBLING_2_V3,준이 교복 주머니에서 급식 빵 봉지가 나왔다. 반은 엄마 머리맡에 있었다.,Found a bread wrapper from school in Danny's jacket. The other half was by Mom's bed.
+FAMILY_SIBLING_2_V4,준이가 급식비 얘기를 하려다 말았다.,Danny started to say something about lunch money and stopped.
+FAMILY_MOTHER_2_V2,엄마가 오후 내내 누워 있었다. 방에 불을 안 켰다.,Mom stayed in bed all afternoon with the lamp off.
+FAMILY_MOTHER_2_V3,엄마가 물을 한 모금 마시다 기침이 터져 한참 숨을 골랐다.,"Mom took a sip of water, coughed hard, and sat still catching her breath."
+FAMILY_MOTHER_2_V4,엄마가 식탁까지 나오다 벽을 짚고 다시 방으로 들어갔다.,"Mom reached the hallway, leaned against the wall, and went back to bed."
+FAMILY_MOTHER_3_V2,엄마 숨소리가 문 밖에서도 들린다. 이마에 찬 수건을 올려 두었다.,You can hear Mom breathing from the hall. I laid a cold cloth across her forehead.
+FAMILY_MOTHER_3_V3,엄마가 눈을 감은 채 손만 내밀어 약통이 아직 있냐고 물었다.,"With her eyes closed, Mom asked if there was anything left in the bottle."
+FAMILY_MOTHER_3_V4,엄마 기침이 밤새 그치지 않았다. 병원에 가야 한다.,Mom's cough didn't stop all night. She needs a doctor.
+FAMILY_HOSPITAL_UNPAID_V2,병원 원무과에서 미납 안내 문자가 왔다. 읽고 전화기를 엎어 놨다.,The hospital billing desk texted me the balance. I put the phone face down.
+FAMILY_HOSPITAL_UNPAID_V3,수납 창구 앞을 그냥 지나쳐 나왔다.,I walked past the hospital cashier without stopping.
+FAMILY_HOSPITAL_UNPAID_V4,간호사가 다음 주 약 처방 전에 보호자 확인이 필요하다고 전했다.,The nurse said the billing office needed a family signature before next week's prescription.
+EPILOGUE_MIRROR_CHAOS,"서랍에는 빨간 쪽지가, 게시판에는 지워진 이름이 남았다.","Red slips thick in my drawer, and chalk dust from the dawn board still under my nails."
+EPILOGUE_MIRROR_SLIPS,빨간 쪽지를 받고도 계속 도장을 찍었다. 소장은 나중에는 봉투째로 놓고 갔다.,The red slips kept coming and I kept stamping. By the end Heather left them on my chair.
+EPILOGUE_MIRROR_HEAVY_LOSS,아침마다 게시판에서 이름을 지웠다. 분필이 하나 다 닳았다.,I wiped a lot of names off the morning board. We went through a whole stick of chalk.
+RESULT_ANSWER_HIDDEN,안 물어봄,Not asked
+HOME_NOTE_DIED_CLOSE,쪽지를 접어 주머니에 넣기,Fold the note and put it in your pocket
+RESULT_DIRECTOR_NONE_TIGHT,한 마리도 안 나갔어요. 빈 칸은 {n}개. 내일 구조차 다녀간 뒤에 다시 세어 보세요.,Not one dog out. Open kennels tonight: {n}. Count them again after the van's been.
+RESULT_DIRECTOR_NONE_ROOM,"한 마리도 안 나갔네요. 알아요, 아직 {n}칸 비었죠. 칸이 급한 게 아니라 애들 날짜가 급한 거예요.","Not one dog out. I know, we've got {n} kennels empty. I'm looking at the dates on their cards."
+RESULT_DIRECTOR_NONE_LISTED,{dog} 이름이 오늘 명단에 있었어요. 온 사람은 다 빈손으로 갔고요. 새벽엔 내가 나올게요. 들어가요.,{dog} was on this morning's list. Everybody who came in today left with empty hands. I'll come in for it at dawn. Go home.
+RESULT_DIRECTOR_NONE_SECOND,이틀째 한 마리도 안 나갔어요. 시청에서 오늘 기본급은 안 준대요. 내가 정한 거 아니에요.,"Two days, nobody out. City Hall's holding your base pay tonight. Don't look at me, I got the same form."
+RESULT_DIRECTOR_NONE_THIRD,사흘째예요. 오늘부터는 벌금이에요. 시청에서 창구에 누가 앉아 있긴 하냐고 전화가 왔어요.,Three days. They've started fining the desk. A man from City Hall called to ask if anyone was sitting at it.
+RESULT_DIRECTOR_NONE_LAST,나흘이에요. 내일도 빈손이면 동구 씨를 여기 앉혀야 해요. 그 사람은 누구한테도 안 된다는 말을 못 해요.,Four days. One more and I have to put Samir in that chair. He can't say no to anybody.
+RESULT_DIRECTOR_NONE_FIRED,열쇠는 사물함에 넣어 두고 가요. 닷새 동안 나쁜 집에는 한 마리도 안 보냈네요. 좋은 집에도요.,"Leave your keys in the locker. Five days, and not one dog went to a bad home. Or to any home."
+RESULT_DIRECTOR_NONE_FOSTER,임시보호 하나네요. 사흘은 벌었어요. 시청 표에는 쓸 칸이 없어서 오늘은 0으로 올려요.,"One foster. That's three nights for one dog. City Hall's sheet has no line for it, so I'm writing zero."
+RESULT_DIRECTOR_MOTHER,동생이 아침 일곱 시에 여기로 전화했어요. 왜 말 안 했어요. 집계는 내가 할게요. 내일은 늦게 나와요.,Your brother called the front line at seven. Why didn't you say anything? I'll do the count tonight. Come in late tomorrow.
+LEDGER_IDLE,한 마리도 안 나간 날 ({n}일째),No dogs out (day {n} in a row)
+EVAL_DIRECTOR_GOOD_DAY10,이번에도 통과예요. 현병수 씨가 커피를 다 마시고 갔어요. 처음 있는 일이에요.,Passed again. Victor Deluca finished his coffee this time. He never finishes his coffee.
+EVAL_DIRECTOR_FAIR_DAY10,"또 그럭저럭이래요. 칸은 그대로예요. 나는 그 말이 제일 싫어요, 그럭저럭.","""Adequate."" That's the whole review, one word. We keep the kennels we have."
+EVAL_DIRECTOR_GOOD_DAY15,마지막 표도 통과예요. 봉투째로 액자에 넣을까 봐요. 농담이에요. 액자 살 돈은 없어요.,"Last sheet, and we passed. I thought about framing it. Then I priced a frame."
+EVAL_DIRECTOR_GOOD_UP_DAY15,시청에서 예산을 조금 돌려준대요. 닫았던 칸을 내일 다시 열어요. 자물쇠 열쇠 본 사람?,"They gave some of the money back. We open the closed kennels tomorrow, if I can find the padlock key."
+EVAL_DIRECTOR_GOOD_NOTICE_OFF_DAY15,공문을 거둬 간대요. 닫은 칸은 아직 그대로고요. 그래도 문은 안 닫아요.,"City Hall tore up the closure notice. The shuttered kennels stay shut, but we made it through the third review. Front door opens at nine tomorrow."
+EVAL_DIRECTOR_FAIR_DAY15,그럭저럭. 세 번 중에 마지막도 그거네요. 칸은 그대로예요. 내일 사료 주문 넣을게요.,"""Adequate"" to finish on. Nothing opens, nothing closes. I'll put the food order in tomorrow."
+EVAL_DIRECTOR_POOR_DOWN_DAY15,숫자가 나쁘대요. 아침에 두 칸을 닫아요. 표는 이걸로 끝이라 따질 데도 없어요.,"Short. Two kennels close in the morning. That was the last sheet, so there's nobody left to argue with."
+EVAL_DIRECTOR_POOR_ZERO_DAY15,숫자가 나쁘대요. 문을 닫으래요. 공문은 내가 붙일게요. 테이프 어디 있죠.,Short again. They're closing us. I'll put the notice up myself. Where do we keep the tape?
+EVAL_DIRECTOR_POOR_FLOOR_DAY15,숫자가 나쁘대요. 더 닫을 칸이 없으니까 이제 건물을 닫는대요.,"Short again. There are no kennels left to close, so they're closing the building."
+WARNING_FILE_OF,{name} 씨 서류,{name}'s file
+DESK_HELP_PHONE,벽 전화로 집주인이나 직장에 확인할 수 있어요. 한 통에 35분이 걸려요.,Use the wall phone to verify a landlord or boss. Each call takes 35 minutes.
+DESK_HELP_OFFER,찾는 개가 이 집에 안 맞으면 다른 개를 권할 수 있어요. 손님은 두 번 거절하면 돌아가요.,"If the dog doesn't fit the home, you can offer another. After two refusals the visitor leaves."
+DESK_HELP_FOSTER,오늘부터 하루 한 번 3일 임시보호를 보낼 수 있어요. 개는 명단에서 빠지지만 입양 수에는 안 들어가요.,New today: one 3-day foster a day. It takes a dog off the list but doesn't count as an adoption.
+DESK_HELP_REPORT,"오늘부터 신고 버튼이 있어요. 불법 번식, 뇌물, 위조에만 쓰세요. 잘못 신고하면 경고예요.","New today: the report button. Only for illegal breeding, bribes and forged papers. A wrong report is a warning."
+EPILOGUE_PENDING_TURNED,돌려보낸 사람들에게서,From people I turned away
+FULL_END_TITLE_FIRED,열쇠를 두고 나온 날,The day I left the keys
+FULL_END_SUB_FIRED,{n}일 동안 창구에 앉았다. 편지는 그 뒤에도 왔다.,I had the window for {n} days. The letters came anyway.
+FULL_END_SHELTER_FIRED,다음 날 동구 씨가 내 의자에 앉았다. 첫날 일곱 마리를 보냈다고 들었다. 그중 몇 마리가 돌아왔는지는 듣지 못했다.,Samir had my chair the next morning. I heard he sent seven dogs out that day. I didn't hear how many came back.
+FULL_END_DIRECTOR_SHUT,"소장이 열쇠를 걸이에 걸었다가 도로 주머니에 넣었다. ""아침에 차 올 때까지는 여기 있을 거예요. 안 와도 돼요."" 나는 몇 시냐고 물었다.","Heather hung up her keys, then took them down again. 'I'm staying till the van comes. You don't have to.' I asked what time."
+FULL_END_DIRECTOR_FIRED,"소장이 문까지 따라 나왔다. ""토요일 산책은 와도 돼요. 봉사 장부는 시청에서 안 봐요.""","Heather walked me out. 'You can still do Saturdays,' she said. 'City Hall doesn't read the volunteer sheet.'"
+FULL_END_NEXT,다음,Next
+FULL_END_LETTERS,편지 보기,See the letters
+RESULT_VERDICT_FOSTER,임시보호,3-day foster
+BOOTH_REPORT_DISARM,취소,Cancel
+BOOTH_PROBE_PICK_TITLE,물을 질문 고르기 (25분),Choose what to ask (25m)
+BOOTH_PROBE_CANCEL,닫기,Close
+WARNING_BRIBE_REPORT,경고. 봉투를 챙기고 신고하셨어요? 감시원이 현금을 압수했고 신고 보상도 취소됐습니다.,Warning. You pocketed their envelope and still called them in? Animal Control seized the cash and voided the reward.
+BOOTH_REPORT_ARM_BRIBE_WARN,주의: 봉투를 받은 상태입니다! 신고하면 뇌물 수수가 발각돼 현금이 압수됩니다.,Careful — you pocketed their envelope. Reporting now exposes the bribe and forfeits the cash.
+BOOTH_REPORT_BRIBE_CAUGHT,"뇌물 수수 발각! 현금 압수, 신고 보상 취소, 경고 쪽지 1장.","Bribe exposed — cash confiscated, reward voided, warning slip issued."
+RESULT_HANDLED,정확한 판단,Good call
+BOOTH_SHIFT_CLOSED,오후 5시 마감. 대기하던 남은 손님들이 돌아갔습니다.,5:00 PM — Desk closed. The remaining visitors left.
+BOOTH_CLOSING_SOON,오후 5시 마감이 얼마 남지 않았습니다. 시간이 지나면 남은 손님이 돌아갑니다.,Almost 5:00 PM. Waiting visitors will leave when the desk closes.
+BOOTH_CLOCK_MINS_LEFT,{time} ({m}분 남음),{time} ({m}m left)
+DESK_HELP_DAY2_TOOLS,"오늘부터 신분증, 개 데려오기(45분), 벽 전화(35분)가 열렸어요. 5시 마감을 확인하세요.","New today: Photo ID, Bring Dog (45m), and Wall Phone (35m). Watch the 5:00 PM clock."
+DESK_HELP_DAY3_TOOLS,"오늘부터 가족 동의서, 3일 임시보호(하루 1회), 비상 신고가 열렸어요.","New today: Family Consent, 3-Day Foster (once a day), and Report."
+ENV_ZONE_DRAWER,책상 서랍에 넣기 (받기),Slip into Desk Drawer (Keep)
+ENV_ZONE_SLOT,유리창 틈으로 밀어 돌려주기,Push Back Under Glass (Return)
+ENV_ZONE_TRAY,소장실 서류함에 올리기 (넘기기),Place in Director's Tray (Turn in)
+ENV_DRAG_HINT,봉투를 서랍·유리창·소장실 서류함으로 끌어 놓거나 구역을 누르세요.,"Drag the envelope to the drawer, glass slot, or director's tray — or click a zone."
+CHECKIN_HEADER,첫날 밤 안부 문자,First-night text
+CHECKIN_OTIS_TILLY,"오태식 씨가 관리사무소 3.8kg 확인서 사진을 보냈다. ""콩떡이가 한 시간 동안 안락의자 뒤에 숨더니, 저녁 뉴스 때 아내 무릎에 올라와 잠들었어요.""","Otis texted a photo of the 3.8 kg building scale slip: 'Tilly hid behind the armchair for an hour, then climbed onto my wife's lap during the six o'clock news.'"
+CHECKIN_GENERIC,{name} 씨가 {dog}의 첫날 밤 사진을 보내왔다. 현관 매트 위에 턱을 괴고 새 집 냄새를 맡는 중이다.,"{name} sent a blurry phone photo of {dog} nose-down by the front mat, checking out the hallway."
+CHECKIN_GENERIC_2,{name} 씨에게 짧은 문자가 왔다. {dog}가 물그릇을 다 비우고 현관 신발 옆에 둥글게 말려 잤다고 한다.,{name} texted before bed. {dog} finished the water bowl and curled up beside a pair of boots by the door.
+CHECKIN_GENERIC_3,{name} 씨가 아침에 문자를 남겼다. {dog}가 밤새 두 번 깼다가 밥그릇 소리에 꼬리를 쳤다고 한다.,"{name} sent a quick note this morning. {dog} paced twice overnight, then trotted over at the sound of the kibble scoop."
+CHECKIN_GENERIC_4,{name} 씨가 사진 한 장을 보냈다. {dog}가 식탁 의자 아래서 고개만 빼꼼 내밀고 있다.,{name} texted a photo from the kitchen. Just {dog}'s nose poking out from under a dining chair.
+CHECKIN_GENERIC_5,{name} 씨가 전화를 남겼다. {dog}가 첫 산책 때 골목 끝까지 냄새를 맡느라 이십 분이나 걸렸다고 한다.,{name} left a short message. {dog}'s first walk around the block took twenty minutes because every fence post had to be checked.
+CHECKIN_GENERIC_6,{name} 씨에게 안부가 왔다. {dog}가 방석 대신 오래된 담요 위를 골라 잡았다고 한다.,{name} texted that {dog} ignored the new bed and claimed an old folded blanket on the floor instead.
+CHECKIN_WESLEY_COOPER,정우진 씨가 옥상 문 앞에서 찍은 사진을 보냈다. 두부가 새 스테인리스 밥그릇을 한 번 엎고 나서야 저녁을 다 먹었다고 한다.,"Wesley texted a photo from the kitchen tile. Cooper knocked the new steel bowl across the floor once, then licked it clean."
+CHECKIN_DOROTHY_HANK,박순례 씨가 손글씨 메모를 사진으로 찍어 보냈다. 보리가 현관 계단을 천천히 오르더니 햇볕 드는 방석에 바로 누웠다고 한다.,Dorothy sent a photo of Hank stretched out on a knit rug by the radiator. 'He did the porch steps slow and went right to sleep.'
+CHECKIN_TREVOR_WALLY,최한결 씨가 야간 교대 전에 문자를 보냈다. 쿠키가 편의점 카운터 밑 박스에 들어가 코를 골고 있다고 한다.,Trevor texted before his shift. Wally settled inside a cardboard box behind the counter and started snoring before midnight.
+CHECKIN_NORA_OLLIE,윤정아 씨가 보낸 사진에 찐빵이가 숙제 공책 옆에서 자고 있다. 아이가 산책 시간표에 첫 체크를 했다고 한다.,Nora sent a photo of Ollie asleep beside an open notebook. Bonnie already checked off the first evening walk in pencil.
+CHECKIN_CURTIS_PIPPA,서경수 씨가 짧은 문자를 보냈다. 단추가 거실 유리문 앞을 서성이다가 현관 불을 켜 두니 조용해졌다고 한다.,"Curtis sent a brief text. Pippa paced the living room window for an hour, then quieted down once he left the hall light on."
+CHECKIN_MARTIN_WALLY,장민호 씨에게 짧은 문자가 왔다. 저녁 먹고 딸이 먼저 나와서 쿠키 털을 빗겨 줬다고 한다.,Martin texted late. After dinner his daughter came out of her room on her own and spent twenty minutes brushing Wally.
+CHECKIN_OPAL_SANDY,문옥자 씨가 보낸 짧은 음성 메시지다. 누룽지가 현관문 소리에 짖지도 않고 슬리퍼 옆에 앉아 있었다고 한다.,Opal texted from her kitchen. Sandy didn't bark once at the porch wind and sat right beside her slippers while the kettle boiled.
+CHECKIN_SHANE_ROCCO,배성훈 씨가 문자를 보냈다. 깍두기가 꼬리만 안 건드리면 얌전해서 아이한테 머리부터 천천히 내미는 법을 가르치는 중이라고 한다.,"Shane texted after bedtime. Rocco stayed calm once everyone kept clear of his tail, and they're practicing slow hands with Toby."
+RADIO_REPORT_BRIBE_BREEDER,"[지역 소식] 엘름가 보호소 신고로 무허가 번식업자가 적발됐지만, 피의자가 창구에서 현금을 건넸다고 진술해 시청이 자체 감사에 들어갔습니다.","[Local news] Animal Control raided an unlicensed breeder tipped off by the Elm Street shelter, though City Hall opened a desk audit after the suspect claimed cash changed hands."
+RADIO_ADOPTED_NEWS_2,[저녁 방송] 엘름가 보호소에서 오늘 개 {n}마리가 새 집으로 떠났습니다. 내일 아침 구조차가 들어오기 전 빈 칸을 조금 벌었습니다.,[Evening radio] A busy afternoon on Elm Street: {n} shelter dogs left with new owners before the five o'clock bell.
+RADIO_ADOPTED_NEWS_3,[지역 단신] 오늘 오후 엘름가 보호소 창구에서 {n}건의 입양이 마무리됐습니다. 소장은 내일 아침 들어올 구조견 자리를 정리 중이라고 전했습니다.,"[Local brief] Elm Street's kennel count dropped by {n} this afternoon, leaving a little breathing room before tomorrow's county van."
+RADIO_ADOPTED_ONE_2,[지역 단신] 오늘 엘름가 보호소에서는 개 한 마리만 새 주인을 만났습니다. 남은 견사는 밤사이 난방을 유지합니다.,[Local brief] Only one leash went out the Elm Street door today. The rest of the kennel row stays quiet until morning.
+PAUSE_MENU_BTN,메뉴,Menu
+PAUSE_TITLE,잠시 멈춤,Paused
+PAUSE_RESUME,계속하기,Resume
+PAUSE_SOUND_FMT,소리: {state},Sound: {state}
+PAUSE_RESTART_DAY,오늘 처음부터 다시,Restart this day
+PAUSE_TO_TITLE,타이틀로 돌아가기,Return to title
+PAUSE_ESC_HINT,Esc 키를 누르면 돌아갑니다,Press Esc to resume
+PICK_SEND_PICK_FIRST,먼저 개를 고르세요,Select a dog first
+PICK_SEND_NAMED,{name} 입양 보내기,Approve & Send {name}
+PICK_OFFER_NAMED,{name} 제안하기,Offer {name}
+BOOTH_FOSTER_USED_REASON,오늘 3일 임시보호는 이미 썼어요. (하루 1회),Today's 3-day foster is already used (1 per day).
+BOOTH_MEET_ALREADY,이 손님과는 이미 개를 만나게 했어요.,You already brought the dog out for this visitor.
+RESULT_HANDLED_CLUE,정확한 판단 (단서 {n}),Good call ({n} clue)
+RESULT_HANDLED_CLUES,정확한 판단 (단서 {n}),Good call ({n} clues)
+RESULT_MARK_FOLLOWUP,후속 단서,Follow-up
+RESULT_SPOT_ANSWER_UNHEARD,후속 질문의 답 (묻지 않음),Follow-up answer (not reached)
+LEDGER_ADOPTION_FORFEITED,경고 입양 ({n}·수당 없음),"Warned adoptions ({n}, no bonus)"
+LEDGER_FOSTER_ZERO,3일 임시보호 ({n}·수당 없음),"3-day foster ({n}, no bonus)"
+LEDGER_CARRYOVER,어제 남은 돈,Carried over
+LEDGER_FLOOR_NOTE,잔액은 0 아래로 내려가지 않습니다.,Balance stops at 0 (no debt carried over).
+LEDGER_RENT_UPCOMING,"예정: 집세 {amount} ({day}일 차, {left}일 뒤)",Upcoming: Rent ({amount}) due Day {day} ({left}d)
+LEDGER_BILL_LOCKED,약속한 지출,Committed
+LEDGER_BILL_SHORT,{n} 부족,Need +{n}
+DAY1_EVENING_MEMO_FROM,헤더 소장 · 마감 뒤 책상 위 쪽지,Heather (Director) · left on the blotter after close
+DAY1_EVENING_MEMO_BODY,"첫날 고생했어요. 오늘 보낸 애들 소식은 이르면 내일 저녁부터 편지로 와요. 내일은 신분증 확인이랑 벽 전화가 새로 열리니까, 아침에 게시판부터 천천히 봐요.",First shift's in the books. Word from today's homes starts landing in the mail as early as tomorrow night. Photo ID checks and the wall phone go live in the morning — check the board before you unlock.

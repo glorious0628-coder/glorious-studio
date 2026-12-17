@@ -1,0 +1,2172 @@
+{
+  "id": "day08",
+  "date": {
+    "ko": "3월 11일, 8일 차",
+    "en": "March 11, Day 8"
+  },
+  "today": [
+    2026,
+    3,
+    11
+  ],
+  "goal": 2,
+  "questions_per_applicant": 3,
+  "director_note": {
+    "ko": "오늘 서류 두꺼운 사람 있을 거예요. 서류 사이에 딴 거 끼어 있으면 나한테 가져와요. 그것도 숫자에 들어가요. 두 마리.",
+    "en": "Saw a white van idling down the block before opening. If someone slips an envelope between the pages today, bring it straight to me. Reporting them counts on City Hall's sheet too. Two dogs."
+  },
+  "director_result": {
+    "met": {
+      "ko": "됐어요. 어떤 집인지는 편지가 알려 주겠죠.",
+      "en": "Two out the door. We'll see how those homes hold up when the mail starts coming in."
+    },
+    "unmet": {
+      "ko": "두 마리 못 채웠네요. 시청엔 내가 전화할게요. 별로 하고 싶진 않지만.",
+      "en": "We didn't get to two. I'll call City Hall about it. I don't enjoy calling City Hall."
+    }
+  },
+  "town_news": {
+    "ko": "시장 입구 떡집이 새 간판을 달았다. \"꿀떡집\".",
+    "en": "The corner bakery by the plaza hung a new sign: 'Daisy's Bakery.'"
+  },
+  "rules": [],
+  "documents": [],
+  "applicants": [
+    {
+      "id": "eom_yuna",
+      "name": {
+        "ko": "엄유나",
+        "en": "Nadia Haddad"
+      },
+      "color": "e6d8bb",
+      "look": {
+        "hair": "long",
+        "hair_color": "tan",
+        "clothes": "knit",
+        "clothes_color": "cream",
+        "item": "apron",
+        "item_color": "gray",
+        "brows": "worried",
+        "height": "medium"
+      },
+      "hand": {
+        "font": "gaegu",
+        "slant": 0.08
+      },
+      "dog": "kkultteok",
+      "accepts": {
+        "weight_kg": [
+          2,
+          6
+        ],
+        "age_years": [
+          2,
+          10
+        ]
+      },
+      "home": {
+        "hours_away": 6,
+        "area_m2": 45,
+        "kids": false
+      },
+      "fields": {
+        "app.name": {
+          "text": {
+            "ko": "엄유나",
+            "en": "Nadia Haddad"
+          }
+        },
+        "app.age": {
+          "text": {
+            "ko": "31",
+            "en": "31"
+          },
+          "years": 31
+        },
+        "app.address": {
+          "text": {
+            "ko": "능소화길 22, 1층",
+            "en": "22 Railroad Avenue, Main Floor"
+          }
+        },
+        "app.phone": {
+          "text": {
+            "ko": "2584-7713",
+            "en": "814-7713"
+          }
+        },
+        "app.housing": {
+          "text": {
+            "ko": "빌라(마당 있음)",
+            "en": "Ground-floor apartment (with yard)"
+          }
+        },
+        "app.household": {
+          "text": {
+            "ko": "없음",
+            "en": "None"
+          },
+          "people": 0
+        },
+        "app.pets_ok": {
+          "text": {
+            "ko": "예",
+            "en": "Yes"
+          }
+        },
+        "app.past_pets": {
+          "text": {
+            "ko": "몰티즈 한 마리(몽실이, 작년에 잃어버렸다)",
+            "en": "One Maltese (Cotton, lost last year)"
+          }
+        },
+        "app.wanted_dog": {
+          "text": {
+            "ko": "꿀떡",
+            "en": "Daisy"
+          }
+        },
+        "app.hours_away": {
+          "text": {
+            "ko": "하루 6시간(미용실)",
+            "en": "6 hours a day (hair salon)"
+          }
+        },
+        "id.name": {
+          "text": {
+            "ko": "엄유나",
+            "en": "Nadia Haddad"
+          }
+        },
+        "id.birth": {
+          "text": {
+            "ko": "1994년 12월 18일",
+            "en": "Dec 18, 1994"
+          },
+          "date": [
+            1994,
+            12,
+            18
+          ]
+        },
+        "id.address": {
+          "text": {
+            "ko": "능소화길 22, 1층",
+            "en": "22 Railroad Avenue, Main Floor"
+          }
+        },
+        "id.issued": {
+          "text": {
+            "ko": "2023년 3월 27일",
+            "en": "Mar 27, 2023"
+          }
+        },
+        "front.tenant": {
+          "text": {
+            "ko": "엄유나",
+            "en": "Nadia Haddad"
+          }
+        },
+        "front.address": {
+          "text": {
+            "ko": "능소화길 22, 1층",
+            "en": "22 Railroad Avenue, Main Floor"
+          }
+        },
+        "front.housing": {
+          "text": {
+            "ko": "빌라 45㎡(마당 있음)",
+            "en": "Ground-floor apartment, 45 m² (with yard)"
+          }
+        },
+        "front.term": {
+          "text": {
+            "ko": "재작년 5월 1일부터 4년",
+            "en": "May 1, 2024 - Apr 30, 2028"
+          }
+        },
+        "front.clause7": {
+          "text": {
+            "ko": "임차인은 반려동물을 기를 수 있다.",
+            "en": "The tenant may keep pets."
+          }
+        },
+        "back.special": {
+          "text": {
+            "ko": "(2025년 6월 덧붙임) 마당 대문은 늘 잠가 둔다.",
+            "en": "(Added Jun 2025) The yard gate is to be kept locked at all times."
+          }
+        },
+        "back.landlord": {
+          "text": {
+            "ko": "봉말순",
+            "en": "Edna Wells"
+          }
+        },
+        "back.landlord_phone": {
+          "text": {
+            "ko": "7735-0829",
+            "en": "863-0829"
+          }
+        },
+        "reg.owner": {
+          "text": {
+            "ko": "엄유나",
+            "en": "Nadia Haddad"
+          }
+        },
+        "reg.birth": {
+          "text": {
+            "ko": "1994년 12월 18일",
+            "en": "Dec 18, 1994"
+          }
+        },
+        "reg.records": {
+          "records": [
+            {
+              "year": 2022,
+              "month": 3,
+              "dog": {
+                "ko": "몽실이",
+                "en": "Cotton"
+              },
+              "breed": {
+                "ko": "몰티즈",
+                "en": "Maltese"
+              },
+              "event": "registered"
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "dog": {
+                "ko": "몽실이",
+                "en": "Cotton"
+              },
+              "breed": {
+                "ko": "몰티즈",
+                "en": "Maltese"
+              },
+              "event": "lost"
+            }
+          ]
+        },
+        "reg.issued": {
+          "text": {
+            "ko": "2026년 3월 10일",
+            "en": "Mar 10, 2026"
+          }
+        },
+        "job.name": {
+          "text": {
+            "ko": "엄유나",
+            "en": "Nadia Haddad"
+          }
+        },
+        "job.workplace": {
+          "text": {
+            "ko": "해님미용실",
+            "en": "Sunshine Hair Salon"
+          }
+        },
+        "job.hours": {
+          "text": {
+            "ko": "오전 10시~오후 4시",
+            "en": "10 a.m. to 4 p.m."
+          },
+          "start": 10,
+          "end": 16
+        },
+        "job.phone": {
+          "text": {
+            "ko": "7730-5151",
+            "en": "419-5151"
+          }
+        },
+        "job.issued": {
+          "text": {
+            "ko": "2026년 3월 10일",
+            "en": "Mar 10, 2026"
+          }
+        }
+      },
+      "lines": [
+        {
+          "id": "enter",
+          "text": {
+            "ko": "죄송해요, 버스에서 내려서 뛰어왔어요. 몽실이 데리러 왔어요.",
+            "en": "Sorry, I ran from the bus stop. I'm here to pick up Cotton."
+          },
+          "excerpt": {
+            "ko": "몽실이 데리러 왔어요",
+            "en": "Cotton"
+          },
+          "dog_gone_text": {
+            "ko": "몽실이 데리러 왔어요. 여기선 꿀떡이라고 부르죠. …없어요? 어디 갔어요? 누가 데려갔어요?",
+            "en": "I'm here to pick up Cotton. You've been calling her Daisy. She's not here? Where is she? Who took her?"
+          }
+        },
+        {
+          "id": "follow",
+          "text": {
+            "ko": "몽실이는 작년 봄에 대문 앞에서 없어졌어요. 차 한 대가 섰다가 갔대요. 옆집 할머니가 봤어요.",
+            "en": "Cotton vanished from the front gate last spring. A car stopped, and then it drove off. The old lady next door saw it."
+          },
+          "excerpt": {
+            "ko": "대문 앞에서 없어졌어요",
+            "en": "vanished from the front gate"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "name",
+          "pairs": [
+            [
+              "say.enter",
+              "app.wanted_dog"
+            ],
+            [
+              "say.enter",
+              "dog.name"
+            ]
+          ],
+          "question": {
+            "ko": "신청서엔 꿀떡이라고 쓰셨어요. 몽실이는요?",
+            "en": "Your application says Daisy. What about Cotton?"
+          },
+          "answer": {
+            "ko": "꿀떡이가 몽실이에요. 사진에 왼쪽 귀 안쪽 점이 보였어요. 제가 그 귀를 삼 년 동안 닦았어요.",
+            "en": "Daisy is Cotton. You can see the spot inside her left ear in the photo. I cleaned that ear for three years."
+          },
+          "answer_excerpt": {
+            "ko": "꿀떡이가 몽실이에요",
+            "en": "Daisy is Cotton"
+          }
+        },
+        {
+          "id": "age",
+          "kind": "check",
+          "pairs": [
+            [
+              "ans.name",
+              "dog.age"
+            ],
+            [
+              "ans.name",
+              "reg.records.1"
+            ]
+          ],
+          "question": {
+            "ko": "몽실이도 네 살이겠네요.",
+            "en": "Cotton would be four years old too, then."
+          },
+          "answer": {
+            "ko": "삼월에 태어난 애라 이번 달에 딱 네 살이에요. 생일 전에 찾고 싶었어요.",
+            "en": "She's a March baby, so she turns four this month. I wanted to find her before her birthday."
+          }
+        },
+        {
+          "id": "gate",
+          "kind": "check",
+          "pairs": [
+            [
+              "say.follow",
+              "back.special"
+            ]
+          ],
+          "question": {
+            "ko": "특약에 대문을 늘 잠가 두라고 따로 적혀 있네요.",
+            "en": "The lease addendum specifically says to keep the gate locked."
+          },
+          "answer": {
+            "ko": "몽실이 없어지고 제가 집주인 할머니한테 넣어 달라고 했어요. 이제 와서 잠가 봤자인 거 알아요.",
+            "en": "I asked my landlady to add that, after Cotton. I know. It's a bit late for a lock."
+          }
+        }
+      ],
+      "calls": {
+        "landlord": {
+          "text": {
+            "ko": "그 처자? 개 잃어버리고는 대문 잠근다고 계약서에 넣어 달라고 왔어. 잠그지, 그럼. 옆집이 그러는데 그날 하얀 차가 갈대밭로 쪽으로 갔대. 찾았대요?",
+            "en": "Nadia? She lost her dog, and then she wanted it in the lease that the gate's kept locked. It's locked. It was a white van, the neighbor said, going toward Reedfield Road. Has somebody found it?"
+          }
+        }
+      },
+      "exit": {
+        "approve": {
+          "ko": "몽실아. 꿀떡아. 뭐라고 불러도 돼. 집에 가자.",
+          "en": "Cotton. Daisy. You can be both. Let's go home."
+        },
+        "reject": {
+          "ko": "저기 있잖아요. 저를 보고 있잖아요. 쟤 좀 보고 나서 제 개 아니라고 해 보세요.",
+          "en": "She's right there. She's looking at me. You look at her and then tell me she isn't mine."
+        },
+        "approve_other": {
+          "ko": "그래, 너도 가자. 그래도 몽실이 일은 안 끝났어요.",
+          "en": "Okay. Come on, you. But I'm not finished about Cotton."
+        },
+        "report": {
+          "ko": "저를요? 실종 신고한 사람이 저예요. 그 차는 누가 찾아보기나 했어요?",
+          "en": "Me? I'm the one who reported her missing! Did anybody ever look for that car?"
+        },
+        "refuse_weight_over": {
+          "ko": "그 애는 너무 커요. 몽실이는 조그매요.",
+          "en": "Much too big. Cotton's tiny."
+        },
+        "refuse_age_over": {
+          "ko": "그 애는 나이가 많잖아요. 몽실이는 어려요.",
+          "en": "No, that's an old dog. Cotton's young."
+        },
+        "refuse_age_under": {
+          "ko": "그 애는 아기잖아요. 몽실이는 다 컸어요.",
+          "en": "That's a puppy. Cotton's all grown up."
+        },
+        "refuse_twice": {
+          "ko": "저는 몽실이 찾으러 온 거예요. …죄송해요. 못 고르겠어요.",
+          "en": "I came for Cotton. I can't pick one. I'm sorry."
+        }
+      },
+      "news": {
+        "approve": {
+          "ko": "엄유나 씨가 사진을 보냈다. 꿀떡의 왼쪽 귀 안쪽이 크게 찍혀 있다. 점이 있다.",
+          "en": "Nadia Haddad sent a photo. It's a close-up of the inside of Daisy's left ear. There's a spot."
+        },
+        "approve_days": 4,
+        "reject": {
+          "ko": "보호소 앞 전봇대에 전단이 붙었다. '몽실이를 찾습니다. 지금은 꿀떡이라고 불립니다.'",
+          "en": "A flyer went up on the pole outside the shelter: 'Missing: Cotton. Currently answers to Daisy.'"
+        },
+        "reject_days": 3,
+        "report": {
+          "ko": "엄유나 씨는 경찰서에서 조사를 받지 않았다. 몽실이 도난 신고서를 새로 쓰고 나왔다고 한다.",
+          "en": "Nadia Haddad wasn't questioned at the police station. She filled out a new theft report for Cotton and left."
+        },
+        "report_days": 3
+      },
+      "meet_greet": {
+        "mood": "warm",
+        "dog_action": {
+          "ko": "꿀떡이는 벽 쪽 냄새를 맡고 있었다. 유나 씨가 '몽실아' 하자 멈추더니, 달려와서 다리를 타고 오르려 했다.",
+          "en": "Daisy was sniffing along the baseboard. Nadia said 'Cotton,' and she stopped, then ran over and tried to climb her leg."
+        },
+        "applicant_reflex": {
+          "ko": "유나 씨가 바닥에 앉아 꿀떡이를 안았다. '털을 다 밀었네. 누가 이렇게 밀었어? 삐뚤빼뚤하잖아.'",
+          "en": "Nadia got down on the floor with Daisy. 'They shaved you,' she said. 'Who did this? It's all uneven.'"
+        }
+      },
+      "probe": {
+        "expr": "worried",
+        "question": {
+          "ko": "왜 일 년이나 지나서 여기까지 찾아오셨어요?",
+          "en": "Why did you come all the way here after a whole year?"
+        },
+        "answer": {
+          "ko": "일 년 기다린 게 아니에요. 달마다 이 근처 보호소에 다 전화했어요. 오늘 아침에 사진이 올라왔는데 귀가 보였어요.",
+          "en": "I didn't wait a year. I've called every shelter around here, every month. Her photo went up this morning and you can see the ear."
+        },
+        "nudge": {
+          "ko": "유나 씨 가방에서 빛바랜 분홍 목줄이 삐져나와 있었다.",
+          "en": "A faded pink leash was hanging out of Nadia's bag."
+        }
+      },
+      "wall_calls": {
+        "landlord": {
+          "caller": {
+            "ko": "집주인 봉말순",
+            "en": "Landlord Edna Wells"
+          },
+          "text": {
+            "ko": "그 처자? 개 잃어버리고는 대문 잠근다고 계약서에 넣어 달라고 왔어. 잠그지, 그럼. 옆집이 그러는데 그날 하얀 차가 갈대밭로 쪽으로 갔대. 찾았대요?",
+            "en": "Nadia? She lost her dog, and then she wanted it in the lease that the gate's kept locked. It's locked. It was a white van, the neighbor said, going toward Reedfield Road. Has somebody found it?"
+          },
+          "flag": ""
+        },
+        "work": {
+          "caller": {
+            "ko": "해님미용실 동료",
+            "en": "Sunshine Hair Salon coworker"
+          },
+          "text": {
+            "ko": "유나요? 지금 없어요. 파마 손님도 있었는데 휴대폰 보더니 그냥 뛰어나갔어요. 그 개 때문이죠? 쉬는 시간마다 보호소 사이트만 봤거든요.",
+            "en": "Nadia? She's not here. She had a perm booked, and she looked at her phone and just went. Is it the dog? Every break she's on those shelter pages."
+          },
+          "flag": ""
+        },
+        "registry": {
+          "caller": {
+            "ko": "시청 동물등록 조회",
+            "en": "City Pet Registry"
+          },
+          "text": {
+            "ko": "엄유나. 몰티즈 몽실이 한 마리 등록, 2년 연속 갱신. 작년 봄에 분실 신고 들어왔고 아직 안 닫혔어요. 소유권 이전 기록 없음, 민원 0건.",
+            "en": "Haddad, Nadia. One Maltese, Cotton, renewed two years running. Reported lost last spring, and that's still open. Never transferred. Nothing flagged on our end."
+          },
+          "flag": ""
+        }
+      }
+    },
+    {
+      "id": "guk_seunghyeon",
+      "name": {
+        "ko": "국승현",
+        "en": "Simon Marsh"
+      },
+      "color": "e6d8bb",
+      "look": {
+        "hair": "short",
+        "hair_color": "dark_brown",
+        "clothes": "shirt",
+        "clothes_color": "cream",
+        "item": "tie",
+        "item_color": "brick",
+        "brows": "smile",
+        "height": "tall"
+      },
+      "hand": {
+        "font": "nanum_pen",
+        "slant": 0.03
+      },
+      "companion": {
+        "color": "a5564a",
+        "name": {
+          "ko": "하수진",
+          "en": "Megan Marsh"
+        },
+        "look": {
+          "hair": "bob",
+          "hair_color": "tan",
+          "clothes": "coat",
+          "clothes_color": "brick",
+          "item": "headband",
+          "item_color": "cream",
+          "brows": "smile",
+          "height": "medium"
+        }
+      },
+      "dog": "jjinppang",
+      "accepts": {
+        "weight_kg": [
+          5,
+          12
+        ],
+        "age_years": [
+          1,
+          8
+        ]
+      },
+      "home": {
+        "hours_away": 9,
+        "area_m2": 59,
+        "kids": false
+      },
+      "fields": {
+        "app.name": {
+          "text": {
+            "ko": "국승현",
+            "en": "Simon Marsh"
+          }
+        },
+        "app.age": {
+          "text": {
+            "ko": "36",
+            "en": "36"
+          },
+          "years": 36
+        },
+        "app.address": {
+          "text": {
+            "ko": "단풍나무로 9, 1203호",
+            "en": "9 Quarry Lane, Unit 1203"
+          }
+        },
+        "app.phone": {
+          "text": {
+            "ko": "6311-0942",
+            "en": "248-0942"
+          }
+        },
+        "app.housing": {
+          "text": {
+            "ko": "아파트",
+            "en": "Apartment"
+          }
+        },
+        "app.household": {
+          "text": {
+            "ko": "아내",
+            "en": "Wife"
+          },
+          "people": 1
+        },
+        "app.pets_ok": {
+          "text": {
+            "ko": "예",
+            "en": "Yes"
+          }
+        },
+        "app.past_pets": {
+          "text": {
+            "ko": "없음",
+            "en": "None"
+          }
+        },
+        "app.wanted_dog": {
+          "text": {
+            "ko": "찐빵",
+            "en": "Ollie"
+          }
+        },
+        "app.hours_away": {
+          "text": {
+            "ko": "하루 9시간",
+            "en": "9 hours a day"
+          }
+        },
+        "id.name": {
+          "text": {
+            "ko": "국승현",
+            "en": "Simon Marsh"
+          }
+        },
+        "id.birth": {
+          "text": {
+            "ko": "1989년 7월 4일",
+            "en": "Jul 4, 1989"
+          },
+          "date": [
+            1989,
+            7,
+            4
+          ]
+        },
+        "id.address": {
+          "text": {
+            "ko": "단풍나무로 9, 1203호",
+            "en": "9 Quarry Lane, Unit 1203"
+          }
+        },
+        "id.issued": {
+          "text": {
+            "ko": "2021년 10월 1일",
+            "en": "Oct 1, 2021"
+          }
+        },
+        "front.tenant": {
+          "text": {
+            "ko": "국승현",
+            "en": "Simon Marsh"
+          }
+        },
+        "front.address": {
+          "text": {
+            "ko": "단풍나무로 9, 1203호",
+            "en": "9 Quarry Lane, Unit 1203"
+          }
+        },
+        "front.housing": {
+          "text": {
+            "ko": "아파트 59㎡",
+            "en": "Apartment, 59 m²"
+          }
+        },
+        "front.term": {
+          "text": {
+            "ko": "작년 4월 1일부터 2년",
+            "en": "Apr 1, 2025 - Mar 31, 2027"
+          }
+        },
+        "front.clause7": {
+          "text": {
+            "ko": "임차인은 반려동물을 기를 수 있다.",
+            "en": "The tenant may keep pets."
+          }
+        },
+        "back.special": {
+          "text": {
+            "ko": "없음",
+            "en": "None"
+          }
+        },
+        "back.landlord": {
+          "text": {
+            "ko": "예동희",
+            "en": "Martha Briggs"
+          }
+        },
+        "back.landlord_phone": {
+          "text": {
+            "ko": "3348-6612",
+            "en": "384-6612"
+          }
+        },
+        "consent.applicant": {
+          "text": {
+            "ko": "국승현",
+            "en": "Simon Marsh"
+          }
+        },
+        "consent.address": {
+          "text": {
+            "ko": "단풍나무로 9, 1203호",
+            "en": "9 Quarry Lane, Unit 1203"
+          }
+        },
+        "consent.people": {
+          "people": [
+            {
+              "name": {
+                "ko": "하수진",
+                "en": "Megan Marsh"
+              },
+              "relation": {
+                "ko": "아내",
+                "en": "Wife"
+              }
+            }
+          ]
+        },
+        "consent.date": {
+          "text": {
+            "ko": "3월 10일",
+            "en": "Mar 10"
+          }
+        },
+        "reg.owner": {
+          "text": {
+            "ko": "국승현",
+            "en": "Simon Marsh"
+          }
+        },
+        "reg.birth": {
+          "text": {
+            "ko": "1989년 7월 4일",
+            "en": "Jul 4, 1989"
+          }
+        },
+        "reg.records": {
+          "records": []
+        },
+        "reg.issued": {
+          "text": {
+            "ko": "2026년 3월 10일",
+            "en": "Mar 10, 2026"
+          }
+        },
+        "job.name": {
+          "text": {
+            "ko": "국승현",
+            "en": "Simon Marsh"
+          }
+        },
+        "job.workplace": {
+          "text": {
+            "ko": "미래보험 영업2팀",
+            "en": "Futurelife Insurance, Sales Team 2"
+          }
+        },
+        "job.hours": {
+          "text": {
+            "ko": "오전 9시~오후 6시",
+            "en": "9 a.m. to 6 p.m."
+          },
+          "start": 9,
+          "end": 18
+        },
+        "job.phone": {
+          "text": {
+            "ko": "3300-7272",
+            "en": "317-7272"
+          }
+        },
+        "job.issued": {
+          "text": {
+            "ko": "2026년 3월 10일",
+            "en": "Mar 10, 2026"
+          }
+        }
+      },
+      "lines": [
+        {
+          "id": "enter",
+          "text": {
+            "ko": "찐빵이 데려가려고요. 그 퍼그요. 진짜 코 골아요? 아내 선물이에요. 결혼기념일이 모레거든요.",
+            "en": "Hi. Ollie, the pug. Does he really snore? He's a present for my wife. Our wedding anniversary is the day after tomorrow."
+          },
+          "excerpt": {
+            "ko": "결혼기념일이 모레거든요",
+            "en": "wedding anniversary is the day after tomorrow"
+          },
+          "dog_gone_text": {
+            "ko": "찐빵이요. 코 고는 퍼그. 벌써 갔어요? 아내 줄 거였는데. 결혼기념일이 모레거든요.",
+            "en": "Ollie, the pug that snores. He's gone? He was for my wife. Our wedding anniversary is the day after tomorrow."
+          },
+          "speaker": "applicant"
+        },
+        {
+          "id": "follow",
+          "text": {
+            "ko": "가족 동의서에 아내 서명도 받아 왔어요. 그러니까 다 됐어요.",
+            "en": "I brought the household consent form, though I'm still short my wife's signature."
+          },
+          "excerpt": {
+            "ko": "아내 서명도 받아 왔어요",
+            "en": "my wife's signature"
+          },
+          "speaker": "applicant"
+        }
+      ],
+      "questions": [
+        {
+          "id": "halfday",
+          "kind": "check",
+          "pairs": [
+            [
+              "call.work",
+              "say.enter"
+            ]
+          ],
+          "question": {
+            "ko": "회사에 걸어 보니 아내분도 오늘 반차래요.",
+            "en": "I called your office. Your wife took a half day today too."
+          },
+          "answer": {
+            "ko": "그래요? 오늘 친정에 간다고 했는데.",
+            "en": "She did? She said she was going to her parents' place."
+          }
+        },
+        {
+          "id": "signed",
+          "pairs": [
+            [
+              "say.follow",
+              "consent.people.1"
+            ]
+          ],
+          "question": {
+            "ko": "아내분 서명 칸이 비어 있어요.",
+            "en": "The line for your wife's signature is empty."
+          },
+          "answer": {
+            "ko": "비어 있어요? 그걸 어떻게 물어봐요. 깜짝 선물이라서요. 뭐에 서명하는 거냐고 할 텐데.",
+            "en": "Yeah, I left it blank. It's a surprise gift. How do you ask your wife to sign for her own anniversary present?"
+          },
+          "answer_excerpt": {
+            "ko": "깜짝 선물이라서요",
+            "en": "It's a surprise gift"
+          }
+        },
+        {
+          "id": "likes",
+          "kind": "check",
+          "pairs": [
+            [
+              "ans.signed",
+              "say.enter"
+            ]
+          ],
+          "question": {
+            "ko": "아내분이 개를 좋아하세요?",
+            "en": "Does your wife like dogs?"
+          },
+          "answer": {
+            "ko": "말은 안 하는데요, 요즘 보호소 홈페이지를 자꾸 봐요. 즐겨찾기에도 있… (뒤에서 여자 목소리) 여보?",
+            "en": "She's never said so. But she's always on your website, she's got it bookmarked. (a woman's voice behind him) Simon?"
+          },
+          "answer_excerpt": {
+            "ko": "…여보?",
+            "en": "Simon?"
+          }
+        },
+        {
+          "id": "wife",
+          "kind": "check",
+          "pairs": [
+            [
+              "ans.likes",
+              "consent.people.1"
+            ]
+          ],
+          "question": {
+            "ko": "혹시 하수진 씨세요?",
+            "en": "Are you Megan Marsh, by any chance?"
+          },
+          "answer": {
+            "ko": "(하수진) 찐빵이 보러 왔는데요. 남편 주려고요. 이 사람도 코를 골거든요. (국승현) 나도 찐빵이 보러 왔는데.",
+            "en": "(Megan) I'm here about Ollie. He's for my husband. He snores too. (Simon) I'm here about Ollie."
+          }
+        }
+      ],
+      "calls": {
+        "work": {
+          "text": {
+            "ko": "영업2팀입니다. 국승현 씨요? 오늘 반차예요. 아내분도 저희 회사인데, 어, 그분도 반차네요. 메모 남겨 드려요?",
+            "en": "Sales Team 2. Marsh, which one? Simon's out on a half day. So is Megan, that's his wife, she works here too. Do you want to leave a message?"
+          }
+        }
+      },
+      "exit": {
+        "approve": {
+          "ko": "(하수진) 찐빵아, 우리 집에 코 고는 사람이 하나 있어. 이제 둘이다.",
+          "en": "(Megan steps up beside him) Ollie, we've got one snorer at home already. Now there'll be two."
+        },
+        "reject": {
+          "ko": "(하수진) 지금 서명하면 안 돼요? …안 되는구나. 여보, 내일 같이 와.",
+          "en": "(Megan sets her hand on his sleeve) Can't I just sign it now? No? All right. Simon, we'll come back tomorrow."
+        },
+        "approve_other": {
+          "ko": "(국승현) 얘도 코 골아요? (하수진) 안 골아도 돼. 당신이 골잖아.",
+          "en": "(Simon) Does this one snore? (Megan, stepping up beside him) Doesn't have to. You do enough for both."
+        },
+        "report": {
+          "ko": "(하수진) 여보, 서명 안 한 게 죄야? (국승현) 나도 몰라.",
+          "en": "(Megan hurries up to the glass) Simon, is it a crime if I didn't sign? (Simon) I don't know."
+        },
+        "refuse_weight_over": {
+          "ko": "(국승현) 그 애는 우리 집에 너무 커요.",
+          "en": "(Simon) That one's too big for our place."
+        },
+        "refuse_weight_under": {
+          "ko": "(국승현) 그 애는 너무 작아요. 제가 코 골면 놀라겠어요.",
+          "en": "(Simon) That one's too small. I'd scare the poor thing with my snoring."
+        },
+        "refuse_age_over": {
+          "ko": "(국승현) 그 애는 나이가 좀 많네요. 오래 같이 살 애였으면 해서요.",
+          "en": "(Simon) That one's a bit old. We were hoping to have the dog a long time."
+        },
+        "refuse_age_under": {
+          "ko": "(국승현) 그 애는 너무 아기라 둘 다 출근하면 안 돼요.",
+          "en": "(Simon) That one's too young. We both work, so we can't leave a puppy alone all day."
+        },
+        "refuse_twice": {
+          "ko": "(국승현) 오늘은 그냥 갈게요. 기념일 선물은 다른 걸로 해야겠네요.",
+          "en": "(Simon) We'll head home. I need a different anniversary present, I guess."
+        },
+        "foster": {
+          "ko": "(하수진) 사흘 먼저 살아 보라고요? 좋아요. 여보, 찐빵이랑 누가 더 큰지 한번 보자.",
+          "en": "(Megan steps up beside him) A trial run? All right. Simon, we'll see which of you is louder."
+        }
+      },
+      "news": {
+        "approve": {
+          "ko": "결혼기념일 사진이 왔다. 가운데 찐빵이 앉아 있고, 두 사람은 양쪽에서 입을 벌리고 자는 척하고 있다.",
+          "en": "An anniversary photo came. Ollie is sitting in the middle, and the Marshes are on either side with their mouths open, pretending to be asleep."
+        },
+        "approve_days": 3,
+        "reject": {
+          "ko": "국승현 씨 부부가 결혼기념일에 서명이 다 된 동의서를 들고 왔다. 찐빵이 칸이 어디였냐고 묻고는 그 앞에 가서 서 있었다.",
+          "en": "Simon and Megan came back the next morning with a fresh consent sheet. Both of them had squeezed their signatures into the same box, and Megan wrote 'he snores louder than me' in the margin."
+        },
+        "reject_days": 2,
+        "report": {
+          "ko": "국승현 씨가 전화로 결혼기념일을 경찰서에서 보냈다고 했다. 화를 내지는 않았다. 웃지도 않았다.",
+          "en": "Simon Marsh called to say they spent their wedding anniversary at the police station. He didn't sound angry. He didn't laugh either."
+        },
+        "report_days": 2
+      },
+      "meet_greet": {
+        "mood": "warm",
+        "dog_action": {
+          "ko": "찐빵이는 쌕쌕대며 나오더니 승현 씨 구두에 재채기를 하고는 쓰레기통을 보러 갔다.",
+          "en": "Ollie came out wheezing, sneezed on Simon's shoe, and went to see what was in the trash."
+        },
+        "applicant_reflex": {
+          "ko": "승현 씨는 그 숨소리를 듣고 있다가, 남들도 들었나 뒤를 돌아봤다.",
+          "en": "Simon listened to Ollie breathe, then turned around to see if anybody else could hear it."
+        },
+        "bonded_hint": {
+          "ko": "찐빵이는 긁어 주는 동안 앉은 채로 잠들어 코를 골았다.",
+          "en": "Ollie fell asleep sitting up while he was being scratched, and snored."
+        }
+      },
+      "probe": {
+        "expr": "tense",
+        "question": {
+          "ko": "오늘 여기 오신 거, 아내분은 아세요?",
+          "en": "Does your wife know you came here today?"
+        },
+        "answer": {
+          "ko": "아니요. 볼일 있다고만 했어요. 깜짝 선물이라 일부러 대충 말했죠.",
+          "en": "No. I said I had an errand. It's a surprise, so I kept it vague."
+        }
+      },
+      "wall_calls": {
+        "landlord": {
+          "caller": {
+            "ko": "집주인 예동희",
+            "en": "Landlord Martha Briggs"
+          },
+          "text": {
+            "ko": "1203호요? 네, 거기 개 키워도 돼요. 근데 두 분 중에 누구 일이에요?",
+            "en": "1203, the Marshes? Pets are allowed up there, yes. Which one of them is this about?"
+          },
+          "flag": ""
+        },
+        "work": {
+          "caller": {
+            "ko": "미래보험 영업2팀",
+            "en": "Futurelife Insurance, Sales Team 2"
+          },
+          "text": {
+            "ko": "영업2팀입니다. 국승현 씨요? 오늘 반차예요. 아내분도 저희 회사인데, 어, 그분도 반차네요. 메모 남겨 드려요?",
+            "en": "Sales Team 2. Marsh, which one? Simon's out on a half day. So is Megan, that's his wife, she works here too. Do you want to leave a message?"
+          },
+          "flag": "warn"
+        },
+        "registry": {
+          "caller": {
+            "ko": "시청 동물등록 조회",
+            "en": "City Pet Registry"
+          },
+          "text": {
+            "ko": "국승현. 등록 이력 없음, 민원 0건.",
+            "en": "Marsh, Simon. No licenses, no incidents listed."
+          },
+          "flag": ""
+        }
+      }
+    },
+    {
+      "id": "byeon_geumrye",
+      "name": {
+        "ko": "변금례",
+        "en": "Gail Brenner"
+      },
+      "color": "c9b695",
+      "look": {
+        "hair": "bun",
+        "hair_color": "gray",
+        "clothes": "quilted_vest",
+        "clothes_color": "oatmeal",
+        "item": "bag_strap",
+        "item_color": "dark_brown",
+        "brows": "calm",
+        "height": "small"
+      },
+      "hand": {
+        "font": "nanum_brush",
+        "slant": -0.06
+      },
+      "companion": {
+        "color": "574334",
+        "name": {
+          "ko": "조태용",
+          "en": "Troy Brenner"
+        },
+        "look": {
+          "hair": "buzz",
+          "hair_color": "dark_brown",
+          "clothes": "jumper",
+          "clothes_color": "dark_brown",
+          "item": "bag_strap",
+          "item_color": "dark_brown",
+          "brows": "smile",
+          "height": "tall"
+        }
+      },
+      "dog": "macaron",
+      "breeder": true,
+      "crime": "breeding",
+      "accepts": {
+        "weight_kg": [
+          1,
+          6
+        ],
+        "age_years": [
+          0,
+          2
+        ]
+      },
+      "home": {
+        "hours_away": 0,
+        "area_m2": 70,
+        "kids": false
+      },
+      "envelope": {
+        "amount": 40,
+        "after": "consent",
+        "front": {
+          "ko": "수고하십니다",
+          "en": "For your trouble"
+        },
+        "lines": {
+          "take_approve": {
+            "ko": "(조태용) 역시. 어머니, 인사드리세요. 좋은 분이에요.",
+            "en": "(Troy) There we go. Mom, say thank you. This is a good person."
+          },
+          "take_reject": {
+            "ko": "(조태용) 봉투는 받으시고요? 어머니, 가요. 이 양반 얼굴 잘 봐 두세요.",
+            "en": "(Troy) You took the envelope and still say no? Mom, we're going. Take a good look at this face."
+          },
+          "return_approve": {
+            "ko": "(조태용) 안 받으시네. …그래도 일은 해 주시고. 고맙습니다.",
+            "en": "(Troy) You won't take it. Well, you're still signing off. Thank you."
+          },
+          "return_reject": {
+            "ko": "(조태용) 알겠습니다. 이 동네 창구가 여기 하나뿐인 것도 아니고요.",
+            "en": "(Troy) Understood. This isn't the only desk in the county, you know."
+          },
+          "hand_over": {
+            "ko": "(변금례) 그게 뭔데 저리 가져가? 태용아, 그거 네 거니?",
+            "en": "(Gail) What's that? Where are you taking it? Troy, is that yours?"
+          },
+          "take_report": {
+            "ko": "(조태용) 봉투는 받으시고요? 그래요. 그것도 적어 두죠.",
+            "en": "(Troy) You kept the envelope and still called them in? I'm putting your name in my statement too."
+          }
+        }
+      },
+      "fields": {
+        "app.name": {
+          "text": {
+            "ko": "변금례",
+            "en": "Gail Brenner"
+          }
+        },
+        "app.age": {
+          "text": {
+            "ko": "78",
+            "en": "78"
+          },
+          "years": 78
+        },
+        "app.address": {
+          "text": {
+            "ko": "갈대밭로 75, 1층",
+            "en": "75 Reedfield Road"
+          }
+        },
+        "app.phone": {
+          "text": {
+            "ko": "4417-0909",
+            "en": "742-0909"
+          }
+        },
+        "app.housing": {
+          "text": {
+            "ko": "단독주택(마당, 창고 있음)",
+            "en": "House (yard and shed)"
+          }
+        },
+        "app.household": {
+          "text": {
+            "ko": "아들",
+            "en": "Son"
+          },
+          "people": 1
+        },
+        "app.pets_ok": {
+          "text": {
+            "ko": "예",
+            "en": "Yes"
+          }
+        },
+        "app.past_pets": {
+          "text": {
+            "ko": "없음",
+            "en": "None"
+          }
+        },
+        "app.wanted_dog": {
+          "text": {
+            "ko": "마카롱",
+            "en": "Lola"
+          },
+          "note": {
+            "ko": "안 되면 비슷한 작은 애",
+            "en": "Or a similar small one if not"
+          }
+        },
+        "app.hours_away": {
+          "text": {
+            "ko": "거의 없음(늘 집에 있다)",
+            "en": "Almost none (always home)"
+          }
+        },
+        "id.name": {
+          "text": {
+            "ko": "변금례",
+            "en": "Gail Brenner"
+          }
+        },
+        "id.birth": {
+          "text": {
+            "ko": "1947년 10월 5일",
+            "en": "Oct 5, 1947"
+          },
+          "date": [
+            1947,
+            10,
+            5
+          ]
+        },
+        "id.address": {
+          "text": {
+            "ko": "갈대밭로 75, 1층",
+            "en": "75 Reedfield Road"
+          }
+        },
+        "id.issued": {
+          "text": {
+            "ko": "2009년 3월 16일",
+            "en": "Mar 16, 2009"
+          }
+        },
+        "front.tenant": {
+          "text": {
+            "ko": "변금례",
+            "en": "Gail Brenner"
+          }
+        },
+        "front.address": {
+          "text": {
+            "ko": "갈대밭로 75, 1층",
+            "en": "75 Reedfield Road"
+          }
+        },
+        "front.housing": {
+          "text": {
+            "ko": "단독주택 70㎡(마당, 창고 있음)",
+            "en": "House, 70 m² (yard and shed)"
+          }
+        },
+        "front.term": {
+          "text": {
+            "ko": "재작년 3월 1일부터 4년",
+            "en": "Mar 1, 2024 - Feb 28, 2028"
+          }
+        },
+        "front.clause7": {
+          "text": {
+            "ko": "임차인은 반려동물을 기를 수 있다.",
+            "en": "The tenant may keep pets."
+          }
+        },
+        "back.special": {
+          "text": {
+            "ko": "마당과 창고는 임차인이 쓴다.",
+            "en": "The tenant has use of the yard and shed."
+          }
+        },
+        "back.landlord": {
+          "text": {
+            "ko": "황길녀",
+            "en": "Gloria Finch"
+          }
+        },
+        "back.landlord_phone": {
+          "text": {
+            "ko": "5591-2047",
+            "en": "317-2047"
+          }
+        },
+        "consent.applicant": {
+          "text": {
+            "ko": "변금례",
+            "en": "Gail Brenner"
+          }
+        },
+        "consent.address": {
+          "text": {
+            "ko": "갈대밭로 75, 1층",
+            "en": "75 Reedfield Road"
+          }
+        },
+        "consent.people": {
+          "people": [
+            {
+              "name": {
+                "ko": "조태용",
+                "en": "Troy Brenner"
+              },
+              "relation": {
+                "ko": "아들",
+                "en": "Son"
+              },
+              "signature": {
+                "ko": "조태용",
+                "en": "Troy Brenner"
+              },
+              "hand": {
+                "font": "nanum_pen",
+                "slant": -0.025
+              }
+            }
+          ]
+        },
+        "consent.date": {
+          "text": {
+            "ko": "3월 10일",
+            "en": "Mar 10"
+          }
+        },
+        "reg.owner": {
+          "text": {
+            "ko": "변금례",
+            "en": "Gail Brenner"
+          }
+        },
+        "reg.birth": {
+          "text": {
+            "ko": "1947년 10월 5일",
+            "en": "Oct 5, 1947"
+          }
+        },
+        "reg.records": {
+          "records": []
+        },
+        "reg.issued": {
+          "text": {
+            "ko": "2026년 3월 10일",
+            "en": "Mar 10, 2026"
+          }
+        }
+      },
+      "lines": [
+        {
+          "id": "greeting_yeom",
+          "text": {
+            "ko": "(조태용) 여기가 원래 이 창구 맞죠? 네, 여기로 오려고 했어요.",
+            "en": "(Troy) Is it always this window? Good. That's the one we want."
+          },
+          "if_envelope_taken": "yeom_dongha"
+        },
+        {
+          "id": "greeting_kang",
+          "text": {
+            "ko": "(조태용) 강미향이 제 사촌 형수예요. 여기는 사람을 오래 안 붙잡아 둔다고 하던데요.",
+            "en": "(Troy) Maureen Novak's my cousin Ted's wife. She says you don't waste people's time here."
+          },
+          "if_envelope_taken": "kang_mihyang"
+        },
+        {
+          "id": "enter",
+          "text": {
+            "ko": "(변금례) 마카롱 데리러 왔어요. 우리 아들이 휴대폰으로 강아지 사진을 수십 장을 넘기길래, 내가 이 애가 제일 곱다고 했지.",
+            "en": "(Gail) I came for Lola, dear. My son was showing me pictures on his phone, one after another, he's got hundreds, and I said this one was the prettiest."
+          },
+          "excerpt": {
+            "ko": "이 애가 제일 곱다고",
+            "en": "this one was the prettiest"
+          },
+          "dog_gone_text": {
+            "ko": "(변금례) 마카롱이요. 우리 아들이 사진을… 없어? 벌써 갔대? (조태용) 그럼 연필로 쓴 대로요. 비슷한 작은 애.",
+            "en": "(Gail) Lola, dear. My son showed me a picture. Not here? Already gone? (Troy) Then it's what I put in pencil, Mom. A similar small one."
+          }
+        },
+        {
+          "id": "follow",
+          "text": {
+            "ko": "(조태용) 어머니가 적적해하셔서요. 서류는 다 어머니 걸로 해 왔습니다. 깨끗합니다.",
+            "en": "(Troy) Mom's been lonely lately, so I thought a dog would help. Every form is in her name. It's clean."
+          }
+        },
+        {
+          "id": "follow2",
+          "text": {
+            "ko": "(변금례) 작은 애들은 오래 안 있어. 이제 좀 내 무릎에 앉는다 싶으면 아들 집으로 가 버려.",
+            "en": "(Gail) They never stay, the little ones. I just get one used to my lap, and then it's off to my son's place."
+          },
+          "excerpt": {
+            "ko": "아들 집으로 가 버려",
+            "en": "then it's off to my son's place"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "son_house",
+          "pairs": [
+            [
+              "say.follow2",
+              "app.household"
+            ],
+            [
+              "say.follow2",
+              "consent.people.1"
+            ]
+          ],
+          "question": {
+            "ko": "아드님이 같이 산다고 쓰셨는데, 아드님 집이 따로 있어요?",
+            "en": "You listed your son as living with you. Does he have a separate place?"
+          },
+          "answer": {
+            "ko": "(조태용) 어머니, 여기가 제 집이죠. (창구 쪽으로) 요즘 깜빡깜빡하세요.",
+            "en": "(Troy) Mom, this is my home too, remember? (to the desk) She's been forgetful lately."
+          },
+          "answer_excerpt": {
+            "ko": "요즘 깜빡깜빡하세요",
+            "en": "She's been forgetful lately"
+          }
+        },
+        {
+          "id": "care",
+          "kind": "check",
+          "pairs": [
+            [
+              "ans.son_house",
+              "app.hours_away"
+            ]
+          ],
+          "question": {
+            "ko": "어머니가 깜빡하시면 마카롱은 누가 돌봐요?",
+            "en": "If your mother forgets, who actually looks after the dog?"
+          },
+          "answer": {
+            "ko": "(조태용) 제가 다 하죠. 밥 주고, 물 갈고, 밤에는 마당을 호스로 싹 씻고요.",
+            "en": "(Troy) I do, all of it. Feed, water, and I hose the yard down at night."
+          },
+          "answer_dog_gone": {
+            "ko": "(조태용) 제가 다 하죠. 마당에서요. 저 개 잘 봅니다. 작은 애들은 특히요.",
+            "en": "(Troy) I do, all of it. Out in the yard. I'm good with dogs. Small ones, especially."
+          }
+        },
+        {
+          "id": "pencil",
+          "kind": "check",
+          "pairs": [
+            [
+              "say.enter",
+              "app.wanted_dog"
+            ]
+          ],
+          "question": {
+            "ko": "제일 예쁘다고 하셨는데 신청서에는 안 되면 비슷한 작은 애라고 적혀 있어요.",
+            "en": "You said it's the prettiest, but the form also says a similar small one would do."
+          },
+          "answer": {
+            "ko": "(변금례) 그건 내 글씨 아니야. 나는 연필 안 써. (조태용) 제가 썼습니다. 어머니 실망하실까 봐요.",
+            "en": "(Gail) That's not my handwriting. I never use pencil. (Troy) I wrote it, Mom. I didn't want you let down."
+          }
+        },
+        {
+          "id": "shed",
+          "kind": "check",
+          "pairs": [
+            [
+              "call.landlord",
+              "back.special"
+            ],
+            [
+              "call.landlord",
+              "app.past_pets"
+            ]
+          ],
+          "question": {
+            "ko": "집주인 말로는 밤마다 창고에서 작은 개 소리가 여럿 난대요.",
+            "en": "Your landlord says you can hear several small dogs in the shed every night."
+          },
+          "answer": {
+            "ko": "(조태용) 친구 개들을 잠깐 맡아 준 거예요. (변금례) 무슨 친구? 집에 누가 왔다는 말은 없었잖니.",
+            "en": "(Troy) Friends' dogs. I'm watching them for a while. (Gail) Which friends? You never told me you had people over."
+          }
+        }
+      ],
+      "calls": {
+        "landlord": {
+          "text": {
+            "ko": "옆집 황길녀예요. 변 할머니네? 십오 년을 별 탈 없이 사셨죠. 근데 아들이 들어와서 창고를 고치더니, 밤마다 거기서 작은 개 소리가 여럿 나요. 할머니는 귀가 어두워서 몰라요.",
+            "en": "The Brenners? I'm right next door. Fifteen years, never a peep. Then the son moves in and fixes up the shed, and now it's little dogs back there, all night, a whole bunch. She's hard of hearing, she has no idea."
+          }
+        }
+      },
+      "exit": {
+        "approve": {
+          "ko": "(변금례) 마카롱아, 이번엔 할미랑 앉자. 태용아, 나랑 앉는다고 했다.",
+          "en": "(Gail) Come here, Lola. You'll sit with me this time. Troy, I said with me."
+        },
+        "reject": {
+          "ko": "(변금례) 안 된대? 그래, 나는 괜찮아. 아들이 서운하겠네.",
+          "en": "(Gail) They said no? Well, I'm all right. Troy will be disappointed."
+        },
+        "approve_other": {
+          "ko": "(조태용) 작으면 다 좋습니다. 어리면 더 좋고요.",
+          "en": "(Troy) Small is fine. Younger is even better."
+        },
+        "report": {
+          "ko": "(조태용) …어머니는 아무것도 몰라요. 어머니는 두고 가요. (변금례) 태용아?",
+          "en": "(Troy) Mom doesn't know anything. Leave her out of it. (Gail) Troy?"
+        },
+        "refuse_weight_over": {
+          "ko": "(조태용) 그 애는 좀 크네요. 어머니는 작고 어린 애를 좋아하세요.",
+          "en": "(Troy) That one's a bit big. Mom likes them small and young."
+        },
+        "refuse_age_over": {
+          "ko": "(조태용) 그 애는 늙었네요. 어머니는 작고 어린 애를 좋아하세요.",
+          "en": "(Troy) That one's old. Mom likes them small and young."
+        },
+        "refuse_twice": {
+          "ko": "(조태용) 알겠습니다. 이 동네 창구가 여기 하나뿐인 것도 아니고요.",
+          "en": "(Troy) All right. There are other desks."
+        }
+      },
+      "annoyed": [
+        {
+          "ko": "(조태용) 어머니 피곤하세요. 빨리 좀 하시죠.",
+          "en": "(Troy) My mother's tired. Could we move this along?"
+        },
+        {
+          "ko": "(변금례) 태용아, 저 양반 눈이 나쁜가 봐.",
+          "en": "(Gail) Troy, I think this person needs glasses."
+        }
+      ],
+      "news": {
+        "reject": {
+          "ko": "변금례 씨가 혼자 전화를 했다. 아들이 며칠째 말을 안 한다며, 마당 개들 밥은 그래도 자기가 준다고 했다. 몇 마리냐고 물으니, 아들한테 물어봐야 한다고 했다.",
+          "en": "Gail Brenner called from a payphone after dinner. Troy hadn't spoken to her since they left the shelter, though she was still setting bowls out in the yard. When I asked how many dogs were back there, the line went quiet before she said she'd have to ask Troy."
+        },
+        "reject_days": 4,
+        "report": {
+          "ko": "갈대밭로 75 창고에서 작은 개 열한 마리가 나왔다고 한다. 변금례 씨는 그 개들을 처음 본다고 했다. 경찰은 그 말을 믿었다.",
+          "en": "Eleven small dogs were found in the shed at 75 Reedfield Road. Gail Brenner told the police she had never seen them before. They believed her."
+        },
+        "report_days": 4,
+        "approve": {
+          "ko": "갈대밭로 75 집주인 황길녀 씨가 음성 메시지를 남겼다. 태용 씨가 마카롱을 안고 어머니를 지나쳐 창고로 들어갔다고 한다. 불은 밤새 켜져 있었다. 처음 듣는 가느다란 소리가 하나 섞여 있더란다.",
+          "en": "[Voicemail, Gloria Finch at 75 Reedfield] Troy carried Lola right past his mother into the shed. Light stayed on till sunrise, and there was a thin little bark in there I've never heard before."
+        },
+        "approve_days": 2
+      },
+      "meet_greet": {
+        "mood": "uneasy",
+        "dog_action": {
+          "ko": "마카롱은 금례 할머니를 지나쳐 태용 씨를 졸졸 따라다녔다. 태용 씨가 서면 따라 섰다.",
+          "en": "Lola went past Gail and followed Troy up and down the counter. When he stopped, she stopped."
+        },
+        "applicant_reflex": {
+          "ko": "금례 할머니가 두 팔을 벌렸다. '아이고, 이리 와, 예쁜아.' 태용 씨가 말했다. '조심하세요, 어머니. 허리요.'",
+          "en": "Gail held out her arms. 'Come here, pretty.' Troy said, 'Careful, Mom. Your back.'"
+        }
+      },
+      "probe": {
+        "expr": "tense",
+        "question": {
+          "ko": "할머니, 지금 집에 개가 몇 마리 있어요?",
+          "en": "Ma'am, how many dogs do you have at home right now?"
+        },
+        "answer": {
+          "ko": "(변금례) 아이고, 세다가 잊어버렸네. 우리 아들이 다 챙겨. (조태용) 어머니 말씀은 데려올 애가 한 마리라는 거예요.",
+          "en": "(Gail) Oh, goodness, I lose count, dear. My son does all that. (Troy) She means the one we're taking home today. One."
+        },
+        "nudge": {
+          "ko": "세 번째 똑같은 '수고하십시오' 봉투와 같은 연필 메모다. 한 주소에서 신청서를 돌려 쓰고 있다.",
+          "en": "Third time seeing that exact 'For your trouble' envelope and the same penciled fallback note. One broker ring is coaching every form."
+        }
+      },
+      "wall_calls": {
+        "landlord": {
+          "caller": {
+            "ko": "집주인 황길녀",
+            "en": "Landlord Gloria Finch"
+          },
+          "text": {
+            "ko": "옆집 황길녀예요. 변 할머니네? 십오 년을 별 탈 없이 사셨죠. 근데 아들이 들어와서 창고를 고치더니, 밤마다 거기서 작은 개 소리가 여럿 나요. 할머니는 귀가 어두워서 몰라요.",
+            "en": "The Brenners? I'm right next door. Fifteen years, never a peep. Then the son moves in and fixes up the shed, and now it's little dogs back there, all night, a whole bunch. She's hard of hearing, she has no idea."
+          },
+          "flag": "crime"
+        },
+        "work": {
+          "caller": {
+            "ko": "갈대밭로 이웃",
+            "en": "Reedfield Road neighbor"
+          },
+          "text": {
+            "ko": "변 할머니요? 좋은 분이에요. 현관 밖으론 잘 안 나오시고. 아들은 밴이 있는데 밤에 들락거려요. 꼭 해 뜨기 전에요. 개 산책시키는 건 못 봤어요.",
+            "en": "Gail? She's a dear. You never see her past the porch. The son's got a van, it's in and out at night, always before it's light. I've never seen him walk a dog, no."
+          },
+          "flag": "warn"
+        },
+        "registry": {
+          "caller": {
+            "ko": "시청 동물관리과",
+            "en": "City Animal Control"
+          },
+          "text": {
+            "ko": "변금례, 등록 이력 없음. 조태용, 같은 주소, 등록 없음. 그 집 창고로 소음 민원이 두 건 있는데 아직 점검은 안 나갔어요.",
+            "en": "Brenner, Gail. Nothing registered. Troy Brenner, same address, nothing. There are two noise complaints about a shed there. Nobody's been out yet."
+          },
+          "flag": "warn"
+        }
+      }
+    },
+    {
+      "id": "ok_seonhui",
+      "name": {
+        "ko": "옥선희",
+        "en": "Sharon Novak"
+      },
+      "color": "e6d8bb",
+      "look": {
+        "hair": "perm",
+        "hair_color": "warm_gray",
+        "clothes": "cardigan",
+        "clothes_color": "cream",
+        "item": "scarf",
+        "item_color": "tan",
+        "brows": "smile",
+        "height": "medium"
+      },
+      "hand": {
+        "font": "gamja_flower",
+        "slant": 0.02
+      },
+      "dog": "gimbap",
+      "accepts": {
+        "weight_kg": [
+          0,
+          15
+        ],
+        "age_years": [
+          0,
+          20
+        ]
+      },
+      "home": {
+        "hours_away": 0,
+        "area_m2": 39,
+        "kids": false
+      },
+      "fields": {
+        "app.name": {
+          "text": {
+            "ko": "옥선희",
+            "en": "Sharon Novak"
+          }
+        },
+        "app.age": {
+          "text": {
+            "ko": "58",
+            "en": "58"
+          },
+          "years": 58
+        },
+        "app.address": {
+          "text": {
+            "ko": "개나리길 31, 2층",
+            "en": "31 Mechanic Lane, 2nd floor"
+          }
+        },
+        "app.phone": {
+          "text": {
+            "ko": "9126-5530",
+            "en": "814-5530"
+          }
+        },
+        "app.housing": {
+          "text": {
+            "ko": "빌라",
+            "en": "Walk-up"
+          }
+        },
+        "app.household": {
+          "text": {
+            "ko": "없음",
+            "en": "None"
+          },
+          "people": 0
+        },
+        "app.pets_ok": {
+          "text": {
+            "ko": "예",
+            "en": "Yes"
+          }
+        },
+        "app.past_pets": {
+          "text": {
+            "ko": "개 여러 마리(지금도 키운다)",
+            "en": "Several dogs (still has them)"
+          }
+        },
+        "app.wanted_dog": {
+          "text": {
+            "ko": "김밥",
+            "en": "Ziggy"
+          }
+        },
+        "app.hours_away": {
+          "text": {
+            "ko": "거의 없음",
+            "en": "Almost none"
+          }
+        },
+        "id.name": {
+          "text": {
+            "ko": "옥선희",
+            "en": "Sharon Novak"
+          }
+        },
+        "id.birth": {
+          "text": {
+            "ko": "1967년 9월 9일",
+            "en": "Sep 9, 1967"
+          },
+          "date": [
+            1967,
+            9,
+            9
+          ]
+        },
+        "id.address": {
+          "text": {
+            "ko": "개나리길 31, 2층",
+            "en": "31 Mechanic Lane, 2nd floor"
+          }
+        },
+        "id.issued": {
+          "text": {
+            "ko": "2017년 11월 20일",
+            "en": "Nov 20, 2017"
+          }
+        },
+        "front.tenant": {
+          "text": {
+            "ko": "옥선희",
+            "en": "Sharon Novak"
+          }
+        },
+        "front.address": {
+          "text": {
+            "ko": "개나리길 31, 2층",
+            "en": "31 Mechanic Lane, 2nd floor"
+          }
+        },
+        "front.housing": {
+          "text": {
+            "ko": "빌라 39㎡",
+            "en": "Walk-up, 39 m²"
+          }
+        },
+        "front.term": {
+          "text": {
+            "ko": "재작년 6월 1일부터 4년",
+            "en": "Jun 1, 2024 - May 31, 2028"
+          }
+        },
+        "front.clause7": {
+          "text": {
+            "ko": "임차인은 집주인의 허락 없이 반려동물을 기를 수 없다.",
+            "en": "The tenant may not keep pets without the landlord's consent."
+          },
+          "flags": [
+            "pet_ban"
+          ]
+        },
+        "back.special": {
+          "text": {
+            "ko": "반려견 2마리까지 허용",
+            "en": "Up to 2 dogs permitted"
+          },
+          "flags": [
+            "pet_allowed"
+          ]
+        },
+        "back.landlord": {
+          "text": {
+            "ko": "편숙자",
+            "en": "Marlene Pratt"
+          }
+        },
+        "back.landlord_phone": {
+          "text": {
+            "ko": "8820-3364",
+            "en": "814-3364"
+          }
+        },
+        "reg.owner": {
+          "text": {
+            "ko": "옥선희",
+            "en": "Sharon Novak"
+          }
+        },
+        "reg.birth": {
+          "text": {
+            "ko": "1967년 9월 9일",
+            "en": "Sep 9, 1967"
+          }
+        },
+        "reg.records": {
+          "records": [
+            {
+              "year": 2019,
+              "month": 4,
+              "dog": {
+                "ko": "별님",
+                "en": "Scout"
+              },
+              "breed": {
+                "ko": "몰티즈 믹스",
+                "en": "Maltese mix"
+              },
+              "event": "registered"
+            },
+            {
+              "year": 2020,
+              "month": 2,
+              "dog": {
+                "ko": "달님",
+                "en": "Moon"
+              },
+              "breed": {
+                "ko": "푸들 믹스",
+                "en": "Poodle mix"
+              },
+              "event": "registered"
+            },
+            {
+              "year": 2020,
+              "month": 9,
+              "dog": {
+                "ko": "해님",
+                "en": "Sunny"
+              },
+              "breed": {
+                "ko": "시츄 믹스",
+                "en": "Shih Tzu mix"
+              },
+              "event": "registered"
+            },
+            {
+              "year": 2021,
+              "month": 5,
+              "dog": {
+                "ko": "구름",
+                "en": "Cloud"
+              },
+              "breed": {
+                "ko": "진돗개 믹스",
+                "en": "Shepherd mix"
+              },
+              "event": "registered"
+            },
+            {
+              "year": 2021,
+              "month": 12,
+              "dog": {
+                "ko": "바다",
+                "en": "Ocean"
+              },
+              "breed": {
+                "ko": "믹스",
+                "en": "Mixed breed"
+              },
+              "event": "registered"
+            },
+            {
+              "year": 2022,
+              "month": 7,
+              "dog": {
+                "ko": "하늘",
+                "en": "Sky"
+              },
+              "breed": {
+                "ko": "몰티즈 믹스",
+                "en": "Maltese mix"
+              },
+              "event": "registered"
+            },
+            {
+              "year": 2023,
+              "month": 1,
+              "dog": {
+                "ko": "노을",
+                "en": "Dusk"
+              },
+              "breed": {
+                "ko": "포메라니안 믹스",
+                "en": "Pomeranian mix"
+              },
+              "event": "registered"
+            },
+            {
+              "year": 2023,
+              "month": 8,
+              "dog": {
+                "ko": "새벽",
+                "en": "Dawn"
+              },
+              "breed": {
+                "ko": "믹스",
+                "en": "Mixed breed"
+              },
+              "event": "registered"
+            },
+            {
+              "year": 2024,
+              "month": 3,
+              "dog": {
+                "ko": "이슬",
+                "en": "Dew"
+              },
+              "breed": {
+                "ko": "비숑 믹스",
+                "en": "Bichon mix"
+              },
+              "event": "registered"
+            },
+            {
+              "year": 2024,
+              "month": 10,
+              "dog": {
+                "ko": "무지개",
+                "en": "Rainbow"
+              },
+              "breed": {
+                "ko": "믹스",
+                "en": "Mixed breed"
+              },
+              "event": "registered"
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "dog": {
+                "ko": "햇살",
+                "en": "Sunbeam"
+              },
+              "breed": {
+                "ko": "치와와 믹스",
+                "en": "Chihuahua mix"
+              },
+              "event": "registered"
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "dog": {
+                "ko": "꽃님",
+                "en": "Blossom"
+              },
+              "breed": {
+                "ko": "믹스",
+                "en": "Mixed breed"
+              },
+              "event": "registered"
+            }
+          ]
+        },
+        "reg.issued": {
+          "text": {
+            "ko": "2026년 3월 10일",
+            "en": "Mar 10, 2026"
+          }
+        }
+      },
+      "lines": [
+        {
+          "id": "enter",
+          "text": {
+            "ko": "김밥이 보러 왔어요. 혼자 두면 신발을 다 물어뜯는다고요? 우리 집엔 혼자 남을 일이 없어요.",
+            "en": "Ziggy's the one who chews shoes when he's left alone? Well, that's all right. Nobody gets left alone in my house."
+          },
+          "excerpt": {
+            "ko": "우리 집엔 혼자 남을 일이 없어요",
+            "en": "Nobody gets left alone in my house"
+          },
+          "dog_gone_text": {
+            "ko": "김밥이 갔어요? 괜찮아요, 아무 애나요. 우리 집엔 혼자 남을 일이 없어요. 식구가 많거든요.",
+            "en": "Ziggy's gone? That's fine, any of them. Nobody gets left alone in my house. There's too many of us."
+          }
+        },
+        {
+          "id": "follow",
+          "text": {
+            "ko": "우리 집 개들이 다 착해요. 서로 핥아 주고, 서로 덮어 주고. 저는 밥만 주면 돼요.",
+            "en": "My dogs are all sweet. They lick each other and sleep in piles to keep warm. All I do is feed them."
+          },
+          "excerpt": {
+            "ko": "저는 밥만 주면 돼요",
+            "en": "All I do is feed them"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "count",
+          "pairs": [
+            [
+              "back.special",
+              "reg.records.*"
+            ],
+            [
+              "app.past_pets",
+              "back.special"
+            ]
+          ],
+          "question": {
+            "ko": "특약엔 두 마리까지인데, 기록엔 열두 마리가 다 살아 있어요.",
+            "en": "Your lease allows two dogs at most, but the registry shows twelve, all alive."
+          },
+          "answer": {
+            "ko": "집주인 할머니는 2층에 안 올라와요. 무릎이 안 좋으셔서.",
+            "en": "The landlady doesn't come up to the second floor. Bad hip."
+          }
+        },
+        {
+          "id": "room",
+          "kind": "check",
+          "pairs": [
+            [
+              "say.enter",
+              "front.housing"
+            ],
+            [
+              "reg.records.*",
+              "front.housing"
+            ]
+          ],
+          "question": {
+            "ko": "39㎡에 열세 마리면. 주무시는 자리는 있으세요?",
+            "en": "Thirteen dogs in a one-room apartment. Where do you sleep?"
+          },
+          "answer": {
+            "ko": "애들은 겹쳐서 자요. 사람만 넓은 데가 필요하지, 개는 안 그래요.",
+            "en": "They sleep in a pile. People need space. Dogs don't."
+          }
+        },
+        {
+          "id": "more",
+          "kind": "check",
+          "pairs": [
+            [
+              "say.follow",
+              "reg.records.*"
+            ]
+          ],
+          "question": {
+            "ko": "해마다 한두 마리씩 늘었네요.",
+            "en": "It looks like one or two more every year."
+          },
+          "answer": {
+            "ko": "다 불쌍한 애들이에요. 버려지면 누가 거둬요? 저기 벽에 명단 걸어 놨잖아요. 우리 집엔 명단 없어요.",
+            "en": "They're all strays and castoffs. If somebody dumps them, who takes them in? You've got a list on that wall. I haven't got a list."
+          }
+        }
+      ],
+      "calls": {
+        "landlord": {
+          "text": {
+            "ko": "옥 여사? 두 마리지. 계약서에 두 마리라고 썼으니까. 올라가 보진 못했어, 무릎이 이래서. 왜, 몇 마리라는데?",
+            "en": "Mrs. Novak? Two dogs. That's what the lease says, two. I haven't been up there, I can't do stairs, not with this hip. Why, how many does she say?"
+          }
+        }
+      },
+      "exit": {
+        "approve": {
+          "ko": "김밥아, 형 누나들 많아. 열두 명. 이름은 내가 다 외워.",
+          "en": "Ziggy, you've got big brothers and sisters. Twelve of them. I know every name."
+        },
+        "reject": {
+          "ko": "규칙은 다 지켰는데. 그 공은 쟤 돌려줘요. 찾을 거예요.",
+          "en": "I followed every rule. Well. Give him back his ball, would you? He'll look for it."
+        },
+        "approve_other": {
+          "ko": "그 애도 좋아요. 다 좋아요. 열세 번째는 누구든요.",
+          "en": "That one's fine too. They're all fine. Number thirteen could be anybody."
+        },
+        "report": {
+          "ko": "열두 마리 다 등록했어요. 하나도 안 빼고요. 그런 사람이 어딨어요?",
+          "en": "I registered all twelve. Every one of them. Who else does that?"
+        },
+        "refuse_weight_over": {
+          "ko": "그 애는 너무 커요. 우리 집 계단으로 못 올라가요.",
+          "en": "Too big. Not up my stairs."
+        },
+        "refuse_twice": {
+          "ko": "괜찮아요. 길에 가면 많아요.",
+          "en": "That's all right. There's plenty of them out on the street."
+        },
+        "foster": {
+          "ko": "사흘이요? 이틀이면 돼요. 이틀 밤만 지나면 누가 새로 온 앤지 몰라요.",
+          "en": "Three days? They only need two. After the second night you can't tell which one's new."
+        }
+      },
+      "news": {
+        "approve": {
+          "ko": "개나리길 31 2층에서 냄새 민원이 들어왔다. 시청이 문을 열자 개 열세 마리가 나왔다. 김밥은 보호소로 돌아온다.",
+          "en": "The city got a complaint about the smell at 31 Mechanic Lane, 2nd floor. When they opened the door, thirteen dogs came out. Ziggy is coming back to the shelter."
+        },
+        "approve_returns": true,
+        "approve_days": 7,
+        "reject": {
+          "ko": "옥선희 씨가 목줄 없는 작은 개를 안고 집에 들어가는 걸 봤다고 동네 사람이 전해 주었다.",
+          "en": "A neighbor says she saw Sharon Novak carry a small dog into her building. It had no leash on."
+        },
+        "reject_days": 5,
+        "report": {
+          "ko": "옥선희 씨는 그날 바로 풀려났다. 개나리길 31 2층 창문에 '개 데려가지 마세요'라는 종이가 붙었다고 한다.",
+          "en": "Sharon Novak was let go the same day. There's a sign in the second-floor window at 31 Mechanic Lane now: 'Don't take the dogs.'"
+        },
+        "report_days": 4
+      },
+      "meet_greet": {
+        "mood": "mixed",
+        "dog_action": {
+          "ko": "김밥이가 젖은 공을 선희 씨 앞에 떨어뜨렸다. 그다음엔 내 앞에, 그다음엔 서류함 앞에.",
+          "en": "Ziggy dropped a wet ball in front of Sharon, then in front of you, then in front of the filing cabinet."
+        },
+        "applicant_reflex": {
+          "ko": "선희 씨가 한 팔로 김밥이를 척 안아 올려 이빨을 살폈다.",
+          "en": "Sharon scooped Ziggy up in one arm and had a look at his teeth."
+        },
+        "bonded_hint": {
+          "ko": "김밥이는 벌써 선희 씨 신발 끈을 양쪽 다 풀어 놓았다.",
+          "en": "Ziggy already had both of Sharon's shoes untied."
+        }
+      },
+      "probe": {
+        "expr": "warm",
+        "question": {
+          "ko": "외출하시면 김밥이는 누가 봐 줘요?",
+          "en": "What about when you have to go out? Who's with Ziggy then?"
+        },
+        "answer": {
+          "ko": "거의 안 나가요. 장 보러 이십 분이나요. 그 사이엔 다른 애들이 있잖아요.",
+          "en": "I hardly go out. Twenty minutes for groceries. He'd have the others."
+        },
+        "question_dog_gone": {
+          "ko": "김밥이는 이미 다른 집으로 갔어요. 다른 활발한 아이를 데려가셔도 지금 있는 애들이랑 잘 지낼까요?",
+          "en": "Ziggy has already been placed. If you take another energetic dog, how would it get along with the ones you have?"
+        },
+        "answer_dog_gone": {
+          "ko": "그럼요. 우리 애들은 새 식구 들어오는 데 익숙해요. 이제 나이들이 많아서 거의 잠만 자요. 젊은 애가 오면 좀 일어나겠죠.",
+          "en": "Oh, easily. Mine are used to new ones coming in. They're getting old now, they mostly sleep. A young one might get them up."
+        }
+      },
+      "wall_calls": {
+        "landlord": {
+          "caller": {
+            "ko": "집주인 편숙자",
+            "en": "Landlord Marlene Pratt"
+          },
+          "text": {
+            "ko": "옥 여사? 두 마리지. 계약서에 두 마리라고 썼으니까. 올라가 보진 못했어, 무릎이 이래서. 왜, 몇 마리라는데?",
+            "en": "Mrs. Novak? Two dogs. That's what the lease says, two. I haven't been up there, I can't do stairs, not with this hip. Why, how many does she say?"
+          },
+          "flag": "warn"
+        },
+        "work": {
+          "caller": {
+            "ko": "개나리길 31 1층 이웃",
+            "en": "First-floor neighbor, 31 Mechanic Lane"
+          },
+          "text": {
+            "ko": "2층 아주머니요? 사람은 좋아요. 냄새가 문제지. 그리고 짖는 거요, 아침 여섯 시면 시작해요, 하루도 안 빼고. 몇 마리냐고요? 두 마리는 확실히 넘어요.",
+            "en": "Mrs. Novak, upstairs? She's nice. It's the smell. And the barking, that starts at six, every single morning. How many? More than two, I can tell you that."
+          },
+          "flag": "warn"
+        },
+        "registry": {
+          "caller": {
+            "ko": "시청 동물등록 조회",
+            "en": "City Pet Registry"
+          },
+          "text": {
+            "ko": "옥선희. 이분은 좀 길어요. 열두 마리 등록, 전부 현재 유효, 전부 갱신. 계약서에 열두 마리 된다고 써 있어요? 한번 보세요.",
+            "en": "Novak, Sharon. This one's long. Twelve dogs, all active, all renewed. Does her lease say she can have twelve? I'd look at the lease."
+          },
+          "flag": "warn"
+        }
+      }
+    }
+  ]
+}

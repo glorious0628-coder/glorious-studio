@@ -1,0 +1,1375 @@
+{
+  "id": "day15",
+  "date": {
+    "ko": "3월 18일, 15일 차",
+    "en": "March 18, Day 15"
+  },
+  "today": [
+    2026,
+    3,
+    18
+  ],
+  "goal": 3,
+  "questions_per_applicant": 3,
+  "city_evaluation": true,
+  "director_note": {
+    "ko": "오늘 평가예요. 세 마리. 평가라고 셔츠도 다려 입었는데, 그건 점수에 안 들어가죠.",
+    "en": "Review day. Three dogs. I ironed a shirt for it, which they don't count either."
+  },
+  "director_result": {
+    "met": {
+      "ko": "세 마리 됐어요. 수고했어요. 이제 시청에서 결과 불러 준대요. 같이 들어요.",
+      "en": "Three out. Thank you. City Hall's reading the numbers now. Come listen with me."
+    },
+    "unmet": {
+      "ko": "세 마리는 못 채웠네요. 시청에서 결과 불러 준대요. 같이 들어요.",
+      "en": "We didn't get to three. City Hall's reading out the result now. Come on, we'll hear it together."
+    },
+    "unmet_after_note": {
+      "note": "director_move",
+      "text": {
+        "ko": "세 마리는 못 채웠네요. 어제 쪽지 얘기는 안 할게요. 결과 나온대요. 같이 들어요.",
+        "en": "We didn't get to three. I'm not going to bring up yesterday's note. The result's in. Come on, we'll hear it together."
+      }
+    }
+  },
+  "town_news": {
+    "ko": "신문사 차가 새벽부터 갈대밭로 입구에 서 있다고 한다.",
+    "en": "A Citizens' Daily van has been parked at the end of Reedfield Road since before dawn."
+  },
+  "rules": [],
+  "documents": [],
+  "applicants": [
+    {
+      "id": "bu_seongjin",
+      "name": {
+        "ko": "부성진",
+        "en": "Dennis Ward"
+      },
+      "color": "8c9b77",
+      "look": {
+        "hair": "covered",
+        "hair_color": "gray",
+        "clothes": "work_jacket",
+        "clothes_color": "sage",
+        "item": "beanie",
+        "item_color": "warm_gray",
+        "brows": "worried",
+        "height": "medium"
+      },
+      "hand": {
+        "font": "nanum_pen",
+        "slant": 0.08
+      },
+      "dog": "baekseolgi",
+      "accepts": {
+        "weight_kg": [
+          3,
+          10
+        ],
+        "age_years": [
+          0,
+          10
+        ]
+      },
+      "home": {
+        "hours_away": 9,
+        "area_m2": 23,
+        "kids": false
+      },
+      "fields": {
+        "app.name": {
+          "text": {
+            "ko": "부성진",
+            "en": "Dennis Ward"
+          }
+        },
+        "app.age": {
+          "text": {
+            "ko": "47",
+            "en": "47"
+          },
+          "years": 47
+        },
+        "app.address": {
+          "text": {
+            "ko": "새싹로 12, 201호",
+            "en": "12 Railroad Avenue, Unit 201"
+          }
+        },
+        "app.phone": {
+          "text": {
+            "ko": "8241-6637",
+            "en": "419-6637"
+          }
+        },
+        "app.housing": {
+          "text": {
+            "ko": "원룸(자립 주택)",
+            "en": "Studio (supportive housing)"
+          }
+        },
+        "app.household": {
+          "text": {
+            "ko": "없음",
+            "en": "None"
+          },
+          "people": 0
+        },
+        "app.pets_ok": {
+          "text": {
+            "ko": "예",
+            "en": "Yes"
+          }
+        },
+        "app.past_pets": {
+          "text": {
+            "ko": "믹스 한 마리(누렁이, 잃어버렸다)",
+            "en": "One mixed breed (Goldie, lost)"
+          }
+        },
+        "app.wanted_dog": {
+          "text": {
+            "ko": "백설기",
+            "en": "Pearl"
+          }
+        },
+        "app.hours_away": {
+          "text": {
+            "ko": "하루 9시간(재활용센터)",
+            "en": "9 hours a day (recycling center)"
+          }
+        },
+        "id.name": {
+          "text": {
+            "ko": "부성진",
+            "en": "Dennis Ward"
+          }
+        },
+        "id.birth": {
+          "text": {
+            "ko": "1978년 11월 11일",
+            "en": "Nov 11, 1978"
+          },
+          "date": [
+            1978,
+            11,
+            11
+          ]
+        },
+        "id.address": {
+          "text": {
+            "ko": "새싹로 12, 201호",
+            "en": "12 Railroad Avenue, Unit 201"
+          }
+        },
+        "id.issued": {
+          "text": {
+            "ko": "2026년 2월 20일",
+            "en": "Feb 20, 2026"
+          }
+        },
+        "front.tenant": {
+          "text": {
+            "ko": "부성진",
+            "en": "Dennis Ward"
+          }
+        },
+        "front.address": {
+          "text": {
+            "ko": "새싹로 12, 201호",
+            "en": "12 Railroad Avenue, Unit 201"
+          }
+        },
+        "front.housing": {
+          "text": {
+            "ko": "원룸 23㎡",
+            "en": "Studio, 23 m²"
+          }
+        },
+        "front.term": {
+          "text": {
+            "ko": "올해 2월 15일부터 2년",
+            "en": "Feb 15, 2026 - Feb 14, 2028"
+          }
+        },
+        "front.clause7": {
+          "text": {
+            "ko": "임차인은 집주인의 허락 없이 반려동물을 기를 수 없다.",
+            "en": "The tenant may not keep pets without the landlord's consent."
+          },
+          "flags": [
+            "pet_ban"
+          ]
+        },
+        "back.special": {
+          "text": {
+            "ko": "10kg 이하 반려견 1마리 허용",
+            "en": "1 dog allowed, 10 kg or under"
+          },
+          "flags": [
+            "pet_allowed"
+          ],
+          "max_weight_kg": 10
+        },
+        "back.landlord": {
+          "text": {
+            "ko": "시립 주거복지센터장 이상규",
+            "en": "Samuel Kwon, Director, Municipal Housing Support Center"
+          }
+        },
+        "back.landlord_phone": {
+          "text": {
+            "ko": "8240-1100",
+            "en": "248-1100"
+          }
+        },
+        "reg.owner": {
+          "text": {
+            "ko": "부성진",
+            "en": "Dennis Ward"
+          }
+        },
+        "reg.birth": {
+          "text": {
+            "ko": "1978년 11월 11일",
+            "en": "Nov 11, 1978"
+          }
+        },
+        "reg.records": {
+          "records": [
+            {
+              "year": 2022,
+              "month": 9,
+              "dog": {
+                "ko": "누렁이",
+                "en": "Goldie"
+              },
+              "breed": {
+                "ko": "믹스",
+                "en": "Mixed breed"
+              },
+              "event": "registered"
+            },
+            {
+              "year": 2024,
+              "month": 1,
+              "dog": {
+                "ko": "누렁이",
+                "en": "Goldie"
+              },
+              "breed": {
+                "ko": "믹스",
+                "en": "Mixed breed"
+              },
+              "event": "lost"
+            }
+          ]
+        },
+        "reg.issued": {
+          "text": {
+            "ko": "2026년 3월 17일",
+            "en": "Mar 17, 2026"
+          }
+        },
+        "job.name": {
+          "text": {
+            "ko": "부성진",
+            "en": "Dennis Ward"
+          }
+        },
+        "job.workplace": {
+          "text": {
+            "ko": "새싹 재활용센터",
+            "en": "County Recycling Center"
+          }
+        },
+        "job.hours": {
+          "text": {
+            "ko": "오전 8시~오후 5시",
+            "en": "8 a.m. to 5 p.m."
+          },
+          "start": 8,
+          "end": 17
+        },
+        "job.phone": {
+          "text": {
+            "ko": "8200-3535",
+            "en": "742-3535"
+          }
+        },
+        "job.issued": {
+          "text": {
+            "ko": "2026년 3월 17일",
+            "en": "Mar 17, 2026"
+          }
+        }
+      },
+      "lines": [
+        {
+          "id": "enter",
+          "text": {
+            "ko": "백설기요. 하얀 애. 금방 더러워지는 거 알아요. 씻기면 돼요.",
+            "en": "Pearl. The white one. I know she'll get dirty. I'll wash her."
+          },
+          "dog_gone_text": {
+            "ko": "백설기요. 하얀 애. …갔어요? 아. 그럼 다른 애 봐도 돼요?",
+            "en": "Pearl. The white one. ...She's gone? Okay. Can I see somebody else?"
+          }
+        },
+        {
+          "id": "follow",
+          "text": {
+            "ko": "지난달에 방을 구했어요. 제 이름으로 계약했고요. 열쇠를 두 개 주더라고요. 하나가 남아요.",
+            "en": "I got a room last month. It's in my name. They gave me two keys, so there's one extra."
+          }
+        },
+        {
+          "id": "follow2",
+          "text": {
+            "ko": "전에 누렁이라고 있었어요. 지금도 어디서 잘 살 거예요. 좋은 데 가라고 제가 보냈으니까요.",
+            "en": "I had a dog before, Goldie. He's out there somewhere, doing fine. He went to a good place, because I'm the one who sent him."
+          },
+          "excerpt": {
+            "ko": "제가 보냈으니까요",
+            "en": "because I'm the one who sent him"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "sent",
+          "pairs": [
+            [
+              "say.follow2",
+              "reg.records.2"
+            ],
+            [
+              "app.past_pets",
+              "say.follow2"
+            ]
+          ],
+          "question": {
+            "ko": "보냈다고 하셨는데, 기록엔 잃어버림이에요.",
+            "en": "You said you sent him away. The record says lost."
+          },
+          "answer": {
+            "ko": "쉼터에서 개는 안 된대요. 영하 몇 도였어요. 시장 할머니 가게 앞에 묶어 놨어요, 채소 옆에. 좋은 분이라서. 시청 서류에 칸이 두 개 있길래, 다른 칸에 표시했어요.",
+            "en": "Shelter said no dogs. It was minus something. I tied him at Zabel's, by the produce, she's decent. The City Hall form had two boxes. I checked the other one."
+          }
+        },
+        {
+          "id": "center",
+          "kind": "check",
+          "pairs": [
+            [
+              "back.landlord",
+              "app.housing"
+            ]
+          ],
+          "question": {
+            "ko": "집주인이 주거복지센터네요.",
+            "en": "Your landlord is a housing support center."
+          },
+          "answer": {
+            "ko": "거리에서 지내던 사람들 들어가는 집이에요. 2년 일하면서 살면 계속 살 수 있어요. 작은 개 하나는 된대요. 물어봤어요.",
+            "en": "It's for people who were on the street. You work for two years, you get to stay. One small dog is allowed. I asked."
+          }
+        }
+      ],
+      "calls": {
+        "landlord": {
+          "text": {
+            "ko": "주거복지센터 이상규입니다. 부성진 씨요? 지난달에 입주하셨어요. 벽에 못 하나 박아도 되냐고 물으시더라고요. 개는 작은 걸로 한 마리 돼요. 다들 작다고는 하던데, 제가 가서 볼 거예요.",
+            "en": "Kwon, Housing Support Center. Ward moved in last month. He asked me if he was allowed to put a nail in the wall. One dog, small. They all tell me it's small. I'll be checking."
+          }
+        }
+      },
+      "exit": {
+        "approve": {
+          "ko": "백설기야, 열쇠 남는 거 네 거야. 쓸 데는 없고. 목줄에 달아 줄게.",
+          "en": "I've got a key for you, Pearl. It doesn't do anything. You can have it on your collar."
+        },
+        "reject": {
+          "ko": "'잃어버림'이요. 그거 때문이죠.",
+          "en": "It's the 'lost,' isn't it. On the record."
+        },
+        "approve_other": {
+          "ko": "네. 얘로 할게요. 고맙습니다.",
+          "en": "Yeah. This one's good. Thanks."
+        },
+        "report": {
+          "ko": "경찰서 어딘지 알아요. 걸어갈게요.",
+          "en": "I know where the station is. I can walk."
+        },
+        "refuse_weight_over": {
+          "ko": "계약이 작은 개까지예요. 그 방 놓치면 안 돼요.",
+          "en": "Too big for my lease. I'm not losing that room."
+        },
+        "refuse_age_over": {
+          "ko": "나이가 많네요. 낮엔 제가 일해서, 아프면 아무도 없어요.",
+          "en": "That's an old one. I'm at work all day. If it got sick there'd be nobody home."
+        },
+        "refuse_twice": {
+          "ko": "아니요. 다음에 올게요.",
+          "en": "No. I'll come back another day."
+        },
+        "foster": {
+          "ko": "사흘이요. 네. 문 앞에 자리 만들어 놓을게요.",
+          "en": "Three days. Okay. I'll make a spot for her by the door."
+        }
+      },
+      "news": {
+        "approve": {
+          "ko": "백설기가 새싹 재활용센터로 출근한다고 한다. 점심시간엔 다 같이 산책을 시킨단다. 이제 별로 하얗지 않다고 한다.",
+          "en": "Pearl goes to work at the County Recycling Center now. The whole crew walks her at lunch. We hear she isn't very white anymore."
+        },
+        "approve_days": 5,
+        "reject": {
+          "ko": "부성진 씨가 시장 할머니 가게에 들러 누렁이 소식을 물었다고 한다. 그해 겨울에 누가 데려갔다고만 했다고 한다.",
+          "en": "Dennis Ward walked down to Mrs. Zabel's produce stand to ask about Goldie. 'Somebody decent took him in that winter,' was all she'd give him."
+        },
+        "reject_days": 3,
+        "report": {
+          "ko": "재활용센터에서 전화가 왔다. 부성진 씨가 하루 결근했는데, 입주하고 처음이라고 했다. 무슨 일 있느냐고 물었다.",
+          "en": "The recycling center called. Dennis Ward missed a shift, his first since he moved in. They wanted to know if something had happened."
+        },
+        "report_days": 3
+      },
+      "meet_greet": {
+        "mood": "warm",
+        "dog_action": {
+          "ko": "백설기는 성진 씨 둘레를 한 바퀴 빙 돌며 장화 냄새를 맡더니 재채기를 했다.",
+          "en": "Pearl walked a slow circle around Dennis, smelled his boots for a long time, and sneezed."
+        },
+        "applicant_reflex": {
+          "ko": "'거의 깡통이야.' 성진 씨가 백설기에게 말했다.",
+          "en": "'It's mostly cans,' Dennis told her."
+        },
+        "bonded_hint": {
+          "ko": "누가 웃으면 백설기는 꼬리를 친다. 자기한테 웃은 게 아니어도 친다.",
+          "en": "Pearl wags when somebody laughs, even if it has nothing to do with her."
+        }
+      },
+      "probe": {
+        "expr": "worried",
+        "question": {
+          "ko": "아홉 시간이면 긴데요. 일하는 동안 백설기는 어떻게 하죠?",
+          "en": "Nine hours is long. What does Pearl do while you're at work?"
+        },
+        "answer": {
+          "ko": "센터까지 걸어서 육 분이에요. 점심때 집에 와요. 시계 보면서 걸어 봤어요.",
+          "en": "It's six minutes on foot. I can be home at lunch. I walked it with a watch."
+        },
+        "question_dog_gone": {
+          "ko": "백설기는 이미 다른 집으로 갔어요. 다른 개를 데려가시면, 일하는 아홉 시간 동안은 어떻게 하죠?",
+          "en": "Pearl's gone to another home. If you took a different dog, what would it do while you're at work for nine hours?"
+        },
+        "answer_dog_gone": {
+          "ko": "센터가 집에서 걸어서 6분이라 점심때 와요. 두 번 재 봤어요, 한 번은 비 올 때. 혼자 있는 건 길어야 네 시간이에요.",
+          "en": "It's six minutes on foot, so I'm home at lunch. I timed it twice, once in the rain. Four hours alone is the most it'd be."
+        }
+      },
+      "wall_calls": {
+        "landlord": {
+          "caller": {
+            "ko": "시립 주거복지센터장 이상규",
+            "en": "Landlord Samuel Kwon"
+          },
+          "text": {
+            "ko": "주거복지센터 이상규입니다. 부성진 씨요? 지난달에 입주하셨어요. 벽에 못 하나 박아도 되냐고 물으시더라고요. 개는 작은 걸로 한 마리 돼요. 다들 작다고는 하던데, 제가 가서 볼 거예요.",
+            "en": "Kwon, Housing Support Center. Ward moved in last month. He asked me if he was allowed to put a nail in the wall. One dog, small. They all tell me it's small. I'll be checking."
+          },
+          "flag": ""
+        },
+        "work": {
+          "caller": {
+            "ko": "새싹 재활용센터",
+            "en": "County Recycling Center"
+          },
+          "text": {
+            "ko": "성진 씨요? 8시에 와서 5시에 가요. 누가 버린 의자를 고쳐서 저 쓰라고 줬어요. 개요? 저는 찬성이요. 끊을게요, 트럭 들어와요.",
+            "en": "County Recycling. Dennis? In at eight, out at five. He brought me in a chair somebody threw out, he'd fixed the leg. A dog? I'd say yes. Got to go, there's a truck in."
+          },
+          "flag": ""
+        },
+        "registry": {
+          "caller": {
+            "ko": "시청 동물등록 조회",
+            "en": "City Pet Registry"
+          },
+          "text": {
+            "ko": "부성진 씨. 한 마리 있네요, 누렁이, 믹스. 분실 신고 들어왔고, 찾았다는 기록은 없어요. 민원 0건.",
+            "en": "Ward, Dennis. One dog, Goldie, mixed breed. Reported lost. Nothing after that, so I guess he never turned up. All renewals on time, nothing flagged."
+          },
+          "flag": ""
+        }
+      }
+    },
+    {
+      "id": "seon_jaeho",
+      "name": {
+        "ko": "선재호",
+        "en": "Dave Halvorsen"
+      },
+      "color": "b5844f",
+      "look": {
+        "hair": "short",
+        "hair_color": "dark_brown",
+        "clothes": "coat",
+        "clothes_color": "tan",
+        "item": "round_glasses",
+        "brows": "blank",
+        "height": "tall"
+      },
+      "hand": {
+        "font": "nanum_pen",
+        "slant": 0.12
+      },
+      "dog": "sujebi",
+      "accepts": {
+        "weight_kg": [
+          0,
+          40
+        ],
+        "age_years": [
+          0,
+          20
+        ]
+      },
+      "home": {
+        "hours_away": 10,
+        "area_m2": 27,
+        "kids": false
+      },
+      "fields": {
+        "app.name": {
+          "text": {
+            "ko": "선재호",
+            "en": "Dave Halvorsen"
+          }
+        },
+        "app.age": {
+          "text": {
+            "ko": "35",
+            "en": "35"
+          },
+          "years": 35
+        },
+        "app.address": {
+          "text": {
+            "ko": "돌담길 6, 503호",
+            "en": "6 Fieldstone Lane, Unit 203"
+          }
+        },
+        "app.phone": {
+          "text": {
+            "ko": "3762-8814",
+            "en": "419-8814"
+          }
+        },
+        "app.housing": {
+          "text": {
+            "ko": "오피스텔",
+            "en": "Studio apartment"
+          }
+        },
+        "app.household": {
+          "text": {
+            "ko": "없음",
+            "en": "None"
+          },
+          "people": 0
+        },
+        "app.pets_ok": {
+          "text": {
+            "ko": "예",
+            "en": "Yes"
+          }
+        },
+        "app.past_pets": {
+          "text": {
+            "ko": "없음",
+            "en": "None"
+          }
+        },
+        "app.wanted_dog": {
+          "text": {
+            "ko": "수제비",
+            "en": "Barnaby"
+          }
+        },
+        "app.hours_away": {
+          "text": {
+            "ko": "하루 10시간(신문사)",
+            "en": "10 hours a day (newspaper)"
+          }
+        },
+        "id.name": {
+          "text": {
+            "ko": "선재호",
+            "en": "Dave Halvorsen"
+          }
+        },
+        "id.birth": {
+          "text": {
+            "ko": "1990년 4월 25일",
+            "en": "Apr 25, 1990"
+          },
+          "date": [
+            1990,
+            4,
+            25
+          ]
+        },
+        "id.address": {
+          "text": {
+            "ko": "돌담길 6, 503호",
+            "en": "6 Fieldstone Lane, Unit 203"
+          }
+        },
+        "id.issued": {
+          "text": {
+            "ko": "2022년 8월 8일",
+            "en": "Aug 8, 2022"
+          }
+        },
+        "front.tenant": {
+          "text": {
+            "ko": "선재호",
+            "en": "Dave Halvorsen"
+          }
+        },
+        "front.address": {
+          "text": {
+            "ko": "돌담길 6, 503호",
+            "en": "6 Fieldstone Lane, Unit 203"
+          }
+        },
+        "front.housing": {
+          "text": {
+            "ko": "오피스텔 27㎡",
+            "en": "Studio apartment, 27 m²"
+          }
+        },
+        "front.term": {
+          "text": {
+            "ko": "작년 10월 1일부터 2년",
+            "en": "Oct 1, 2025 - Sep 30, 2027"
+          }
+        },
+        "front.clause7": {
+          "text": {
+            "ko": "임차인은 반려동물을 기를 수 있다.",
+            "en": "The tenant may keep pets."
+          }
+        },
+        "back.special": {
+          "text": {
+            "ko": "없음",
+            "en": "None"
+          }
+        },
+        "back.landlord": {
+          "text": {
+            "ko": "김정화",
+            "en": "Susan Kim"
+          }
+        },
+        "back.landlord_phone": {
+          "text": {
+            "ko": "3760-4471",
+            "en": "731-3760"
+          }
+        },
+        "reg.owner": {
+          "text": {
+            "ko": "선재호",
+            "en": "Dave Halvorsen"
+          }
+        },
+        "reg.birth": {
+          "text": {
+            "ko": "1990년 4월 25일",
+            "en": "Apr 25, 1990"
+          }
+        },
+        "reg.records": {
+          "records": []
+        },
+        "reg.issued": {
+          "text": {
+            "ko": "2026년 3월 17일",
+            "en": "Mar 17, 2026"
+          }
+        },
+        "job.name": {
+          "text": {
+            "ko": "선재호",
+            "en": "Dave Halvorsen"
+          }
+        },
+        "job.workplace": {
+          "text": {
+            "ko": "시민일보 사회부",
+            "en": "Citizens' Daily, City Desk"
+          }
+        },
+        "job.hours": {
+          "text": {
+            "ko": "오전 9시~오후 7시",
+            "en": "9 a.m. to 7 p.m."
+          },
+          "start": 9,
+          "end": 19
+        },
+        "job.phone": {
+          "text": {
+            "ko": "3700-9090",
+            "en": "384-9090"
+          }
+        },
+        "job.issued": {
+          "text": {
+            "ko": "2026년 3월 17일",
+            "en": "Mar 17, 2026"
+          }
+        }
+      },
+      "lines": [
+        {
+          "id": "enter",
+          "text": {
+            "ko": "수제비요. 오늘 명단에 있죠? 여기 세 번 들어왔다면서요. 그거 기록이에요? 그런 건 누가 집계해요?",
+            "en": "Barnaby. He's on today's list, right? He's been in here three times. Is that a record? Who'd know if that's a record?"
+          },
+          "excerpt": {
+            "ko": "세 번 들어왔다면서요",
+            "en": "been in here three times"
+          },
+          "dog_gone_text": {
+            "ko": "수제비가 없어요? 세 번 들어왔다면서 하필 오늘 나가네. 그럼 명단에 있는 다른 애로요. 명단에 있기만 하면 돼요.",
+            "en": "Barnaby already went home? Good, glad he stayed off the dawn list. Still, I'd like to ask about February's ledger if you've got two minutes."
+          }
+        },
+        {
+          "id": "follow",
+          "text": {
+            "ko": "오늘 쉬는 날이라 왔어요. 사진 한 장 찍어도 돼요? 개랑요. 저기 책상도 좀 나오게.",
+            "en": "It's my day off, so I stopped by. Can I get a picture? With the dog. And the desk, if you could lean over a bit."
+          },
+          "excerpt": {
+            "ko": "오늘 쉬는 날이라 왔어요",
+            "en": "It's my day off, so I stopped by"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "how",
+          "kind": "check",
+          "pairs": [
+            [
+              "say.enter",
+              "dog.memo"
+            ]
+          ],
+          "question": {
+            "ko": "그건 어떻게 아셨어요?",
+            "en": "How did you know that?"
+          },
+          "answer": {
+            "ko": "시청 평가표요. 제 책상에 들어왔어요, 어떻게 들어왔는지는 묻지 마시고. 안락사 숫자 옆에 연필로 이름이 하나 적혀 있더라고요. 수제비.",
+            "en": "City Hall's review sheet. It ended up on my desk, don't ask how. There's the euthanasia column, and next to it somebody's penciled a name. Barnaby."
+          },
+          "answer_dog_gone": {
+            "ko": "시청 평가표요. 제 책상에 들어왔어요, 어떻게 들어왔는지는 묻지 마시고. 안락사 숫자 옆에 연필로 칸 번호 세 개가 적혀 있더라고요.",
+            "en": "City Hall's review sheet. It ended up on my desk, don't ask how. There's the euthanasia column, and next to it somebody's penciled three kennel numbers."
+          }
+        },
+        {
+          "id": "paper",
+          "kind": "check",
+          "pairs": [
+            [
+              "say.follow",
+              "job.workplace"
+            ]
+          ],
+          "question": {
+            "ko": "신문사 다니세요?",
+            "en": "You work at a newspaper?"
+          },
+          "answer": {
+            "ko": "시민일보 사회부요. 근데 오늘은 쉬는 날이라니까요. 카메라는 그냥 들고 다녀요. 사진은 기념이고요.",
+            "en": "Citizens' Daily, city desk. But I'm off today, like I said. I just carry the camera around. It's a souvenir."
+          }
+        },
+        {
+          "id": "reeds",
+          "pairs": [
+            [
+              "call.work",
+              "say.follow"
+            ]
+          ],
+          "question": {
+            "ko": "회사에선 오늘 취재 나가셨다던데요. 갈대밭로요.",
+            "en": "Your office says you're out on assignment today. On Reedfield Road."
+          },
+          "answer": {
+            "ko": "거기 들렀다 온 거예요. 그 동네에 개 찍어 내서 파는 집이 있거든요. 기사 나가기 전에 여기 숫자도 보려고요. 한 김에 다 하면 좋잖아요.",
+            "en": "Okay, I was there first. Somebody on that road is breeding dogs and selling them. I wanted a look at your numbers before the story runs. It was on the way."
+          }
+        }
+      ],
+      "calls": {
+        "work": {
+          "text": {
+            "ko": "사회부입니다. 선 기자요? 오늘 갈대밭로 취재 나갔는데요. 보호소요? 무슨 보호소요? 거기 간다는 말은 없었는데.",
+            "en": "Citizens' Daily, City Desk. Halvorsen? He's out on Reedfield Road today, on a story. A shelter? What shelter? He didn't say anything about a shelter."
+          }
+        }
+      },
+      "exit": {
+        "approve": {
+          "ko": "좋아요. 근데 이거 줄을 어느 쪽을 잡아요? 아, 수제비는 기사에 안 나와요. 약속해요.",
+          "en": "Great. Which end of this do I hold? Oh, and Barnaby won't be in the story. You have my word."
+        },
+        "reject": {
+          "ko": "알겠어요. 보호소 얘기는 뺄게요. 이러면 보통 고맙다고들 하던데.",
+          "en": "All right. I'll leave the shelter out of the story. People usually say thank you when I do that."
+        },
+        "approve_other": {
+          "ko": "얘도 명단에 있던 애죠? 좋아요. 안녕. 얘 물어요?",
+          "en": "This one was on the list too, right? Good. Hello. Does it bite?"
+        },
+        "report": {
+          "ko": "기자를 신고한다고요? 그거 바로 제목 되는 건 아시죠?",
+          "en": "You're reporting a reporter? You know that's a headline, right?"
+        }
+      },
+      "news": {
+        "approve": {
+          "ko": "시민일보에 갈대밭로 기사가 났다. 보호소 얘기는 맨 끝에 한 줄이다. 창구에서 질문을 많이 하더라고 한다. 개 이름은 없다.",
+          "en": "The Reedfield Road story is in the Citizens' Daily. The shelter gets one line at the very end. It says the desk asks a lot of questions. No dog is named."
+        },
+        "approve_days": 3,
+        "reject": {
+          "ko": "시민일보에 갈대밭로 기사가 크게 났다. 보호소 얘기는 한 줄도 없다.",
+          "en": "The Citizens' Daily gave Reedfield Road most of a page. The photo is of a padlocked shed behind 81. There isn't a word about the shelter."
+        },
+        "reject_days": 3,
+        "report": {
+          "ko": "시민일보에 갈대밭로 기사가 났다. 그 밑에 짧은 기사가 하나 더 있다. '보호소 창구, 취재 기자 신고.' 둘 다 선재호 기자가 썼다.",
+          "en": "The Reedfield Road story is in the Citizens' Daily. Under it there's a short one: 'Shelter Counter Reports Reporter on Assignment.' Dave Halvorsen wrote both."
+        },
+        "report_days": 3
+      },
+      "meet_greet": {
+        "mood": "uneasy",
+        "dog_action": {
+          "ko": "수제비는 문 쪽을 보고 엎드려서 그대로 있었다.",
+          "en": "Barnaby lay down facing the door and stayed like that."
+        },
+        "applicant_reflex": {
+          "ko": "재호 씨는 수제비 뒤통수에 대고 인사를 하고는 벽에 붙은 명단을 찍었다.",
+          "en": "Dave said hello to the back of Barnaby's head and took a picture of the list on the wall."
+        }
+      },
+      "probe": {
+        "expr": "tense",
+        "question": {
+          "ko": "왜 하필 시청 최종 집계 몇 시간 전에 오셨어요?",
+          "en": "Why come today, a few hours before City Hall's final count?"
+        },
+        "answer": {
+          "ko": "여기 2월 숫자가 너무 깔끔해서요. 다른 데는 다 엉망이거든요. 2월 건 누가 하세요?",
+          "en": "Your February's very tidy. Everybody else's is a mess. Who does your February?"
+        },
+        "nudge": {
+          "ko": "재호 씨는 책상 위 서류를 거꾸로 읽고 있었다.",
+          "en": "Dave was reading the papers on your desk upside down."
+        },
+        "if_envelope_taken": {
+          "ko": "모린, 더스틴, 게일, 테사. 그 사람들 얘기를 듣다 보면 봉투랑 이 창구가 자꾸 나와요. 그건 아직 안 썼어요. 오늘은 숫자만요.",
+          "en": "Maureen, Dustin, Gail, Tessa. I ask around about them and I keep hearing about envelopes and this desk. I haven't printed that. Today I'm just asking about the numbers."
+        }
+      },
+      "wall_calls": {
+        "landlord": {
+          "caller": {
+            "ko": "돌담길 6 집주인 김정화",
+            "en": "Landlord Susan Kim"
+          },
+          "text": {
+            "ko": "503호 선 씨요? 개는 계약상 되는데, 그분이 개를요? 화분도 하나 없던데.",
+            "en": "Susan Kim, property manager. Halvorsen in 203? The lease allows pets. He wants a dog? Him? He doesn't even own a plant."
+          },
+          "flag": ""
+        },
+        "work": {
+          "caller": {
+            "ko": "시민일보 사회부",
+            "en": "Citizens' Daily, City Desk"
+          },
+          "text": {
+            "ko": "사회부입니다. 선 기자요? 오늘 갈대밭로 취재 나갔는데요. 보호소요? 무슨 보호소요? 거기 간다는 말은 없었는데.",
+            "en": "Citizens' Daily, City Desk. Halvorsen? He's out on Reedfield Road today, on a story. A shelter? What shelter? He didn't say anything about a shelter."
+          },
+          "flag": "warn"
+        },
+        "registry": {
+          "caller": {
+            "ko": "시청 동물등록 조회",
+            "en": "City Pet Registry"
+          },
+          "text": {
+            "ko": "선재호 씨. 등록된 개 없고, 민원 0건. 시민일보 그 선재호 씨예요? 제가 말했다고 쓰지 마세요.",
+            "en": "Halvorsen, Dave. No licenses, clear record. Is that the one from the Citizens' Daily? Don't let him quote me."
+          },
+          "flag": ""
+        }
+      }
+    },
+    {
+      "id": "tae_dongseok",
+      "name": {
+        "ko": "태동석",
+        "en": "Raymond O'Brien"
+      },
+      "color": "e6d8bb",
+      "look": {
+        "hair": "short",
+        "hair_color": "gray",
+        "clothes": "shirt",
+        "clothes_color": "cream",
+        "item": "cane",
+        "item_color": "cream",
+        "brows": "calm",
+        "height": "medium"
+      },
+      "hand": {
+        "font": "gamja_flower",
+        "slant": -0.08
+      },
+      "dog": "danpat",
+      "pencil": [
+        "application"
+      ],
+      "accepts": {
+        "weight_kg": [
+          10,
+          30
+        ],
+        "age_years": [
+          2,
+          12
+        ]
+      },
+      "home": {
+        "hours_away": 8,
+        "area_m2": 45,
+        "kids": false
+      },
+      "fields": {
+        "app.name": {
+          "text": {
+            "ko": "태동석",
+            "en": "Raymond O'Brien"
+          }
+        },
+        "app.age": {
+          "text": {
+            "ko": "58",
+            "en": "58"
+          },
+          "years": 58
+        },
+        "app.address": {
+          "text": {
+            "ko": "매화나무길 3, 1층",
+            "en": "3 Depot Lane, Main Floor"
+          }
+        },
+        "app.phone": {
+          "text": {
+            "ko": "6517-2090",
+            "en": "419-2090"
+          }
+        },
+        "app.housing": {
+          "text": {
+            "ko": "빌라",
+            "en": "Walk-up"
+          }
+        },
+        "app.household": {
+          "text": {
+            "ko": "없음",
+            "en": "None"
+          },
+          "people": 0
+        },
+        "app.pets_ok": {
+          "text": {
+            "ko": "예",
+            "en": "Yes"
+          }
+        },
+        "app.past_pets": {
+          "text": {
+            "ko": "없음",
+            "en": "None"
+          }
+        },
+        "app.wanted_dog": {
+          "text": {
+            "ko": "단팥",
+            "en": "Bear"
+          }
+        },
+        "app.hours_away": {
+          "text": {
+            "ko": "하루 8시간(안마원)",
+            "en": "8 hours a day (massage clinic)"
+          }
+        },
+        "id.name": {
+          "text": {
+            "ko": "태동석",
+            "en": "Raymond O'Brien"
+          }
+        },
+        "id.birth": {
+          "text": {
+            "ko": "1967년 8월 8일",
+            "en": "Aug 8, 1967"
+          },
+          "date": [
+            1967,
+            8,
+            8
+          ]
+        },
+        "id.address": {
+          "text": {
+            "ko": "매화나무길 3, 1층",
+            "en": "3 Depot Lane, Main Floor"
+          }
+        },
+        "id.issued": {
+          "text": {
+            "ko": "2018년 3월 26일",
+            "en": "Mar 26, 2018"
+          }
+        },
+        "front.tenant": {
+          "text": {
+            "ko": "태동석",
+            "en": "Raymond O'Brien"
+          }
+        },
+        "front.address": {
+          "text": {
+            "ko": "매화나무길 3, 1층",
+            "en": "3 Depot Lane, Main Floor"
+          }
+        },
+        "front.housing": {
+          "text": {
+            "ko": "빌라 45㎡",
+            "en": "Walk-up, 45 m²"
+          }
+        },
+        "front.term": {
+          "text": {
+            "ko": "재작년 6월 1일부터 4년",
+            "en": "Jun 1, 2024 - May 31, 2028"
+          }
+        },
+        "front.clause7": {
+          "text": {
+            "ko": "임차인은 반려동물을 기를 수 있다.",
+            "en": "The tenant may keep pets."
+          }
+        },
+        "back.special": {
+          "text": {
+            "ko": "없음",
+            "en": "None"
+          }
+        },
+        "back.landlord": {
+          "text": {
+            "ko": "박을순",
+            "en": "Elsie Park"
+          }
+        },
+        "back.landlord_phone": {
+          "text": {
+            "ko": "6510-3324",
+            "en": "248-3324"
+          }
+        },
+        "reg.owner": {
+          "text": {
+            "ko": "태동석",
+            "en": "Raymond O'Brien"
+          }
+        },
+        "reg.birth": {
+          "text": {
+            "ko": "1967년 8월 8일",
+            "en": "Aug 8, 1967"
+          }
+        },
+        "reg.records": {
+          "records": []
+        },
+        "reg.issued": {
+          "text": {
+            "ko": "2026년 3월 17일",
+            "en": "Mar 17, 2026"
+          }
+        },
+        "job.name": {
+          "text": {
+            "ko": "태동석",
+            "en": "Raymond O'Brien"
+          }
+        },
+        "job.workplace": {
+          "text": {
+            "ko": "별빛안마원",
+            "en": "Starlight Massage Clinic"
+          }
+        },
+        "job.hours": {
+          "text": {
+            "ko": "오전 10시~오후 6시",
+            "en": "10 a.m. to 6 p.m."
+          },
+          "start": 10,
+          "end": 18
+        },
+        "job.phone": {
+          "text": {
+            "ko": "6500-7171",
+            "en": "419-7171"
+          }
+        },
+        "job.issued": {
+          "text": {
+            "ko": "2026년 3월 17일",
+            "en": "Mar 17, 2026"
+          }
+        }
+      },
+      "lines": [
+        {
+          "id": "enter",
+          "text": {
+            "ko": "단팥이요. 래브라도라면서요. 제가 고른 건 아니에요. 잘생겼어요? 거짓말하지 마세요, 딴 데도 물어볼 거니까.",
+            "en": "I'm here for Bear. A Lab, I'm told. I didn't choose him. Is he handsome? Don't lie, I'll ask around."
+          },
+          "excerpt": {
+            "ko": "제가 고른 건 아니에요",
+            "en": "I didn't choose him"
+          },
+          "dog_gone_text": {
+            "ko": "단팥이가 갔어요? 래브라도라던데. 제가 고른 건 아니에요. 그럼 먼저 오는 애로 할게요. 저는 얼굴 안 봐요.",
+            "en": "Bear's gone? A Lab, I'm told. I didn't choose him. Then I'll take whoever comes to me first. I'm not picky about looks."
+          }
+        },
+        {
+          "id": "follow",
+          "text": {
+            "ko": "안내견 아니어도 돼요. 길은 제가 아니까. 같이 천천히 걸어 줄 애면요.",
+            "en": "He doesn't have to be a guide dog, I know where I'm going. I just want one who'll walk slowly beside me."
+          },
+          "excerpt": {
+            "ko": "같이 천천히 걸어 줄 애면요",
+            "en": "one who'll walk slowly beside me"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "chosen",
+          "kind": "check",
+          "pairs": [
+            [
+              "say.enter",
+              "app.wanted_dog"
+            ]
+          ],
+          "question": {
+            "ko": "직접 고르신 게 아니에요?",
+            "en": "You didn't pick him yourself?"
+          },
+          "answer": {
+            "ko": "제가 앞을 못 봐요. 신청서는 옆집 학생이 썼으니까 글씨는 그 학생 탓이고요. 케이지 앞을 지나는데 한 마리가 일어나서 따라오더라고요. 걔가 단팥이래요.",
+            "en": "I'm blind. The student next door filled in the form, so don't blame me for the handwriting. I walked past the cages and one dog got up and followed me. They said that was Bear."
+          },
+          "answer_dog_gone": {
+            "ko": "케이지 앞을 지나는데 제일 먼저 일어나서 따라온 애가 있었어요. 걔가 벌써 갔대요. 빠르네요.",
+            "en": "I walked past the cages and one dog got up first and followed me along the bars. They tell me he's the one who's gone. Fast mover."
+          }
+        },
+        {
+          "id": "slow",
+          "kind": "check",
+          "pairs": [
+            [
+              "say.follow",
+              "dog.memo"
+            ]
+          ],
+          "question": {
+            "ko": "단팥이는 뒷다리가 약해서 오래 못 걸어요.",
+            "en": "Bear's back legs are weak. He can't walk for long."
+          },
+          "answer": {
+            "ko": "저도 오래 못 걸어요. 짧게 자주 나가요. 우체통이 제 한계예요.",
+            "en": "Neither can I. Short and often, that's me. The mailbox is about my limit."
+          }
+        }
+      ],
+      "calls": {
+        "landlord": {
+          "text": {
+            "ko": "태 선생님이요? 우리 집 라디오도 고쳐 줬어요. 그 지팡이 소리는 골목 사람들이 다 알아요. 개요? 그럼요, 되죠. 대문이 또 뻑뻑하다고 좀 전해 주세요.",
+            "en": "Raymond? He fixed my radio. Half the street knows that cane when they hear it. He can have a dog, sure he can. Tell him the gate's sticking again."
+          }
+        },
+        "work": {
+          "text": {
+            "ko": "별빛안마원입니다, 예약하셨어요? 아, 태 선생님이요. 우리 원에서 제일 잘하세요. 개 데려오셔도 돼요. 대기실에 자리 있어요.",
+            "en": "Starlight Massage, do you have an appointment? Oh, about Mr. O'Brien. He's the best we've got. Yes, he can bring the dog. We'll make room for him in the waiting room."
+          }
+        }
+      },
+      "exit": {
+        "approve": {
+          "ko": "단팥아, 어디 있니? …아, 여기 있었네. 말을 하지.",
+          "en": "Bear? Where are you? ...Oh. Right here. You could have said something."
+        },
+        "reject": {
+          "ko": "그렇군요. 단팥이한테 먼저 일어나 줘서 고맙다고 전해 주세요.",
+          "en": "All right. Tell Bear I said thanks for getting up."
+        },
+        "approve_other": {
+          "ko": "얘도 일어났어요? 아니라고요? 괜찮아요. 저도 아침엔 잘 못 일어나요.",
+          "en": "Did this one get up too? No? That's all right. I'm not a morning person either."
+        },
+        "report": {
+          "ko": "경찰이 벌써 왔어요? 저는 안 보여서. 단팥이는 어떻게 되는데요?",
+          "en": "Are the police here already? I can't tell. What happens to Bear?"
+        },
+        "refuse_weight_under": {
+          "ko": "너무 작아요. 부엌에서 잃어버려요.",
+          "en": "Too small. I'd lose that one in my own kitchen."
+        },
+        "refuse_age_under": {
+          "ko": "어리다면서요. 걔가 뛰면 저도 같이 날아가요.",
+          "en": "Too young, they tell me. If it runs, I'm going with it."
+        },
+        "refuse_twice": {
+          "ko": "다음에 또 올게요. 길은 이제 알아요. 근데 여기 현관문 좀 뻑뻑하네요.",
+          "en": "I'll come again. I know the way now. Your front door sticks, by the way."
+        },
+        "foster": {
+          "ko": "사흘이요. 좋아요. 걔가 어디 눕는지만 알면 돼요. 밟기 전에요.",
+          "en": "Three days, good. I need to learn where he lies down before I step on him."
+        }
+      },
+      "news": {
+        "approve": {
+          "ko": "별빛안마원 대기실에 단팥 방석이 생겼다고 한다. 손님들이 기다리면서 쓰다듬는다. 일부러 일찍 오는 손님도 있단다.",
+          "en": "There's a cushion for Bear in the waiting room at the Starlight Massage Clinic. Clients pet him while they wait. Some of them have started coming early."
+        },
+        "approve_days": 5,
+        "reject": {
+          "ko": "태동석 씨 편지가 왔다. 옆집 학생이 받아 적었다. 단팥이 아직 거기 있느냐고 묻는다.",
+          "en": "A letter from Raymond O'Brien. The student next door wrote it down for him. He wants to know if Bear still gets up when somebody walks past the cages."
+        },
+        "reject_days": 3,
+        "report": {
+          "ko": "태동석 씨 편지가 왔다. 옆집 학생이 받아 적었다. 왜 신고했는지 알려 달라고 한다. 밑에 학생이 '저도 궁금해요'라고 덧붙였다.",
+          "en": "A letter from Raymond O'Brien. The student next door wrote it down for him. He wants to know why you reported him. Underneath, the student added, 'So do I.'"
+        },
+        "report_days": 3
+      },
+      "meet_greet": {
+        "mood": "warm",
+        "dog_action": {
+          "ko": "단팥은 바닥을 딛고 조용히 건너와 동석 씨 정강이에 어깨를 기댔다.",
+          "en": "Bear took his time crossing the room. Then he leaned on Raymond."
+        },
+        "applicant_reflex": {
+          "ko": "동석 씨는 자리를 내주려고 지팡이를 다른 손으로 옮겼다.",
+          "en": "Raymond shifted the cane to his other hand to make room."
+        },
+        "bonded_hint": {
+          "ko": "단팥은 서 있을 때 옆에 있는 것에 기댄다. 벽이든 사람이든.",
+          "en": "Bear leans on whatever he's standing next to, walls included."
+        }
+      },
+      "probe": {
+        "expr": "warm",
+        "question": {
+          "ko": "단팥이는 금방 지쳐요. 같이 보낼 첫 주는 어떨 것 같으세요?",
+          "en": "Bear tires fast. What do you think your first week together will look like?"
+        },
+        "answer": {
+          "ko": "우체통까지 갔다 오는 거요. 걸음은 단팥이가 정하고요. 우체통 냄새도 실컷 맡으라죠. 저는 어차피 편지 와도 못 읽어요.",
+          "en": "To the mailbox and back. Bear sets the pace. He can sniff it as long as he wants, I can't read the mail anyway."
+        },
+        "question_dog_gone": {
+          "ko": "단팥이는 이미 다른 집으로 갔어요. 다른 아이가 온다면 첫 주는 어떨 것 같으세요?",
+          "en": "Bear's gone to another home. If a different dog comes to you today, what would your first week look like?"
+        },
+        "answer_dog_gone": {
+          "ko": "우체통까지 갔다 오는 거요. 아침저녁으로. 걸음은 개가 정하고요. 우체통 냄새도 실컷 맡으라죠. 저는 어차피 편지 와도 못 읽어요.",
+          "en": "To the mailbox and back, mornings and evenings. The dog sets the pace, and can sniff the thing all day. I can't read the mail anyway."
+        }
+      },
+      "wall_calls": {
+        "landlord": {
+          "caller": {
+            "ko": "매화나무길 3 집주인 박을순",
+            "en": "Landlord Elsie Park"
+          },
+          "text": {
+            "ko": "태 선생님이요? 우리 집 라디오도 고쳐 줬어요. 그 지팡이 소리는 골목 사람들이 다 알아요. 개요? 그럼요, 되죠. 대문이 또 뻑뻑하다고 좀 전해 주세요.",
+            "en": "Raymond? He fixed my radio. Half the street knows that cane when they hear it. He can have a dog, sure he can. Tell him the gate's sticking again."
+          },
+          "flag": ""
+        },
+        "work": {
+          "caller": {
+            "ko": "별빛안마원",
+            "en": "Starlight Massage Clinic"
+          },
+          "text": {
+            "ko": "별빛안마원입니다, 예약하셨어요? 아, 태 선생님이요. 우리 원에서 제일 잘하세요. 개 데려오셔도 돼요. 대기실에 자리 있어요.",
+            "en": "Starlight Massage, do you have an appointment? Oh, about Mr. O'Brien. He's the best we've got. Yes, he can bring the dog. We'll make room for him in the waiting room."
+          },
+          "flag": ""
+        },
+        "registry": {
+          "caller": {
+            "ko": "시청 동물등록 조회",
+            "en": "City Pet Registry"
+          },
+          "text": {
+            "ko": "태동석 씨. 개 키우신 적 없네요. 민원 0건. 처음이신가 봐요.",
+            "en": "O'Brien, Raymond. No licenses, no open tickets. First dog, looks like."
+          },
+          "flag": ""
+        }
+      }
+    }
+  ]
+}

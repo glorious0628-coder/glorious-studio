@@ -1,0 +1,2010 @@
+{
+  "id": "day04",
+  "date": {
+    "ko": "2026년 3월 7일, 4일 차",
+    "en": "March 7, Day 4"
+  },
+  "today": [
+    2026,
+    3,
+    7
+  ],
+  "goal": 2,
+  "questions_per_applicant": 3,
+  "director_note": {
+    "ko": "등록 기록도 오늘부터 들어와요. 3년 안에 파양했거나 잃어버린 사람한테는 못 보내요. 그래도 두 마리는 나가야 해요. 내일이 평가예요.",
+    "en": "Pet registration records start today, so turn away anyone who surrendered or lost a dog in the last three years. Samir's out picking up donated kibble, so you're solo at the desk. City Hall tours tomorrow."
+  },
+  "director_result": {
+    "met": {
+      "ko": "수고했어요. 내일이 첫 평가예요. 첫 번은 기록에만 올라가고 칸을 닫지는 않아요. 얼른 가서 자요. 집계는 내가 할게요.",
+      "en": "Good work. Tomorrow's the first review. It only goes on file, they don't close kennels over it. Go home and sleep. I'll do the tally."
+    },
+    "unmet": {
+      "ko": "두 마리를 못 채웠네요. 내일이 첫 평가인데. 바로 칸을 닫지는 않아도 기록에는 남아요. 내일은 세 마리 보내야 해요. 먼저 들어가요, 숫자는 내가 볼게요.",
+      "en": "Short of today's target, and the first review's tomorrow. They won't close kennels over it, but it stays on our file. I need three out tomorrow. Go home, I'll look at the numbers."
+    }
+  },
+  "town_news": {
+    "ko": "내일 시청 평가단이 시내 보호소를 돈다는 소문이 돌았다.",
+    "en": "Word around town: a City Hall review team is touring the shelters tomorrow."
+  },
+  "rules": [
+    {
+      "id": "rule7",
+      "number": 7,
+      "text": {
+        "ko": "동물 등록 기록에 지난 3년 안에 개를 파양하거나 잃어버린 일이 있으면 승인하지 않는다.",
+        "en": "Do not approve if the registration record shows a dog surrendered or lost in the last 3 years."
+      },
+      "short": {
+        "ko": "3년 안 파양·잃어버림",
+        "en": "Surrendered or lost in 3 years"
+      },
+      "check": {
+        "type": "recent_record",
+        "list_field": "reg.records",
+        "events": [
+          "surrendered",
+          "lost"
+        ],
+        "years": 3
+      },
+      "warning": {
+        "ko": "경고. 규칙 7: 3년 안에 파양하거나 잃어버린 기록이 있어요.",
+        "en": "Warning. Rule 7: A dog was surrendered or lost in the last 3 years."
+      }
+    }
+  ],
+  "documents": [
+    {
+      "id": "registry",
+      "title_key": "DOC_REGISTRY",
+      "short_key": "DOC_SHORT_REGISTRY",
+      "pages": [
+        {
+          "fields": [
+            "reg.owner",
+            "reg.birth",
+            "reg.records",
+            "reg.issued"
+          ],
+          "scroll": "reg.records"
+        }
+      ]
+    }
+  ],
+  "applicants": [
+    {
+      "id": "woo_dayoung",
+      "name": {
+        "ko": "우다영",
+        "en": "Dana Woods"
+      },
+      "color": "e6d8bb",
+      "look": {
+        "hair": "tied",
+        "hair_color": "tan",
+        "clothes": "hoodie",
+        "clothes_color": "cream",
+        "item": "headband",
+        "item_color": "brick",
+        "brows": "smile",
+        "height": "medium"
+      },
+      "hand": {
+        "font": "gaegu",
+        "slant": 0.1
+      },
+      "dog": "jjinppang",
+      "accepts": {
+        "weight_kg": [
+          2,
+          10
+        ],
+        "age_years": [
+          0,
+          5
+        ]
+      },
+      "home": {
+        "hours_away": 7,
+        "area_m2": 59,
+        "kids": false
+      },
+      "fields": {
+        "app.name": {
+          "text": {
+            "ko": "우다영",
+            "en": "Dana Woods"
+          }
+        },
+        "app.age": {
+          "text": {
+            "ko": "27",
+            "en": "27"
+          },
+          "years": 27
+        },
+        "app.address": {
+          "text": {
+            "ko": "해바라기로 25, 404호",
+            "en": "25 Railroad Avenue, Unit 404"
+          }
+        },
+        "app.phone": {
+          "text": {
+            "ko": "6673-1180",
+            "en": "384-1180"
+          }
+        },
+        "app.housing": {
+          "text": {
+            "ko": "아파트",
+            "en": "Apartment"
+          }
+        },
+        "app.household": {
+          "text": {
+            "ko": "친구 1명",
+            "en": "1 roommate"
+          },
+          "people": 1
+        },
+        "app.pets_ok": {
+          "text": {
+            "ko": "예",
+            "en": "Yes"
+          }
+        },
+        "app.past_pets": {
+          "text": {
+            "ko": "푸들 믹스 한 마리(호박)",
+            "en": "One poodle mix (Pumpkin)"
+          }
+        },
+        "app.wanted_dog": {
+          "text": {
+            "ko": "찐빵",
+            "en": "Ollie"
+          }
+        },
+        "app.hours_away": {
+          "text": {
+            "ko": "하루 7시간",
+            "en": "7 hours a day"
+          }
+        },
+        "id.name": {
+          "text": {
+            "ko": "우다영",
+            "en": "Dana Woods"
+          }
+        },
+        "id.birth": {
+          "text": {
+            "ko": "1998년 6월 3일",
+            "en": "Jun 3, 1998"
+          },
+          "date": [
+            1998,
+            6,
+            3
+          ]
+        },
+        "id.address": {
+          "text": {
+            "ko": "해바라기로 25, 404호",
+            "en": "25 Railroad Avenue, Unit 404"
+          }
+        },
+        "id.issued": {
+          "text": {
+            "ko": "2022년 9월 20일",
+            "en": "Sep 20, 2022"
+          }
+        },
+        "front.tenant": {
+          "text": {
+            "ko": "우다영",
+            "en": "Dana Woods"
+          }
+        },
+        "front.address": {
+          "text": {
+            "ko": "해바라기로 25, 404호",
+            "en": "25 Railroad Avenue, Unit 404"
+          }
+        },
+        "front.housing": {
+          "text": {
+            "ko": "아파트 59 m²",
+            "en": "Apartment, 59 m²"
+          }
+        },
+        "front.term": {
+          "text": {
+            "ko": "작년 8월 1일부터 2년",
+            "en": "Aug 1, 2025 - Jul 31, 2027"
+          }
+        },
+        "front.clause7": {
+          "text": {
+            "ko": "임차인은 집주인의 허락 없이 반려동물을 기를 수 없다.",
+            "en": "The tenant may not keep pets without the landlord's consent."
+          },
+          "flags": [
+            "pet_ban"
+          ]
+        },
+        "back.special": {
+          "text": {
+            "ko": "반려견 1마리 허용",
+            "en": "1 dog allowed"
+          },
+          "flags": [
+            "pet_allowed"
+          ]
+        },
+        "back.landlord": {
+          "text": {
+            "ko": "방은호",
+            "en": "Noel Banks"
+          }
+        },
+        "consent.applicant": {
+          "text": {
+            "ko": "우다영",
+            "en": "Dana Woods"
+          }
+        },
+        "consent.address": {
+          "text": {
+            "ko": "해바라기로 25, 404호",
+            "en": "25 Railroad Avenue, Unit 404"
+          }
+        },
+        "consent.people": {
+          "people": [
+            {
+              "name": {
+                "ko": "함슬기",
+                "en": "Sage Hammond"
+              },
+              "relation": {
+                "ko": "친구",
+                "en": "Roommate"
+              },
+              "signature": {
+                "ko": "함슬기",
+                "en": "Sage Hammond"
+              },
+              "hand": {
+                "font": "gamja_flower",
+                "slant": -0.1
+              }
+            }
+          ]
+        },
+        "consent.date": {
+          "text": {
+            "ko": "3월 6일",
+            "en": "Mar 6"
+          }
+        },
+        "reg.owner": {
+          "text": {
+            "ko": "우다영",
+            "en": "Dana Woods"
+          }
+        },
+        "reg.birth": {
+          "text": {
+            "ko": "1998년 6월 3일",
+            "en": "Jun 3, 1998"
+          }
+        },
+        "reg.records": {
+          "records": [
+            {
+              "year": 2023,
+              "month": 4,
+              "dog": {
+                "ko": "호박",
+                "en": "Pumpkin"
+              },
+              "breed": {
+                "ko": "푸들 믹스",
+                "en": "Poodle mix"
+              },
+              "event": "registered"
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "dog": {
+                "ko": "호박",
+                "en": "Pumpkin"
+              },
+              "breed": {
+                "ko": "푸들 믹스",
+                "en": "Poodle mix"
+              },
+              "event": "lost"
+            }
+          ]
+        },
+        "reg.issued": {
+          "text": {
+            "ko": "2026년 3월 6일",
+            "en": "Mar 6, 2026"
+          }
+        }
+      },
+      "lines": [
+        {
+          "id": "enter",
+          "text": {
+            "ko": "안녕하세요! 찐빵이 보러 왔어요! 우리 호박이 동생 만들어 주려고요.",
+            "en": "Hi! I'm here for Ollie! I'm so excited to give my Pumpkin a little brother!"
+          },
+          "excerpt": {
+            "ko": "우리 호박이 동생 만들어 주려고요",
+            "en": "give my Pumpkin a little brother"
+          },
+          "dog_gone_text": {
+            "ko": "안녕하세요! 찐빵이요! 우리 호박이 동생 만들어 주려고요. …어, 찐빵이 없어요? 호박이한테 벌써 말했는데.",
+            "en": "Hi! Wait, Ollie's gone? Oh no, I already promised I'd give my Pumpkin a little brother! Hang on, let me pull up his photo on my phone."
+          }
+        },
+        {
+          "id": "follow",
+          "text": {
+            "ko": "호박이가 요즘 심심해해요. 제가 출근하면 하루 종일 혼자라서요.",
+            "en": "Pumpkin's been bored lately, and he'd love a sweet little buddy while I'm at work."
+          },
+          "excerpt": {
+            "ko": "호박이가 요즘 심심해해요",
+            "en": "Pumpkin's been bored lately"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "lost",
+          "pairs": [
+            [
+              "say.enter",
+              "reg.records.2"
+            ],
+            [
+              "say.follow",
+              "reg.records.2"
+            ]
+          ],
+          "question": {
+            "ko": "기록엔 호박이를 작년 7월에 잃어버렸다고 되어 있어요.",
+            "en": "Record says you lost Pumpkin. July last year."
+          },
+          "answer": {
+            "ko": "찾았어요! 사흘 만에요. 편의점 앞에 앉아 있더라고요, 버스 기다리는 것처럼. 기록 고치는 걸 깜빡했어요.",
+            "en": "Oh, we found him! Three days later, sitting outside the corner store like he was waiting for a bus. I never updated the sheet. My bad."
+          },
+          "answer_excerpt": {
+            "ko": "찾았어요",
+            "en": "we found him"
+          }
+        },
+        {
+          "id": "second",
+          "pairs": [
+            [
+              "ans.lost",
+              "back.special"
+            ],
+            [
+              "say.enter",
+              "back.special"
+            ],
+            [
+              "say.follow",
+              "back.special"
+            ]
+          ],
+          "question": {
+            "ko": "특약엔 반려견 1마리만 허용이에요. 호박이가 있으면 찐빵이는 두 마리째예요.",
+            "en": "Lease allows one dog. Pumpkin's one. Ollie makes two."
+          },
+          "answer": {
+            "ko": "아. 한 마리요? 호박이는 작아서 반 마리 정도인데. 둘 합쳐도 리트리버 한 마리가 안 돼요!",
+            "en": "Wait, one total? But Pumpkin's tiny, he's like half a dog. Put the two of them together and you still don't have one golden retriever!"
+          },
+          "answer_dog_gone": {
+            "ko": "…아. 한 마리요? 호박이는 작아서 반 마리 정도인데. 작은 애 하나 더 와도 리트리버 한 마리가 안 돼요!",
+            "en": "Wait, one total? But Pumpkin's tiny, he's like half a dog. Him and another little one, and you still don't have one golden retriever!"
+          }
+        }
+      ],
+      "exit": {
+        "approve": {
+          "ko": "찐빵아, 누나가 형 소개해 줄게. 호박이 남자애야.",
+          "en": "Yay, thank you so much! Ollie, wait till you meet Pumpkin, you two are gonna be best friends!"
+        },
+        "reject": {
+          "ko": "그럼 호박이 데리고 가서 기록부터 고쳐 올게요!",
+          "en": "Then I'll take Pumpkin in and fix his records first!"
+        },
+        "approve_other": {
+          "ko": "얘도 귀엽다! 호박이랑 키가 맞겠다.",
+          "en": "Oh, this one's cute too! Same height as Pumpkin."
+        },
+        "refuse_weight_over": {
+          "ko": "그 애는 호박이보다 너무 커요. 호박이 기죽어요.",
+          "en": "That one's way bigger than Pumpkin. He'd never get over it."
+        },
+        "refuse_age_over": {
+          "ko": "그 애는 호박이보다 어른이에요. 호박이가 동생으로 안 봐요.",
+          "en": "That one's older than Pumpkin. Pumpkin won't see him as a little brother."
+        },
+        "refuse_twice": {
+          "ko": "호박이 동생은 다음에 데리러 올게요. 호박이한테 안부 전할게요!",
+          "en": "I'll come back for Pumpkin's brother another day. I'll tell him you said hi!"
+        },
+        "reject_blind": {
+          "ko": "어머, 설명할 기회도 안 주시고요? 알겠어요, 다시 챙겨 올게요.",
+          "en": "Not even a chance to explain? All right — I'll double-check the folder and come back."
+        }
+      },
+      "news": {
+        "approve": {
+          "ko": "집주인 방은호 씨가 전화를 했다. 배관을 보러 우다영 씨 집에 들어갔다가 개가 두 마리인 걸 봤다고 한다. 찐빵이는 보호소로 돌아온다.",
+          "en": "Noel Banks phoned. He went into 404 to look at the pipes and counted two dogs. Ollie is coming back to us."
+        },
+        "approve_returns": true,
+        "approve_days": 4,
+        "reject": {
+          "ko": "우다영 씨가 고친 등록 기록을 사진으로 보냈다. '잃어버림' 아래에 '찾음'이 한 줄 늘었다. 사진 귀퉁이에 호박이 코가 찍혀 있었다.",
+          "en": "[Email, Subject: FIXED IT!] Attached my updated sheet, 'Found' is right under 'Lost' now. Pumpkin's nose got in the corner, sorry!"
+        },
+        "reject_days": 2
+      },
+      "meet_greet": {
+        "mood": "warm",
+        "dog_action": {
+          "ko": "찐빵이가 다영 씨 운동화로 곧장 달려가 양쪽 발등을 번갈아 킁킁거렸다.",
+          "en": "Ollie went straight for Dana's sneakers and smelled both of them for a long time, snorting."
+        },
+        "applicant_reflex": {
+          "ko": "다영 씨가 웃었다. '그거 호박이 냄새야!'",
+          "en": "Dana laughed. 'That's Pumpkin you're smelling!'"
+        },
+        "reaction": {
+          "en": "Dana laughed and sank down onto her heels. 'He smells Pumpkin on my shoes! Same size! Best friends, guaranteed!'"
+        }
+      },
+      "wall_calls": {
+        "landlord": {
+          "caller": {
+            "ko": "해바라기로 25 집주인",
+            "en": "Landlord, 25 Railroad Avenue"
+          },
+          "text": {
+            "ko": "404호요? 친구랑 둘이 작은 푸들 키우는 집이죠. 계약서에 한 마리라고 썼어요. 이번 달에만 세 집한테 말했습니다, 한 마리라고.",
+            "en": "Banks. Unit 404? Her, the roommate, and that little poodle mix. The lease says one dog. You know I've had to say that to three tenants this month? One dog."
+          },
+          "flag": "warn"
+        },
+        "work": {
+          "caller": {
+            "ko": "동네 동물병원 간호사",
+            "en": "Local Vet Tech"
+          },
+          "text": {
+            "ko": "해바라기동물병원이요, 잠깐만요. 네, 호박이요? 지난주에 발톱 깎으러 왔었죠. 잃어버린 거요? 작년 7월에 사흘이요. 편의점 앞에서 찾으셨대요. 그 신고 아직도 안 풀렸어요?",
+            "en": "Sunflower Vet, hold on. Okay. Pumpkin? He was in last week for his nails. Lost? That was last July. Three days, she found him by the corner store. Did nobody clear that?"
+          },
+          "flag": "warm"
+        },
+        "registry": {
+          "caller": {
+            "ko": "시청 동물등록 조회",
+            "en": "City Pet Registry"
+          },
+          "text": {
+            "ko": "우다영. '호박'(푸들 믹스) 2025년 7월 분실 신고 접수. 해제 처리 기록 없음.",
+            "en": "Registry desk. Woods, Dana. 'Pumpkin,' poodle mix, reported lost July 2025. No recovery update on file."
+          },
+          "flag": "warn"
+        }
+      },
+      "probe": {
+        "expr": "smile",
+        "question": {
+          "ko": "낮에 출근하시면 두 마리가 빈집에서 짖거나 싸우진 않을까요?",
+          "en": "You work all day. Two dogs alone. Won't they bark or fight?"
+        },
+        "answer": {
+          "ko": "둘이 있으면 덜 심심하죠! 저녁엔 슬기도 있고요. 밥그릇이랑 방석도 벌써 두 개씩 사 놨어요!",
+          "en": "But they'd have each other! And Sage is home in the evenings. I already got two of everything. Bowls, beds, all of it."
+        },
+        "nudge": {
+          "ko": "다영 씨 후드티 앞자락에 곱슬곱슬한 개털이 잔뜩 붙어 있다.",
+          "en": "There was curly dog hair all down the front of Dana's hoodie."
+        }
+      }
+    },
+    {
+      "id": "im_sujeong",
+      "name": {
+        "ko": "임수정",
+        "en": "Crystal Lindon"
+      },
+      "color": "9a8c80",
+      "look": {
+        "hair": "covered",
+        "hair_color": "dark_brown",
+        "clothes": "cardigan",
+        "clothes_color": "warm_gray",
+        "item": "beanie",
+        "item_color": "oatmeal",
+        "brows": "calm",
+        "height": "small"
+      },
+      "hand": {
+        "font": "gamja_flower",
+        "slant": 0.0
+      },
+      "dog": "kongtteok",
+      "accepts": {
+        "weight_kg": [
+          2,
+          12
+        ],
+        "age_years": [
+          1,
+          12
+        ]
+      },
+      "home": {
+        "hours_away": 4,
+        "area_m2": 39,
+        "kids": false
+      },
+      "fields": {
+        "app.name": {
+          "text": {
+            "ko": "임수정",
+            "en": "Crystal Lindon"
+          }
+        },
+        "app.age": {
+          "text": {
+            "ko": "44",
+            "en": "44"
+          },
+          "years": 44
+        },
+        "app.address": {
+          "text": {
+            "ko": "수국길 18, 2층",
+            "en": "18 2nd Street, 2nd floor"
+          }
+        },
+        "app.phone": {
+          "text": {
+            "ko": "5281-9046",
+            "en": "317-9046"
+          }
+        },
+        "app.housing": {
+          "text": {
+            "ko": "빌라",
+            "en": "Walk-up"
+          }
+        },
+        "app.household": {
+          "text": {
+            "ko": "없음",
+            "en": "None"
+          },
+          "people": 0
+        },
+        "app.pets_ok": {
+          "text": {
+            "ko": "예",
+            "en": "Yes"
+          }
+        },
+        "app.past_pets": {
+          "text": {
+            "ko": "몰티즈 한 마리(콩이, 하늘나라 갔다)",
+            "en": "One Maltese (Milly, passed away)"
+          }
+        },
+        "app.wanted_dog": {
+          "text": {
+            "ko": "콩떡",
+            "en": "Tilly"
+          }
+        },
+        "app.hours_away": {
+          "text": {
+            "ko": "하루 4시간(오전에 반찬 가게)",
+            "en": "4 hours a day (mornings at the deli)"
+          }
+        },
+        "id.name": {
+          "text": {
+            "ko": "임수정",
+            "en": "Crystal Lindon"
+          }
+        },
+        "id.birth": {
+          "text": {
+            "ko": "1981년 10월 9일",
+            "en": "Oct 9, 1981"
+          },
+          "date": [
+            1981,
+            10,
+            9
+          ]
+        },
+        "id.address": {
+          "text": {
+            "ko": "수국길 18, 2층",
+            "en": "18 2nd Street, 2nd floor"
+          }
+        },
+        "id.issued": {
+          "text": {
+            "ko": "2021년 5월 6일",
+            "en": "May 6, 2021"
+          }
+        },
+        "front.tenant": {
+          "text": {
+            "ko": "임수정",
+            "en": "Crystal Lindon"
+          }
+        },
+        "front.address": {
+          "text": {
+            "ko": "수국길 18, 2층",
+            "en": "18 2nd Street, 2nd floor"
+          }
+        },
+        "front.housing": {
+          "text": {
+            "ko": "빌라 39 m²",
+            "en": "Walk-up, 39 m²"
+          }
+        },
+        "front.term": {
+          "text": {
+            "ko": "작년 4월 1일부터 2년",
+            "en": "Apr 1, 2025 - Mar 31, 2027"
+          }
+        },
+        "front.clause7": {
+          "text": {
+            "ko": "임차인은 반려동물을 기를 수 있다.",
+            "en": "The tenant may keep pets."
+          }
+        },
+        "back.special": {
+          "text": {
+            "ko": "없음",
+            "en": "None"
+          }
+        },
+        "back.landlord": {
+          "text": {
+            "ko": "어경숙",
+            "en": "Edith Urwin"
+          }
+        },
+        "reg.owner": {
+          "text": {
+            "ko": "임수정",
+            "en": "Crystal Lindon"
+          }
+        },
+        "reg.birth": {
+          "text": {
+            "ko": "1981년 10월 9일",
+            "en": "Oct 9, 1981"
+          }
+        },
+        "reg.records": {
+          "records": [
+            {
+              "year": 2016,
+              "month": 5,
+              "dog": {
+                "ko": "콩이",
+                "en": "Milly"
+              },
+              "breed": {
+                "ko": "몰티즈",
+                "en": "Maltese"
+              },
+              "event": "registered"
+            },
+            {
+              "year": 2024,
+              "month": 9,
+              "dog": {
+                "ko": "콩이",
+                "en": "Milly"
+              },
+              "breed": {
+                "ko": "몰티즈",
+                "en": "Maltese"
+              },
+              "event": "surrendered"
+            }
+          ]
+        },
+        "reg.issued": {
+          "text": {
+            "ko": "2026년 3월 5일",
+            "en": "Mar 5, 2026"
+          }
+        }
+      },
+      "lines": [
+        {
+          "id": "enter",
+          "text": {
+            "ko": "안녕하세요. 콩떡이 보러 왔어요. 전에 키우던 애 이름이 콩이였거든요. 이유가 좀 그렇죠.",
+            "en": "Hi. I came about Tilly — my old Maltese was Milly. Silly reason, I know."
+          },
+          "dog_gone_text": {
+            "ko": "안녕하세요. 콩떡이요. 전에 키우던 애가 콩이였거든요. …벌써 갔어요? 잘됐네요. 그럼 다른 애도 볼 수 있을까요?",
+            "en": "Hello. Tilly, please. My old dog was Milly. Oh, she's gone already? Well, good for her. Could I see who else is here?"
+          }
+        },
+        {
+          "id": "follow",
+          "text": {
+            "ko": "콩이는 재작년에 하늘나라 갔어요. 열 살 넘게 살았어요.",
+            "en": "Milly passed away two years ago. She lived past ten."
+          },
+          "excerpt": {
+            "ko": "재작년에 하늘나라 갔어요",
+            "en": "passed away two years ago"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "surrender",
+          "pairs": [
+            [
+              "say.follow",
+              "reg.records.2"
+            ],
+            [
+              "app.past_pets",
+              "reg.records.2"
+            ]
+          ],
+          "question": {
+            "ko": "기록엔 콩이를 재작년 9월에 파양했다고 되어 있어요.",
+            "en": "Record says you surrendered Milly. September 2024."
+          },
+          "answer": {
+            "ko": "그렇게 말하는 게 편해서요. 그때 항암 치료를 받았어요. 끝나고 데리러 갔는데, 없더라고요.",
+            "en": "It's easier to say she passed. I was having chemo then. When it was over I went back for her, and she was gone."
+          },
+          "answer_excerpt": {
+            "ko": "그때 항암 치료를 받았어요",
+            "en": "I was having chemo then"
+          }
+        },
+        {
+          "id": "health",
+          "kind": "check",
+          "pairs": [
+            [
+              "ans.surrender",
+              "app.hours_away"
+            ]
+          ],
+          "question": {
+            "ko": "이건 여쭤볼 일은 아닌데요. 지금은 괜찮으세요?",
+            "en": "I shouldn't ask this one. Are you well now?"
+          },
+          "answer": {
+            "ko": "지난달 검사는 깨끗하대요. 선생님이 말하는 동안 받아 적었어요. 올해부터 오전엔 가게도 다시 나가요.",
+            "en": "The scan was clear last month. I wrote it down while the doctor was still talking. I've been back at the deli, mornings, since January."
+          }
+        }
+      ],
+      "exit": {
+        "approve": {
+          "ko": "고맙습니다. 이번엔 끝까지 키울게요.",
+          "en": "Thank you. I'm keeping this one."
+        },
+        "reject": {
+          "ko": "(종이를 접는다) 아니에요, 날짜 맞아요. 제가 갔었으니까요.",
+          "en": "No, that's the right date. I was there."
+        },
+        "approve_other": {
+          "ko": "얘 이름이 뭐예요? …예쁘다. 이름은 안 바꿀게요.",
+          "en": "What's this one's name? That's pretty. I'll leave it the way it is."
+        },
+        "refuse_weight_over": {
+          "ko": "그 애는 제가 못 들어요. 계단이 있어서요.",
+          "en": "I couldn't lift that one. Not on my stairs."
+        },
+        "refuse_age_over": {
+          "ko": "그 애는 나이가 많네요. 이번엔 오래 같이 있을 애로요.",
+          "en": "That one's getting on. This time I'd like one who'll be with me a good while."
+        },
+        "refuse_twice": {
+          "ko": "괜찮아요. 집에 가서 좀 더 생각해 볼게요.",
+          "en": "It's all right. I'll go home and think about it."
+        },
+        "foster": {
+          "ko": "사흘이요? 네, 고맙습니다. 저녁에 동생한테 전화해 둘게요. 비상 연락처가 동생이라서요.",
+          "en": "Three days? Yes. Thank you. I'll call my sister tonight, she's my emergency number."
+        }
+      },
+      "news": {
+        "approve": {
+          "ko": "임수정 씨가 반찬 가게 계란말이를 한 통 놓고 갔다. 한 줄이 비어 있었다. 콩떡이가 차에서 먹었고, 차에서 토했다고 한다.",
+          "en": "Crystal Lindon dropped off a box of cheddar biscuits from the deli. There was one missing. Tilly ate it in the car, she said, and then got sick in the car."
+        },
+        "approve_days": 5,
+        "reject": {
+          "ko": "임수정 씨가 재작년 보호소 기록을 찾아봤다고 한다. 콩이는 그해 겨울에 다른 집으로 갔다. 임수정 씨는 그걸로 됐다고 했다.",
+          "en": "Crystal Lindon looked up the other shelter's records from eighteen months back. Milly went to a new home that winter. Crystal said that was enough."
+        },
+        "reject_days": 3
+      },
+      "meet_greet": {
+        "mood": "warm",
+        "dog_action": {
+          "ko": "콩떡이가 담요 밑에서 나왔다가 도로 들어갔다. 조금 있다가 다시 나왔다.",
+          "en": "Tilly came out from under the blanket, changed her mind, went back, and came out again."
+        },
+        "applicant_reflex": {
+          "ko": "수정 씨는 손을 내밀지 않고 담요에다 대고 인사했다.",
+          "en": "Crystal didn't reach for her. She said hello to the blanket."
+        },
+        "bonded_hint": {
+          "ko": "문 열기 전에 어디서 문이 쾅 닫히자 콩떡이가 담요 밑으로 들어갔다.",
+          "en": "A door slammed before opening, and Tilly went under her blanket."
+        }
+      },
+      "wall_calls": {
+        "landlord": {
+          "caller": {
+            "ko": "수국길 18 집주인",
+            "en": "Landlord, 18 2nd Street"
+          },
+          "text": {
+            "ko": "2층 수정 씨요? 무슨 일 있어요? 작년에 항암 끝난 사람이라 이런 전화 오면 철렁해요. 요즘은 오전에 반찬 가게 나가요. 작은 개요? 난 또. 키우라고 했어요.",
+            "en": "Crystal upstairs? Is she all right? She finished chemo last year, so I hear the phone and I think the worst. She's back at the deli, mornings. A small dog? Is that all? Yes, I told her yes."
+          },
+          "flag": "warm"
+        },
+        "work": {
+          "caller": {
+            "ko": "수정 씨 여동생 (비상연락)",
+            "en": "Crystal's Sister (Emergency)"
+          },
+          "text": {
+            "ko": "보호소요? 언니가 진짜 갔어요? 잘했네. 지난달 검사는 깨끗했대요. 저는 애 둘에 차로 40분 거리라 산책은 못 시켜요. 혹시 또 치료받게 되면 개는 제가 데려올게요.",
+            "en": "The animal shelter? She actually went? Oh, good. Her scan was clear last month. I'm forty minutes out with two kids, so I can't do walks. But if she's ever back in treatment, I'll take the dog."
+          },
+          "flag": "warn"
+        },
+        "registry": {
+          "caller": {
+            "ko": "시청 동물등록 조회",
+            "en": "City Pet Registry"
+          },
+          "text": {
+            "ko": "임수정. '콩이' 2024년 9월 시립 보호소 정식 인계(파양) 기록 1건. 민원 없음.",
+            "en": "Weekend registry desk. Crystal Lindon. One voluntary shelter surrender, 'Milly,' September 2024. Status closed, no citations. Anything else? I've got two lines blinking."
+          },
+          "flag": "warn"
+        }
+      },
+      "probe": {
+        "expr": "worried",
+        "question": {
+          "ko": "콩떡이가 낯선 소리에 겁이 많은데, 오전 가게 일 나가실 땐 어떻게 적응시키실래요?",
+          "en": "Tilly spooks at noise. How will she settle while you're at the deli?"
+        },
+        "question_dog_gone": {
+          "ko": "오전 가게 일 나가시는 동안 새 집에 어떻게 적응시키실 생각이세요?",
+          "en": "How will a new dog settle while you're at the deli mornings?"
+        },
+        "answer": {
+          "ko": "한 시면 집에 와요. 거실 안쪽에 볕 드는 아늑한 자리가 있어서, 헌 스웨터 하나 깔아 놨어요.",
+          "en": "I'm home by one. There's a sheltered corner off the living room that gets the sun. I put an old sweater down."
+        },
+        "answer_dog_gone": {
+          "ko": "한 시면 집에 와요. 볕 드는 아늑한 자리에 헌 스웨터 하나 깔아 놨어요. 누가 오든 거기 쓰면 돼요.",
+          "en": "I'm home by one. I put an old sweater down in a sheltered corner that gets the sun. Whoever it is can have that."
+        }
+      }
+    },
+    {
+      "id": "no_gyeonghwan",
+      "name": {
+        "ko": "노경환",
+        "en": "Kenneth Nolan"
+      },
+      "color": "6f879e",
+      "look": {
+        "hair": "buzz",
+        "hair_color": "dark_brown",
+        "clothes": "track_jacket",
+        "clothes_color": "dusty_blue",
+        "item": "none",
+        "brows": "blank",
+        "height": "tall"
+      },
+      "hand": {
+        "font": "nanum_pen",
+        "slant": 0.0
+      },
+      "dog": "gotgam",
+      "accepts": {
+        "weight_kg": [
+          8,
+          30
+        ],
+        "age_years": [
+          0,
+          3
+        ]
+      },
+      "home": {
+        "hours_away": 10,
+        "area_m2": 84,
+        "kids": false
+      },
+      "fields": {
+        "app.name": {
+          "text": {
+            "ko": "노경환",
+            "en": "Kenneth Nolan"
+          }
+        },
+        "app.age": {
+          "text": {
+            "ko": "39",
+            "en": "39"
+          },
+          "years": 39
+        },
+        "app.address": {
+          "text": {
+            "ko": "느릅나무로 51, 902호",
+            "en": "51 Elm Road, Unit 209"
+          }
+        },
+        "app.phone": {
+          "text": {
+            "ko": "3048-5512",
+            "en": "419-5512"
+          }
+        },
+        "app.housing": {
+          "text": {
+            "ko": "아파트",
+            "en": "Apartment"
+          }
+        },
+        "app.household": {
+          "text": {
+            "ko": "없음",
+            "en": "None"
+          },
+          "people": 0
+        },
+        "app.pets_ok": {
+          "text": {
+            "ko": "예",
+            "en": "Yes"
+          }
+        },
+        "app.past_pets": {
+          "text": {
+            "ko": "리트리버 한 마리",
+            "en": "One retriever"
+          }
+        },
+        "app.wanted_dog": {
+          "text": {
+            "ko": "곶감",
+            "en": "Koda"
+          }
+        },
+        "app.hours_away": {
+          "text": {
+            "ko": "하루 10시간",
+            "en": "10 hours a day"
+          }
+        },
+        "id.name": {
+          "text": {
+            "ko": "노경환",
+            "en": "Kenneth Nolan"
+          }
+        },
+        "id.birth": {
+          "text": {
+            "ko": "1986년 7월 28일",
+            "en": "Jul 28, 1986"
+          },
+          "date": [
+            1986,
+            7,
+            28
+          ]
+        },
+        "id.address": {
+          "text": {
+            "ko": "느릅나무로 51, 902호",
+            "en": "51 Elm Road, Unit 209"
+          }
+        },
+        "id.issued": {
+          "text": {
+            "ko": "2022년 11월 14일",
+            "en": "Nov 14, 2022"
+          }
+        },
+        "front.tenant": {
+          "text": {
+            "ko": "노경환",
+            "en": "Kenneth Nolan"
+          }
+        },
+        "front.address": {
+          "text": {
+            "ko": "느릅나무로 51, 902호",
+            "en": "51 Elm Road, Unit 209"
+          }
+        },
+        "front.housing": {
+          "text": {
+            "ko": "아파트 84 m²",
+            "en": "Apartment, 84 m²"
+          }
+        },
+        "front.term": {
+          "text": {
+            "ko": "작년 7월 1일부터 2년",
+            "en": "Jul 1, 2025 - Jun 30, 2027"
+          }
+        },
+        "front.clause7": {
+          "text": {
+            "ko": "임차인은 반려동물을 기를 수 있다.",
+            "en": "The tenant may keep pets."
+          }
+        },
+        "back.special": {
+          "text": {
+            "ko": "없음",
+            "en": "None"
+          }
+        },
+        "back.landlord": {
+          "text": {
+            "ko": "탁순영",
+            "en": "Sonya Tucker"
+          }
+        },
+        "reg.owner": {
+          "text": {
+            "ko": "노경환",
+            "en": "Kenneth Nolan"
+          }
+        },
+        "reg.birth": {
+          "text": {
+            "ko": "1986년 7월 28일",
+            "en": "Jul 28, 1986"
+          }
+        },
+        "reg.records": {
+          "records": [
+            {
+              "year": 2016,
+              "month": 4,
+              "dog": {
+                "ko": "맥스",
+                "en": "Max"
+              },
+              "breed": {
+                "ko": "리트리버",
+                "en": "Retriever"
+              },
+              "event": "registered"
+            },
+            {
+              "year": 2019,
+              "month": 5,
+              "dog": {
+                "ko": "맥스",
+                "en": "Max"
+              },
+              "breed": {
+                "ko": "리트리버",
+                "en": "Retriever"
+              },
+              "event": "surrendered"
+            },
+            {
+              "year": 2019,
+              "month": 8,
+              "dog": {
+                "ko": "초롱",
+                "en": "Sparkle"
+              },
+              "breed": {
+                "ko": "시바 믹스",
+                "en": "Shiba mix"
+              },
+              "event": "registered"
+            },
+            {
+              "year": 2020,
+              "month": 9,
+              "dog": {
+                "ko": "초롱",
+                "en": "Sparkle"
+              },
+              "breed": {
+                "ko": "시바 믹스",
+                "en": "Shiba mix"
+              },
+              "event": "lost"
+            },
+            {
+              "year": 2021,
+              "month": 2,
+              "dog": {
+                "ko": "단비",
+                "en": "Misty"
+              },
+              "breed": {
+                "ko": "웰시코기",
+                "en": "Welsh Corgi"
+              },
+              "event": "registered"
+            },
+            {
+              "year": 2023,
+              "month": 2,
+              "dog": {
+                "ko": "단비",
+                "en": "Misty"
+              },
+              "breed": {
+                "ko": "웰시코기",
+                "en": "Welsh Corgi"
+              },
+              "event": "surrendered"
+            }
+          ]
+        },
+        "reg.issued": {
+          "text": {
+            "ko": "2026년 3월 6일",
+            "en": "Mar 6, 2026"
+          }
+        }
+      },
+      "lines": [
+        {
+          "id": "enter",
+          "text": {
+            "ko": "새 규칙 봤어요. 3년 안에 버리거나 잃어버리면 안 된다면서요. 등록 기록 맨 아랫줄 보세요. 저는 지났어요.",
+            "en": "Read the bottom line. February twenty twenty-three. Count the months, and stamp the sheet."
+          },
+          "dog_gone_text": {
+            "ko": "곶감이가 없어요? 3년 규칙도 지났는데. 그럼 머리 좋은 애로 다른 거 보여 줘요.",
+            "en": "Koda's already gone? Then pull the next border collie off your sheet. I didn't clear my afternoon to leave empty-handed."
+          }
+        },
+        {
+          "id": "follow",
+          "text": {
+            "ko": "곶감이로 할게요. 보더콜리요. 똑똑한 애가 좋아요. 말귀 못 알아듣는 애는 답답해서요.",
+            "en": "I'll take Koda. The border collie. High-drive breed, holds commands."
+          },
+          "dog_gone_text": {
+            "ko": "머리 좋은 애면 돼요. 10시간 일하고 왔는데 벽지 뜯어 놓는 애는 안 돼요.",
+            "en": "A smart one. I'm on ten-hour shifts, I'm not coming home to chewed drywall."
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "count",
+          "pairs": [
+            [
+              "app.past_pets",
+              "reg.records.*"
+            ]
+          ],
+          "question": {
+            "ko": "전에 키운 동물이 리트리버 한 마리라고 쓰셨는데, 기록엔 세 마리예요.",
+            "en": "You wrote one retriever. Record shows three dogs."
+          },
+          "answer": {
+            "ko": "오래 키운 건 맥스 하나라서요. 나머지는 금방 죽었어요. 칸도 한 줄이던데요.",
+            "en": "Max is the only one I had for any length of time. The other two died fast. You give people one line on that form."
+          },
+          "answer_excerpt": {
+            "ko": "나머지는 금방 죽었어요",
+            "en": "The other two died fast"
+          }
+        },
+        {
+          "id": "died",
+          "pairs": [
+            [
+              "ans.count",
+              "reg.records.4"
+            ],
+            [
+              "ans.count",
+              "reg.records.6"
+            ]
+          ],
+          "question": {
+            "ko": "기록엔 죽음이 아니라 잃어버림, 파양이에요.",
+            "en": "Your record doesn't say they died. It says two were surrendered and one was lost."
+          },
+          "answer": {
+            "ko": "다 사정이 있었어요. 둘은 보호소에 제대로 맡겼고, 시바는 줄 고리가 싸구려라 끊어졌고. 규칙에는 안 걸리잖아요. 날짜 보세요.",
+            "en": "Two went to the county pound legally and the Shiba broke a cheap snap. None of it's inside thirty-six months. Check the calendar."
+          }
+        },
+        {
+          "id": "alone",
+          "kind": "check",
+          "pairs": [
+            [
+              "app.hours_away",
+              "dog.memo"
+            ],
+            [
+              "app.hours_away",
+              "dog.activity"
+            ]
+          ],
+          "question": {
+            "ko": "곶감이는 하루 종일 움직여야 한대요. 하루 10시간 비우시잖아요.",
+            "en": "Koda needs to move all day. You're gone 10 hours."
+          },
+          "answer": {
+            "ko": "똑똑한 애는 장난감 몇 개 주면 혼자 놀아요. 그래서 얘로 고른 거고. 제가 규칙에 걸려요, 안 걸려요?",
+            "en": "He's a working dog. Puzzle feeder, heavy rope, crate till six. Stop wasting my time, do the dates clear or not?"
+          }
+        }
+      ],
+      "exit": {
+        "approve": {
+          "ko": "감사합니다. 날짜를 제대로 보시네요.",
+          "en": "Finally. Somebody who can count to thirty-six."
+        },
+        "reject": {
+          "ko": "규칙은 다 지켰는데요. 3년. 세어 보세요.",
+          "en": "You're turning me down on a clean thirty-six-month ledger? Get your supervisor's card, I'm filing a review."
+        },
+        "approve_other": {
+          "ko": "그 애도 똑똑해요? 뭐, 가르치면 되죠.",
+          "en": "Whatever, as long as it doesn't destroy the drywall."
+        },
+        "refuse_weight_under": {
+          "ko": "그 애는 안 돼요. 작은 애는 답답해요.",
+          "en": "Pass. I'm not walking some purse dog."
+        },
+        "refuse_age_over": {
+          "ko": "그 애는 안 돼요. 다 큰 애는 버릇 고치기 힘들어요.",
+          "en": "Too old. I'm not cleaning up somebody else's bad habits."
+        },
+        "refuse_twice": {
+          "ko": "맞는 애가 없네요. 옆 도시로 가죠, 뭐.",
+          "en": "Waste of an afternoon. I'll try the county shelter."
+        },
+        "approve_blind": {
+          "ko": "감사합니다. 데리고 가겠습니다.",
+          "en": "Thank you. Let's get the leash on him."
+        }
+      },
+      "news": {
+        "approve": {
+          "ko": "곶감이 등록 기록에 한 줄이 늘었다. '잃어버림.' 노경환 씨는 산책하다 줄이 풀렸다고 했다.",
+          "en": "There's a new line on Koda's registration record: 'Lost.' Kenneth Nolan said the leash came loose on a walk."
+        },
+        "approve_days": "ending",
+        "reject": {
+          "ko": "노경환 씨는 그날 오후 옆 도시 보호소에 가서 바로 승인을 받았다고 한다. 거기는 아직 등록 기록을 보지 않는다.",
+          "en": "Kenneth Nolan drove to the county shelter in Oakridge and was approved the same afternoon. They don't ask for registry sheets there."
+        },
+        "reject_days": 3
+      },
+      "meet_greet": {
+        "mood": "uneasy",
+        "dog_action": {
+          "ko": "곶감이가 방을 한 바퀴 돌았다. 창문을 보고, 문을 보고, 경환 씨 앞은 그냥 지나쳤다.",
+          "en": "Koda did one lap of the room. He checked the window, checked the door, and went past Kenneth without stopping."
+        },
+        "applicant_reflex": {
+          "ko": "경환 씨가 짧게 휘파람을 불었다. 곶감이는 돌아보지 않았다. '저건 가르치면 돼요.'",
+          "en": "Kenneth whistled once. Koda didn't turn around. 'He'll learn that,' Kenneth said."
+        },
+        "bonded_hint": {
+          "ko": "밥을 주러 갔더니 곶감이가 벌써 걸쇠를 반쯤 열어 놨다.",
+          "en": "Koda already had the latch half open by feeding time."
+        }
+      },
+      "wall_calls": {
+        "landlord": {
+          "caller": {
+            "ko": "느릅나무로 51 관리실",
+            "en": "Mgmt, 51 Elm Road"
+          },
+          "text": {
+            "ko": "902호요? 몇 년 전에 밤낮으로 일할 때 코기를 하루 종일 베란다에 내놔서 민원이 컸어요. 요즘은 잠잠한데, 근무 시간은 그때나 지금이나 똑같아요.",
+            "en": "Elm Road office. 209? A couple years back he had a corgi out on the balcony all day, when he was on double shifts. People complained. It's been quiet since. He still works those ten-hour days."
+          },
+          "flag": "warn"
+        },
+        "work": {
+          "caller": {
+            "ko": "물류창고 동료",
+            "en": "Warehouse Coworker"
+          },
+          "text": {
+            "ko": "하역장입니다. 노경환이요? 저랑 똑같이 열 시간 일해요. 쉬는 시간마다 보더콜리 영상 봐요. 점심때 집에 갔다 오는 사람은 여기 없어요.",
+            "en": "Loading dock, this is Ray. Kenneth? Ten-hour shifts, same as me. Watches those border collie videos every break. Nobody gets home at lunch, not from here."
+          },
+          "flag": "warn"
+        },
+        "registry": {
+          "caller": {
+            "ko": "시청 동물보호과",
+            "en": "City Animal Welfare"
+          },
+          "text": {
+            "ko": "노경환. 2019~2023년 파양 2건, 분실 1건(최종 기록: 2023년 2월). 감시 명단 해당 없음.",
+            "en": "Animal Welfare. Kenneth Nolan: two surrenders, one loss, 2019 to 2023. Last entry February 2023. Not on the watchlist."
+          },
+          "flag": "warn"
+        }
+      },
+      "probe": {
+        "expr": "angry",
+        "question": {
+          "ko": "여기 있는 개들 중에 왜 손이 많이 가는 보더콜리예요?",
+          "en": "Of every dog here, why a high-strung border collie?"
+        },
+        "answer": {
+          "ko": "제일 똑똑하다잖아요. 전에 애들은 제 근무 시간을 못 버텼어요. 쉬는 시간마다 훈련 영상 봤습니다, 반년을. 이번엔 어떻게 하는지 알아요.",
+          "en": "They're top of every list online. The last ones couldn't take my hours. I've been watching training clips on my breaks for six months, so this time I know what I'm doing."
+        }
+      }
+    },
+    {
+      "id": "gu_boncheol",
+      "name": {
+        "ko": "구본철",
+        "en": "Bernard Cooke"
+      },
+      "color": "b5844f",
+      "look": {
+        "hair": "covered",
+        "hair_color": "gray",
+        "clothes": "work_jacket",
+        "clothes_color": "tan",
+        "item": "cap",
+        "item_color": "dark_brown",
+        "brows": "blank",
+        "height": "tall"
+      },
+      "hand": {
+        "font": "nanum_brush",
+        "slant": 0.08
+      },
+      "dog": "yakgwa",
+      "accepts": {
+        "weight_kg": [
+          2,
+          30
+        ],
+        "age_years": [
+          8,
+          20
+        ]
+      },
+      "home": {
+        "hours_away": 0,
+        "area_m2": 66,
+        "kids": false
+      },
+      "fields": {
+        "app.name": {
+          "text": {
+            "ko": "구본철",
+            "en": "Bernard Cooke"
+          }
+        },
+        "app.age": {
+          "text": {
+            "ko": "61",
+            "en": "61"
+          },
+          "years": 61
+        },
+        "app.address": {
+          "text": {
+            "ko": "뒷골길 2",
+            "en": "2 Back Hollow Lane"
+          }
+        },
+        "app.phone": {
+          "text": {
+            "ko": "7120-0336",
+            "en": "627-0336"
+          }
+        },
+        "app.housing": {
+          "text": {
+            "ko": "단독주택(마당 있음)",
+            "en": "House (with yard)"
+          }
+        },
+        "app.household": {
+          "text": {
+            "ko": "없음",
+            "en": "None"
+          },
+          "people": 0
+        },
+        "app.pets_ok": {
+          "text": {
+            "ko": "예",
+            "en": "Yes"
+          }
+        },
+        "app.past_pets": {
+          "text": {
+            "ko": "없음",
+            "en": "None"
+          }
+        },
+        "app.wanted_dog": {
+          "text": {
+            "ko": "약과",
+            "en": "Mabel"
+          }
+        },
+        "app.hours_away": {
+          "text": {
+            "ko": "거의 없음",
+            "en": "Home most days"
+          }
+        },
+        "id.name": {
+          "text": {
+            "ko": "구본철",
+            "en": "Bernard Cooke"
+          }
+        },
+        "id.birth": {
+          "text": {
+            "ko": "1964년 12월 20일",
+            "en": "Dec 20, 1964"
+          },
+          "date": [
+            1964,
+            12,
+            20
+          ]
+        },
+        "id.address": {
+          "text": {
+            "ko": "뒷골길 2",
+            "en": "2 Back Hollow Lane"
+          }
+        },
+        "id.issued": {
+          "text": {
+            "ko": "2019년 3월 3일",
+            "en": "Mar 3, 2019"
+          }
+        },
+        "front.tenant": {
+          "text": {
+            "ko": "구본철",
+            "en": "Bernard Cooke"
+          }
+        },
+        "front.address": {
+          "text": {
+            "ko": "뒷골길 2",
+            "en": "2 Back Hollow Lane"
+          }
+        },
+        "front.housing": {
+          "text": {
+            "ko": "단독주택 66 m²(마당 있음)",
+            "en": "House, 66 m² (with yard)"
+          }
+        },
+        "front.term": {
+          "text": {
+            "ko": "재작년 1월 1일부터 5년",
+            "en": "Jan 1, 2024 - Dec 31, 2028"
+          }
+        },
+        "front.clause7": {
+          "text": {
+            "ko": "임차인은 반려동물을 기를 수 있다.",
+            "en": "The tenant may keep pets."
+          }
+        },
+        "back.special": {
+          "text": {
+            "ko": "마당 개집은 나갈 때 임차인이 치운다.",
+            "en": "The tenant removes the doghouse from the yard on moving out."
+          }
+        },
+        "back.landlord": {
+          "text": {
+            "ko": "왕미자",
+            "en": "Mavis Wainwright"
+          }
+        },
+        "reg.owner": {
+          "text": {
+            "ko": "구본철",
+            "en": "Bernard Cooke"
+          }
+        },
+        "reg.birth": {
+          "text": {
+            "ko": "1964년 12월 20일",
+            "en": "Dec 20, 1964"
+          }
+        },
+        "reg.records": {
+          "records": [
+            {
+              "year": 2014,
+              "month": 6,
+              "dog": {
+                "ko": "백설",
+                "en": "Snowy"
+              },
+              "breed": {
+                "ko": "진돗개 믹스",
+                "en": "Shepherd mix"
+              },
+              "event": "registered"
+            },
+            {
+              "year": 2015,
+              "month": 2,
+              "dog": {
+                "ko": "백설",
+                "en": "Snowy"
+              },
+              "breed": {
+                "ko": "진돗개 믹스",
+                "en": "Shepherd mix"
+              },
+              "event": "died"
+            },
+            {
+              "year": 2015,
+              "month": 5,
+              "dog": {
+                "ko": "똘이",
+                "en": "Buddy"
+              },
+              "breed": {
+                "ko": "시츄",
+                "en": "Shih Tzu"
+              },
+              "event": "registered"
+            },
+            {
+              "year": 2016,
+              "month": 11,
+              "dog": {
+                "ko": "똘이",
+                "en": "Buddy"
+              },
+              "breed": {
+                "ko": "시츄",
+                "en": "Shih Tzu"
+              },
+              "event": "died"
+            },
+            {
+              "year": 2017,
+              "month": 1,
+              "dog": {
+                "ko": "누리",
+                "en": "Scout"
+              },
+              "breed": {
+                "ko": "진돗개",
+                "en": "Shepherd"
+              },
+              "event": "registered"
+            },
+            {
+              "year": 2017,
+              "month": 9,
+              "dog": {
+                "ko": "누리",
+                "en": "Scout"
+              },
+              "breed": {
+                "ko": "진돗개",
+                "en": "Shepherd"
+              },
+              "event": "died"
+            },
+            {
+              "year": 2017,
+              "month": 12,
+              "dog": {
+                "ko": "방울",
+                "en": "Bell"
+              },
+              "breed": {
+                "ko": "몰티즈",
+                "en": "Maltese"
+              },
+              "event": "registered"
+            },
+            {
+              "year": 2019,
+              "month": 3,
+              "dog": {
+                "ko": "방울",
+                "en": "Bell"
+              },
+              "breed": {
+                "ko": "몰티즈",
+                "en": "Maltese"
+              },
+              "event": "died"
+            },
+            {
+              "year": 2019,
+              "month": 6,
+              "dog": {
+                "ko": "대장",
+                "en": "Chief"
+              },
+              "breed": {
+                "ko": "믹스",
+                "en": "Mixed"
+              },
+              "event": "registered"
+            },
+            {
+              "year": 2020,
+              "month": 4,
+              "dog": {
+                "ko": "대장",
+                "en": "Chief"
+              },
+              "breed": {
+                "ko": "믹스",
+                "en": "Mixed"
+              },
+              "event": "died"
+            },
+            {
+              "year": 2020,
+              "month": 8,
+              "dog": {
+                "ko": "별이",
+                "en": "Star"
+              },
+              "breed": {
+                "ko": "요크셔테리어",
+                "en": "Yorkshire Terrier"
+              },
+              "event": "registered"
+            },
+            {
+              "year": 2022,
+              "month": 1,
+              "dog": {
+                "ko": "별이",
+                "en": "Star"
+              },
+              "breed": {
+                "ko": "요크셔테리어",
+                "en": "Yorkshire Terrier"
+              },
+              "event": "died"
+            },
+            {
+              "year": 2022,
+              "month": 3,
+              "dog": {
+                "ko": "바둑이",
+                "en": "Spot"
+              },
+              "breed": {
+                "ko": "믹스",
+                "en": "Mixed"
+              },
+              "event": "registered"
+            },
+            {
+              "year": 2023,
+              "month": 5,
+              "dog": {
+                "ko": "바둑이",
+                "en": "Spot"
+              },
+              "breed": {
+                "ko": "믹스",
+                "en": "Mixed"
+              },
+              "event": "died"
+            },
+            {
+              "year": 2023,
+              "month": 8,
+              "dog": {
+                "ko": "꼬마",
+                "en": "Tiny"
+              },
+              "breed": {
+                "ko": "푸들",
+                "en": "Poodle"
+              },
+              "event": "registered"
+            },
+            {
+              "year": 2024,
+              "month": 10,
+              "dog": {
+                "ko": "꼬마",
+                "en": "Tiny"
+              },
+              "breed": {
+                "ko": "푸들",
+                "en": "Poodle"
+              },
+              "event": "died"
+            },
+            {
+              "year": 2025,
+              "month": 1,
+              "dog": {
+                "ko": "순돌이",
+                "en": "Gus"
+              },
+              "breed": {
+                "ko": "진돗개 믹스",
+                "en": "Shepherd mix"
+              },
+              "event": "registered"
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "dog": {
+                "ko": "순돌이",
+                "en": "Gus"
+              },
+              "breed": {
+                "ko": "진돗개 믹스",
+                "en": "Shepherd mix"
+              },
+              "event": "died"
+            }
+          ]
+        },
+        "reg.issued": {
+          "text": {
+            "ko": "2026년 3월 6일",
+            "en": "Mar 6, 2026"
+          }
+        }
+      },
+      "lines": [
+        {
+          "id": "enter",
+          "text": {
+            "ko": "…약과. 눈 안 보이는 애. 그 애로 주세요.",
+            "en": "Mabel. The blind one. That one, please."
+          },
+          "dog_gone_text": {
+            "ko": "약과. 눈 안 보이는 애. 없습니까. 좋은 데로 갔으면 됐습니다.",
+            "en": "Mabel. The blind one. Gone? To a good home, I hope."
+          }
+        },
+        {
+          "id": "follow",
+          "text": {
+            "ko": "개는 처음이라 잘 모릅니다. 알려 주면 하지요.",
+            "en": "First time signing at a shelter desk. Just tell me what hurts Mabel's eyes and I'll handle it."
+          },
+          "excerpt": {
+            "ko": "개는 처음이라",
+            "en": "First time signing at a shelter desk"
+          },
+          "dog_gone_text": {
+            "ko": "개는 처음이라 서류 쓰는 건 서툽니다. 아무도 안 찾는 나이 든 애가 있으면 알려 주세요. 뭐가 필요한지만 말해 주면 하지요.",
+            "en": "First time signing at a shelter desk. If there's another old one nobody's asking for, tell me what it needs and I'll do it."
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "nine",
+          "pairs": [
+            [
+              "say.follow",
+              "reg.records.*"
+            ],
+            [
+              "app.past_pets",
+              "reg.records.*"
+            ]
+          ],
+          "question": {
+            "ko": "없음이라고 쓰셨는데요. 기록에는 아홉 마리가 나와요. 다 죽음으로요.",
+            "en": "You wrote None. The registry printed me nine dogs, and they've all died."
+          },
+          "answer": {
+            "ko": "…그거 보면 다들 그런 눈으로 봐서요. 그래서 없다고 썼습니다.",
+            "en": "Folks see nine dead dogs and they look at me a certain way, like I'm cruel. Easier to put None."
+          },
+          "answer_excerpt": {
+            "ko": "다들 그런 눈으로 봐서요",
+            "en": "look at me a certain way"
+          }
+        },
+        {
+          "id": "years",
+          "kind": "check",
+          "pairs": [
+            [
+              "ans.nine",
+              "reg.records.*"
+            ]
+          ],
+          "question": {
+            "ko": "다들 한두 해밖에 못 지냈네요.",
+            "en": "None lasted past a year or two."
+          },
+          "answer": {
+            "ko": "늙어서 버려진 애들만 데려왔으니까요. 뒷마당 울타리 옆에 아홉 있습니다. 한 자리 더 있고요.",
+            "en": "Nobody past Highway 9 drives an old crippled mutt back to town. They turn up by my culvert, or folks leave 'em 'till Tuesday.' I feed 'em till they fail and bury 'em past the fence."
+          }
+        }
+      ],
+      "exit": {
+        "approve": {
+          "ko": "(발로 문을 잡고, 약과가 문을 찾을 때까지 기다린다)",
+          "en": "(He holds the door open with his foot and waits for Mabel to find it.)"
+        },
+        "reject": {
+          "ko": "그렇지요. 기록이 그렇게 보이지요.",
+          "en": "(He slips his glasses back into his shirt pocket and looks once toward the kennels.) Leave a blind dog in there over old paper, then."
+        },
+        "approve_other": {
+          "ko": "늙은 애입니까? 그럼 됐습니다.",
+          "en": "Calm enough. Poor thing looks worn out."
+        },
+        "refuse_age_under": {
+          "ko": "그 애는 젊어요. 젊은 애는 젊은 집으로 가야지요.",
+          "en": "Too young. Young dog wants a young home."
+        },
+        "refuse_twice": {
+          "ko": "…약과 아니면 됐습니다. 가 보겠습니다.",
+          "en": "Not Mabel, then. I'll be going."
+        },
+        "foster": {
+          "en": "Three nights. He'll sleep warm, anyway.",
+          "ko": "사흘이요. 따뜻하게 재우지요."
+        }
+      },
+      "annoyed": [
+        {
+          "ko": "다 보셨으면 말씀하시지요.",
+          "en": "If you've seen it all, say so."
+        },
+        {
+          "ko": "…",
+          "en": "Hm."
+        }
+      ],
+      "news": {
+        "approve": {
+          "ko": "구본철 씨가 전화해서 약과 저녁은 얼마까지 줘도 되느냐고 물었다. 알려 주니까, 이미 늦었다고 했다.",
+          "en": "Bernard Cooke called to ask how much dinner is too much for Mabel. We told him. He said it was too late for that."
+        },
+        "approve_days": 4,
+        "reject": {
+          "ko": "구본철 씨 집주인이 헌 담요를 한 자루 놓고 갔다. 본철 씨가 보낸 거라고 했다. 빨아서 개 놓은 담요가 아홉 장이었다.",
+          "en": "Three days later Bernard's neighbor dropped off a box of washed collars. 'He said it was too late for that blind old girl anyway, figured you could use 'em.'"
+        },
+        "reject_days": 3
+      },
+      "meet_greet": {
+        "mood": "warm",
+        "dog_action": {
+          "ko": "열세 살 약과가 바닥에 코를 대고 조심스레 나왔다. 쓰레기통에 한 번 부딪히고, 그다음엔 본철 씨 정강이에 기댔다.",
+          "en": "Mabel, thirteen and nearly blind, came out slowly with his nose to the floor. He walked into the trash can, and then into Bernard."
+        },
+        "applicant_reflex": {
+          "ko": "본철 씨는 비키지 않고 서 있었다. '나다.'",
+          "en": "Bernard stood where he was. 'That's me,' he told the dog."
+        }
+      },
+      "wall_calls": {
+        "landlord": {
+          "caller": {
+            "ko": "뒷골길 2 집주인",
+            "en": "Landlord, 2 Back Hollow Lane"
+          },
+          "text": {
+            "ko": "뒷골길 2번지 구본철 씨? 올겨울에 눈 치워 주러 갔더니 기침을 그렇게 하데요. 마당 울타리 옆에 나무 팻말이 죽 꽂혀 있던데, 뭐냐고는 안 물어봤어요.",
+            "en": "Mavis. Who? Bernard, sure. He had an awful cough on him when I plowed his lane in January. There's a row of cedar stakes along the back wire. I didn't ask."
+          },
+          "flag": "warn"
+        },
+        "work": {
+          "caller": {
+            "ko": "동네 약국",
+            "en": "Town Pharmacy"
+          },
+          "text": {
+            "ko": "구본철 씨? 약 얘기는 못 해 드리고요. 작년 말까지 거의 매달 안약이랑 배변 패드를 사 가셨어요. 본인 감기약은 매번 제일 싼 걸로 달라고 하시고.",
+            "en": "I can't talk about prescriptions. He was in every month up to December for eye drops and pee pads. For himself he'd get the cheapest cough syrup we had."
+          },
+          "flag": "warm"
+        },
+        "registry": {
+          "caller": {
+            "ko": "시청 동물등록 조회",
+            "en": "City Pet Registry"
+          },
+          "text": {
+            "ko": "구본철. 뒷골길 2. 2014년 6월 이후 반려견 9마리 등록 및 사망 말소 기록 확인됩니다. 학대나 유실 민원 이력은 없습니다.",
+            "en": "Bernard Cooke, 2 Back Hollow Lane. Nine dogs registered since June 2014, all closed as deceased. No abuse or loss complaints on file."
+          },
+          "flag": ""
+        }
+      },
+      "probe": {
+        "expr": "smile",
+        "question": {
+          "ko": "뒷골길이면 꽤 들어가야 하죠. 제일 가까운 동물병원이 얼마나 걸려요?",
+          "en": "Back Hollow Lane's a long way out. How far is the nearest vet from your place?"
+        },
+        "answer": {
+          "ko": "차로 사십 분. 트럭은 멀쩡합니다. 국도변 병원 원장이 아직 내 이름을 알아요.",
+          "en": "Forty minutes. Truck runs fine. The old vet out on Highway 9 still knows my name."
+        }
+      }
+    }
+  ]
+}

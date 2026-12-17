@@ -1,0 +1,1476 @@
+{
+  "id": "day10",
+  "date": {
+    "ko": "3월 13일, 10일 차",
+    "en": "March 13, Day 10"
+  },
+  "today": [
+    2026,
+    3,
+    13
+  ],
+  "goal": 3,
+  "questions_per_applicant": 3,
+  "city_evaluation": true,
+  "director_note": {
+    "ko": "오늘 평가예요. 이번엔 6일 차부터 닷새치만 센대요. 오늘은 세 마리. 결과에 따라 케이지 몇 칸을 닫을지 정해져요.",
+    "en": "Review day. City Hall is only counting five days this time, starting March 9. Three dogs today. Whatever the number, it decides how many kennels close."
+  },
+  "director_result": {
+    "met": {
+      "ko": "수고했어요. 평가 결과는 저녁에 같이 들어요.",
+      "en": "Good work. We'll hear the results together this evening."
+    },
+    "unmet": {
+      "ko": "몇 칸 닫을지, 저녁에 같이 들어요.",
+      "en": "We'll hear this evening how many kennels close."
+    }
+  },
+  "town_news": {
+    "ko": "내일부터 보호소 직원이 입양 희망자의 집에 직접 찾아간다는 공고가 붙었다.",
+    "en": "A notice went up on the corkboard today: starting tomorrow, shelter staff will visit adopters' homes in person."
+  },
+  "rules": [],
+  "documents": [],
+  "applicants": [
+    {
+      "id": "an_gyeongho",
+      "name": {
+        "ko": "안경호",
+        "en": "Paul Callahan"
+      },
+      "color": "8b8a86",
+      "look": {
+        "hair": "short",
+        "hair_color": "dark_brown",
+        "clothes": "workwear",
+        "clothes_color": "gray",
+        "item": "none",
+        "brows": "worried",
+        "height": "tall"
+      },
+      "hand": {
+        "font": "nanum_brush",
+        "slant": 0.04
+      },
+      "dog": "goguma",
+      "accepts": {
+        "weight_kg": [
+          3,
+          20
+        ],
+        "age_years": [
+          5,
+          15
+        ]
+      },
+      "home": {
+        "hours_away": 11,
+        "area_m2": 62,
+        "kids": false
+      },
+      "fields": {
+        "app.name": {
+          "text": {
+            "ko": "안경호",
+            "en": "Paul Callahan"
+          }
+        },
+        "app.age": {
+          "text": {
+            "ko": "44",
+            "en": "44"
+          },
+          "years": 44
+        },
+        "app.address": {
+          "text": {
+            "ko": "석류나무길 8, 1층",
+            "en": "8 Front Street"
+          }
+        },
+        "app.phone": {
+          "text": {
+            "ko": "2716-8854",
+            "en": "627-8854"
+          }
+        },
+        "app.housing": {
+          "text": {
+            "ko": "단독주택(마당 있음)",
+            "en": "Detached house (with yard)"
+          }
+        },
+        "app.household": {
+          "text": {
+            "ko": "어머니(입원 중)",
+            "en": "Mother (in hospital)"
+          },
+          "people": 1
+        },
+        "app.pets_ok": {
+          "text": {
+            "ko": "예",
+            "en": "Yes"
+          }
+        },
+        "app.past_pets": {
+          "text": {
+            "ko": "없음",
+            "en": "None"
+          }
+        },
+        "app.wanted_dog": {
+          "text": {
+            "ko": "고구마",
+            "en": "Murphy"
+          }
+        },
+        "app.hours_away": {
+          "text": {
+            "ko": "하루 11시간(퇴근하고 병원에 들른다)",
+            "en": "11 hours a day (stops at the hospital after work)"
+          }
+        },
+        "id.name": {
+          "text": {
+            "ko": "안경호",
+            "en": "Paul Callahan"
+          }
+        },
+        "id.birth": {
+          "text": {
+            "ko": "1981년 5월 27일",
+            "en": "May 27, 1981"
+          },
+          "date": [
+            1981,
+            5,
+            27
+          ]
+        },
+        "id.address": {
+          "text": {
+            "ko": "석류나무길 8, 1층",
+            "en": "8 Front Street"
+          }
+        },
+        "id.issued": {
+          "text": {
+            "ko": "2019년 12월 2일",
+            "en": "Dec 2, 2019"
+          }
+        },
+        "front.tenant": {
+          "text": {
+            "ko": "진옥분",
+            "en": "Ruthie Callahan"
+          }
+        },
+        "front.address": {
+          "text": {
+            "ko": "석류나무길 8, 1층",
+            "en": "8 Front Street"
+          }
+        },
+        "front.housing": {
+          "text": {
+            "ko": "단독주택 62㎡(마당 있음)",
+            "en": "Detached house, 62 m² (with yard)"
+          }
+        },
+        "front.term": {
+          "text": {
+            "ko": "재작년 4월 1일부터 4년",
+            "en": "Apr 1, 2024 - Mar 31, 2028"
+          }
+        },
+        "front.clause7": {
+          "text": {
+            "ko": "임차인은 반려동물을 기를 수 있다.",
+            "en": "The tenant may keep pets."
+          }
+        },
+        "back.special": {
+          "text": {
+            "ko": "없음",
+            "en": "None"
+          }
+        },
+        "back.landlord": {
+          "text": {
+            "ko": "천필례",
+            "en": "Phyllis Crane"
+          }
+        },
+        "back.landlord_phone": {
+          "text": {
+            "ko": "5036-7712",
+            "en": "248-7712"
+          }
+        },
+        "consent.applicant": {
+          "text": {
+            "ko": "안경호",
+            "en": "Paul Callahan"
+          }
+        },
+        "consent.address": {
+          "text": {
+            "ko": "석류나무길 8, 1층",
+            "en": "8 Front Street"
+          }
+        },
+        "consent.people": {
+          "people": [
+            {
+              "name": {
+                "ko": "진옥분",
+                "en": "Ruthie Callahan"
+              },
+              "relation": {
+                "ko": "어머니",
+                "en": "Mother"
+              },
+              "signature": {
+                "ko": "진옥분",
+                "en": "Ruthie Callahan"
+              },
+              "scrawl": true,
+              "hand": {
+                "font": "gamja_flower",
+                "slant": -0.12
+              }
+            }
+          ]
+        },
+        "consent.date": {
+          "text": {
+            "ko": "3월 12일",
+            "en": "Mar 12"
+          }
+        },
+        "reg.owner": {
+          "text": {
+            "ko": "안경호",
+            "en": "Paul Callahan"
+          }
+        },
+        "reg.birth": {
+          "text": {
+            "ko": "1981년 5월 27일",
+            "en": "May 27, 1981"
+          }
+        },
+        "reg.records": {
+          "records": []
+        },
+        "reg.issued": {
+          "text": {
+            "ko": "2026년 3월 12일",
+            "en": "Mar 12, 2026"
+          }
+        },
+        "job.name": {
+          "text": {
+            "ko": "안경호",
+            "en": "Paul Callahan"
+          }
+        },
+        "job.workplace": {
+          "text": {
+            "ko": "푸른운수 정비팀",
+            "en": "Bluebird Transit, Maintenance"
+          }
+        },
+        "job.hours": {
+          "text": {
+            "ko": "오전 8시~오후 5시",
+            "en": "8 a.m. to 5 p.m."
+          },
+          "start": 8,
+          "end": 17
+        },
+        "job.phone": {
+          "text": {
+            "ko": "5000-3456",
+            "en": "863-3456"
+          }
+        },
+        "job.issued": {
+          "text": {
+            "ko": "2026년 3월 12일",
+            "en": "Mar 12, 2026"
+          }
+        }
+      },
+      "lines": [
+        {
+          "id": "enter",
+          "text": {
+            "ko": "고구마 보러 왔어요. 문 앞에서 사람 기다리는 애 맞죠? 정비소에서 한 시간 빠져나온 거라, 기름 냄새 나면 죄송해요.",
+            "en": "Got forty minutes before the next bay lift, so pardon the diesel smell. Murphy's the one who waits by the door, right?"
+          },
+          "dog_gone_text": {
+            "ko": "고구마 보러 왔어요. 문 앞에서 사람 기다리는 애요. 벌써 갔어요? 아. 한 시간 있는데. 잘 앉아서 기다리는 애 또 있어요?",
+            "en": "Got forty minutes before the next bay lift, wait, Murphy's already gone? Pardon the diesel smell. Got another calm one back there?"
+          }
+        },
+        {
+          "id": "follow",
+          "text": {
+            "ko": "휠체어는 괜찮아할까요? 바퀴요. 바퀴만 보면 달려드는 개들이 있잖아요. 삐걱대는 건 제가 잡을 수 있어요. 그건 쉬워요.",
+            "en": "Quick question: how is he around wheelchairs? Some dogs snap at the spokes. Squeaky bearings I can oil in five minutes, that part's easy."
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "tenant",
+          "pairs": [
+            [
+              "app.name",
+              "front.tenant"
+            ],
+            [
+              "consent.applicant",
+              "front.tenant"
+            ]
+          ],
+          "question": {
+            "ko": "계약서는 진옥분 씨 이름이에요.",
+            "en": "The lease is under Ruthie Callahan's name."
+          },
+          "answer": {
+            "ko": "어머니예요. 작년에 쓰러지셔서 제가 들어왔어요. 어머니 집이에요. 저는 그냥 얹혀사는 거고요.",
+            "en": "That's my mother. She collapsed last year, so I moved in. It's her house, I'm just in it."
+          }
+        },
+        {
+          "id": "shaky",
+          "kind": "check",
+          "pairs": [
+            [
+              "consent.people.1",
+              "app.household"
+            ]
+          ],
+          "question": {
+            "ko": "어머니 서명이 떨리네요.",
+            "en": "Your mother's signature is shaky."
+          },
+          "answer": {
+            "ko": "병원 침대에서 쓰셨어요. 개 이름이 뭐냐고 하셔서 고구마라고 했더니 '그럼 됐다' 그러시더라고요. 고구마를 좋아하세요.",
+            "en": "She signed it in bed, at the hospital. She wanted to know the dog's name. I said Murphy, and she said, 'Good — at least I can pronounce it.'"
+          }
+        },
+        {
+          "id": "visits",
+          "kind": "check",
+          "pairs": [
+            [
+              "job.hours",
+              "app.hours_away"
+            ]
+          ],
+          "question": {
+            "ko": "다섯 시에 끝나시는데요. 아무리 더해도 열한 시간이 안 나와요.",
+            "en": "You finish at five. I can't make that come to 11 hours."
+          },
+          "answer": {
+            "ko": "끝나고 병원에 들러요. 면회가 일곱 시까지인데 일곱 시면 진짜 내보내요. 다음 주에 퇴원하시니까 그때부턴 바로 집에 가고요.",
+            "en": "I go by the hospital after. Visiting ends at seven, and they mean seven. Next week she's home, so then I'd come straight back."
+          }
+        }
+      ],
+      "calls": {
+        "landlord": {
+          "text": {
+            "ko": "진 여사 집? 응, 쓰러지고부턴 아들이 들어와 있지. 계약서를 아들 이름으로 바꾸자니까 싫대. '어머니 집인데요' 그러고 말아. 그럼 그러라고 했어.",
+            "en": "Ruthie Callahan's place? Sure. The son's in there while she's laid up. I said, put the lease in your name. He won't. 'It's my mother's house,' he says. So be it, it's her house."
+          }
+        }
+      },
+      "exit": {
+        "approve": {
+          "ko": "전화 좀 써도 돼요? 어머니한테 되든 안 되든 병동으로 전화한다고 했거든요.",
+          "en": "Can I use your phone? I told her I'd call the ward either way."
+        },
+        "reject": {
+          "ko": "아… 네. 어머니한테 이름도 벌써 말했는데. 주차장은 들어온 데로 나가면 돼요?",
+          "en": "Oh. Okay. I already told her his name. Do I get out of the parking lot the way I came in?"
+        },
+        "approve_other": {
+          "ko": "얘는 바퀴 괜찮아해요? 네. 네, 좋아요.",
+          "en": "Is this one all right with wheels? Okay. Okay, good."
+        },
+        "report": {
+          "ko": "오래 걸려요? 면회가 일곱 시까지라서요.",
+          "en": "Will this take long? Visiting hours end at seven."
+        },
+        "refuse_weight_over": {
+          "ko": "어머니한텐 너무 커요. 못 버티세요.",
+          "en": "That's a lot of dog for my mother."
+        },
+        "refuse_weight_under": {
+          "ko": "너무 작아요. 어머니가 아직 걸음이 불안하셔서 밟으세요.",
+          "en": "Too small. My mother's not steady yet. She'd step on one that size."
+        },
+        "refuse_age_under": {
+          "ko": "너무 어려요. 어머니가 못 쫓아다니세요. 좀 느린 애 없어요?",
+          "en": "Too young. My mother can't run after a puppy. Got anything slower?"
+        },
+        "refuse_twice": {
+          "ko": "한 시간 다 됐네요. 들어가 봐야 해요. 고맙습니다.",
+          "en": "I'm out of time, my hour's up. Thanks, though."
+        },
+        "foster": {
+          "ko": "삼 일요? 좋아요. 어차피 어머니는 다음 주에나 오시니까, 그동안 현관에 익숙해지면 되겠네요.",
+          "en": "Three days? Sure. She's not home till next week, so he can get used to the hall first."
+        },
+        "reject_blind": {
+          "ko": "아무것도 안 물어보셨는데요. 제가 뭘 잘못 썼나요?",
+          "en": "You didn't ask me anything. Did I fill something in wrong?"
+        }
+      },
+      "news": {
+        "approve": {
+          "ko": "안경호 씨가 집에서 전화해 어머니를 바꿔 줬다. 어머니는 자기가 일어날 때마다 고구마도 일어나서 둘 다 힘들다고 했다.",
+          "en": "Paul Callahan called from home and put his mother on. She said the dog gets up every time she does, and it's a lot of getting up for both of them."
+        },
+        "approve_days": 7,
+        "reject": {
+          "ko": "안경호 씨가 와서 손잡이 달아 주는 사람을 아느냐고 물었다. 어머니가 퇴원하셨단다. 개 얘기는 안 하길래 나도 안 했다.",
+          "en": "Paul Callahan came in to ask if we knew anybody who puts up handrails. His mother's home from the hospital. He didn't bring up the dog, so I didn't."
+        },
+        "reject_days": 7,
+        "report": {
+          "ko": "병원 간호사가 전화했다. 안경호 씨가 신고당한 날 면회를 못 왔다고 한다. 어머니가 아무 말이 없어서 간호사가 대신 물어본다고 했다.",
+          "en": "A nurse called from the hospital. Paul Callahan missed visiting hours the day he was reported. His mother hadn't asked why, so the nurse was asking."
+        },
+        "report_days": 3
+      },
+      "meet_greet": {
+        "mood": "warm",
+        "dog_action": {
+          "ko": "고구마가 매트에 올라가더니 경호 씨를 등지고 앉아 출입문만 봤다.",
+          "en": "Murphy sat down on the mat with his back to Paul and watched the front door."
+        },
+        "applicant_reflex": {
+          "ko": "경호 씨도 누가 오나 싶어 문 쪽을 봤다.",
+          "en": "Paul looked at the door too, in case somebody was coming."
+        },
+        "bonded_hint": {
+          "ko": "고구마는 직원들을 발소리로 안다. 오늘 아침에도 문이 열리기 전에 일어나 있었다.",
+          "en": "Murphy knows the staff by their footsteps. He was up this morning before the door opened."
+        }
+      },
+      "probe": {
+        "expr": "worried",
+        "question": {
+          "ko": "어머니가 돌아오시고 경호 씨가 출근하면 고구마는 누가 봐요?",
+          "en": "When your mother's home and you're at work, who looks after Murphy?"
+        },
+        "answer": {
+          "ko": "옆집 아주머니가 낮에 들여다봐 주신대요. 안 그래도 매일 들여다보시는 분이에요. 저는 다섯 시면 끝나고요.",
+          "en": "Mrs. Pulaski next door checks in twice before noon, you couldn't keep her out with a padlock. I clock out at five sharp."
+        },
+        "nudge": {
+          "ko": "경호 씨 점퍼에 어젯밤 병원 면회 스티커가 아직 붙어 있다.",
+          "en": "Last night's hospital visitor sticker is still on Paul's jacket."
+        }
+      },
+      "wall_calls": {
+        "landlord": {
+          "caller": {
+            "ko": "집주인 천필례",
+            "en": "Landlord Phyllis Crane"
+          },
+          "text": {
+            "ko": "진 여사 집? 응, 쓰러지고부턴 아들이 들어와 있지. 계약서를 아들 이름으로 바꾸자니까 싫대. '어머니 집인데요' 그러고 말아. 그럼 그러라고 했어.",
+            "en": "Ruthie Callahan's place? Sure. The son's in there while she's laid up. I said, put the lease in your name. He won't. 'It's my mother's house,' he says. So be it, it's her house."
+          },
+          "flag": ""
+        },
+        "work": {
+          "caller": {
+            "ko": "푸른운수 정비팀 동료",
+            "en": "Bluebird Transit, Maintenance"
+          },
+          "text": {
+            "ko": "안경호 씨요? 점심 전에 한 시간 나갔어요. 작년부터는 다섯 시만 되면 바로 병원 가요. 거기 있으면 리프트 비었다고 전해 주세요.",
+            "en": "Paul? He took an hour before lunch. He goes straight from here to the hospital at five, every day since the fall. If he's there, tell him the lift's free."
+          },
+          "flag": ""
+        },
+        "registry": {
+          "caller": {
+            "ko": "시청 동물등록 조회",
+            "en": "City Pet Registry"
+          },
+          "text": {
+            "ko": "안경호. 등록 이력 없음, 민원 0건. 같은 주소에 진옥분 씨 앞으로 몰티즈 한 마리가 있었는데 삼 년 전에 말소됐습니다.",
+            "en": "City Pet Registry. Callahan, Paul. Nothing under his name, nothing flagged. Ruthie Callahan at the same address had a Maltese. That license closed three years ago."
+          },
+          "flag": ""
+        }
+      }
+    },
+    {
+      "id": "hyeon_byeongsu",
+      "name": {
+        "ko": "현병수",
+        "en": "Victor Deluca"
+      },
+      "color": "574334",
+      "look": {
+        "hair": "bald",
+        "hair_color": "none",
+        "clothes": "suit",
+        "clothes_color": "dark_brown",
+        "item": "glasses",
+        "brows": "blank",
+        "height": "tall"
+      },
+      "hand": {
+        "font": "nanum_pen",
+        "slant": 0.0
+      },
+      "dog": "sujebi",
+      "accepts": {
+        "weight_kg": [
+          3,
+          20
+        ],
+        "age_years": [
+          8,
+          20
+        ]
+      },
+      "home": {
+        "hours_away": 9,
+        "area_m2": 59,
+        "kids": false
+      },
+      "fields": {
+        "app.name": {
+          "text": {
+            "ko": "현병수",
+            "en": "Victor Deluca"
+          }
+        },
+        "app.age": {
+          "text": {
+            "ko": "50",
+            "en": "50"
+          },
+          "years": 50
+        },
+        "app.address": {
+          "text": {
+            "ko": "정자나무길 4, 703호",
+            "en": "4 8th Street, Unit 203"
+          }
+        },
+        "app.phone": {
+          "text": {
+            "ko": "6203-9971",
+            "en": "627-9971"
+          }
+        },
+        "app.housing": {
+          "text": {
+            "ko": "아파트",
+            "en": "Apartment"
+          }
+        },
+        "app.household": {
+          "text": {
+            "ko": "없음",
+            "en": "None"
+          },
+          "people": 0
+        },
+        "app.pets_ok": {
+          "text": {
+            "ko": "예",
+            "en": "Yes"
+          }
+        },
+        "app.past_pets": {
+          "text": {
+            "ko": "없음",
+            "en": "None"
+          }
+        },
+        "app.wanted_dog": {
+          "text": {
+            "ko": "수제비",
+            "en": "Barnaby"
+          }
+        },
+        "app.hours_away": {
+          "text": {
+            "ko": "하루 9시간",
+            "en": "9 hours a day"
+          }
+        },
+        "id.name": {
+          "text": {
+            "ko": "현병수",
+            "en": "Victor Deluca"
+          }
+        },
+        "id.birth": {
+          "text": {
+            "ko": "1975년 11월 11일",
+            "en": "Nov 11, 1975"
+          },
+          "date": [
+            1975,
+            11,
+            11
+          ]
+        },
+        "id.address": {
+          "text": {
+            "ko": "정자나무길 4, 703호",
+            "en": "4 8th Street, Unit 203"
+          }
+        },
+        "id.issued": {
+          "text": {
+            "ko": "2020년 3월 3일",
+            "en": "Mar 3, 2020"
+          }
+        },
+        "front.tenant": {
+          "text": {
+            "ko": "현병수",
+            "en": "Victor Deluca"
+          }
+        },
+        "front.address": {
+          "text": {
+            "ko": "정자나무길 4, 703호",
+            "en": "4 8th Street, Unit 203"
+          }
+        },
+        "front.housing": {
+          "text": {
+            "ko": "아파트 59㎡",
+            "en": "Apartment, 59 m²"
+          }
+        },
+        "front.term": {
+          "text": {
+            "ko": "작년 1월 1일부터 2년",
+            "en": "Jan 1, 2025 - Dec 31, 2026"
+          }
+        },
+        "front.clause7": {
+          "text": {
+            "ko": "임차인은 반려동물을 기를 수 있다.",
+            "en": "The tenant may keep pets."
+          }
+        },
+        "back.special": {
+          "text": {
+            "ko": "없음",
+            "en": "None"
+          }
+        },
+        "back.landlord": {
+          "text": {
+            "ko": "은계숙",
+            "en": "Joyce Ashworth"
+          }
+        },
+        "back.landlord_phone": {
+          "text": {
+            "ko": "7604-3318",
+            "en": "419-3318"
+          }
+        },
+        "reg.owner": {
+          "text": {
+            "ko": "현병수",
+            "en": "Victor Deluca"
+          }
+        },
+        "reg.birth": {
+          "text": {
+            "ko": "1975년 11월 11일",
+            "en": "Nov 11, 1975"
+          }
+        },
+        "reg.records": {
+          "records": []
+        },
+        "reg.issued": {
+          "text": {
+            "ko": "2026년 3월 12일",
+            "en": "Mar 12, 2026"
+          }
+        },
+        "job.name": {
+          "text": {
+            "ko": "현병수",
+            "en": "Victor Deluca"
+          }
+        },
+        "job.workplace": {
+          "text": {
+            "ko": "시청 동물복지과",
+            "en": "City Hall, Animal Welfare Dept."
+          }
+        },
+        "job.hours": {
+          "text": {
+            "ko": "오전 9시~오후 6시",
+            "en": "9 a.m. to 6 p.m."
+          },
+          "start": 9,
+          "end": 18
+        },
+        "job.phone": {
+          "text": {
+            "ko": "7600-2200",
+            "en": "627-2200"
+          }
+        },
+        "job.issued": {
+          "text": {
+            "ko": "2026년 3월 12일",
+            "en": "Mar 12, 2026"
+          }
+        }
+      },
+      "lines": [
+        {
+          "id": "enter",
+          "text": {
+            "ko": "수제비 입양하러 왔습니다. 입소 기록이 세 건이더군요. 개는 한 마리인데 파일이 세 개입니다. 하나로 합치셔야 합니다.",
+            "en": "I'm here to adopt Barnaby. Three intakes on file. That's one dog with three folders. They should be merged."
+          },
+          "dog_gone_text": {
+            "ko": "수제비 입양하러 왔습니다. 입소 기록이 세 건이더군요. 벌써 나갔습니까? 그럼 파일 세 개 다 종결하셔야 합니다.",
+            "en": "I'm here to adopt Barnaby. Three intakes on file. Already placed? Then all three folders need closing."
+          }
+        },
+        {
+          "id": "follow",
+          "text": {
+            "ko": "나이 든 개로 부탁합니다. 나이 든 개가 제일 늦게 나가지요. 분기 통계에 있습니다. 전에 키우던 개도 차분했습니다.",
+            "en": "An older dog, please. Older dogs leave last, it's in the quarterly figures. The dog I had before was a calm one too."
+          },
+          "excerpt": {
+            "ko": "전에 키우던 개도",
+            "en": "The dog I had before"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "city",
+          "kind": "check",
+          "pairs": [
+            [
+              "job.workplace",
+              "say.follow"
+            ]
+          ],
+          "question": {
+            "ko": "시청 동물복지과세요? 그런데 입양을요?",
+            "en": "City Hall, Animal Welfare. And you're adopting?"
+          },
+          "answer": {
+            "ko": "맞습니다. 오늘 저녁 평가, 제가 합니다. 아침에 여기 서류를 봤는데 수제비가 세 번 나오더군요. 세 번 다 같은 글씨고, '사유' 칸은 아무도 안 썼습니다.",
+            "en": "Correct. I'm running tonight's review. I had your files out this morning, and Barnaby is in there three times. Same handwriting all three times. Nobody filled in 'reason.'"
+          },
+          "answer_excerpt": {
+            "ko": "오늘 저녁 평가, 제가 합니다",
+            "en": "I'm running tonight's review"
+          }
+        },
+        {
+          "id": "father",
+          "pairs": [
+            [
+              "say.follow",
+              "app.past_pets"
+            ],
+            [
+              "say.follow",
+              "reg.records"
+            ]
+          ],
+          "question": {
+            "ko": "전에 키운 동물이 없다고 쓰셨는데, 키우던 개가 있었어요?",
+            "en": "You wrote that you've had no pets, but there was a dog?"
+          },
+          "answer": {
+            "ko": "그건 아버지 개였습니다. 제 개가 아니라서 없음으로 썼습니다. 제가 열 살 때 아버지가 어디로 보냈습니다. 기록을 찾아봤는데 없더군요.",
+            "en": "That was my father's dog. Not mine, so I put none. My father sent the dog away when I was ten. I've looked for the record. There isn't one."
+          }
+        },
+        {
+          "id": "allowed",
+          "kind": "check",
+          "pairs": [
+            [
+              "ans.city",
+              "app.wanted_dog"
+            ]
+          ],
+          "question": {
+            "ko": "평가하시는 분이 여기서 데려가셔도 돼요?",
+            "en": "Is the person doing the review allowed to adopt from here?"
+          },
+          "answer": {
+            "ko": "규칙집에 금지 조항은 없습니다. 찾아봤습니다. 제 입양도 오늘 숫자에 한 마리로 들어갑니다. 남들과 똑같이요.",
+            "en": "The handbook doesn't prohibit it. I checked. My adoption counts as one dog in today's figures, same as any other."
+          }
+        }
+      ],
+      "calls": {
+        "work": {
+          "text": {
+            "ko": "동물복지과입니다. 현 주무관님은 오늘 평가 나가셨어요. 어디인지는 말씀 못 드려요. 메모 남기시겠어요? 날짜는 꼭 적어 달라고 하실 거예요.",
+            "en": "Animal Welfare. Mr. Deluca is out on a review today. I can't say which one. Do you want to leave a message? He'll want it dated."
+          }
+        }
+      },
+      "exit": {
+        "approve": {
+          "ko": "고맙습니다. 그거 사본 한 장 주십시오. 저녁 평가 때 뵙겠습니다.",
+          "en": "Thank you. I'll need a copy of that. I'll see you this evening for the review."
+        },
+        "reject": {
+          "ko": "알겠습니다. 도장이 조금 비뚤어졌습니다. 저녁에 뵙겠습니다.",
+          "en": "Very well. Your stamp is crooked, by the way. I'll see you this evening."
+        },
+        "approve_other": {
+          "ko": "이 애는 입소가 몇 번입니까? 알겠습니다. 그럼 이 애로 하지요.",
+          "en": "How many intakes does this one have? All right. This one, then."
+        },
+        "report": {
+          "ko": "저를요? 그 신고는 동물복지과로 들어옵니다. 제 책상으로 오겠군요.",
+          "en": "Me? That report goes to Animal Welfare. It'll land on my desk."
+        },
+        "refuse_weight_over": {
+          "ko": "저희 집엔 큽니다. 재 봤습니다.",
+          "en": "Too large for my apartment. I measured."
+        },
+        "refuse_weight_under": {
+          "ko": "작은 애는 금방 나갑니다. 잘 안 나가는 애로 주십시오.",
+          "en": "Small dogs go quickly. I'd like one that doesn't."
+        },
+        "refuse_age_under": {
+          "ko": "그 애는 젊습니다. 젊은 애는 데려갈 사람이 있습니다. 나이 든 애로요.",
+          "en": "That one's young. Somebody else will take a young dog. An older one, please."
+        },
+        "refuse_twice": {
+          "ko": "그럼 여기까지 하지요. 저녁 평가 때 뵙겠습니다.",
+          "en": "Then we're finished here. I'll see you at the review."
+        },
+        "foster": {
+          "ko": "삼 일 시험 보호요. 알겠습니다. 반납 날짜는 서면으로 주십시오.",
+          "en": "A trial placement. Fine. I'll need the return date in writing."
+        }
+      },
+      "annoyed": [
+        {
+          "ko": "제 서류를 평가하시는군요. 계속하십시오.",
+          "en": "You're evaluating my paperwork. Go ahead."
+        },
+        {
+          "ko": "그 장은 아까 보셨습니다.",
+          "en": "That's the same page as before."
+        }
+      ],
+      "news": {
+        "approve": {
+          "ko": "현병수 씨가 줄 친 종이를 놓고 갔다. '나흘째, 18시 10분. 수제비 한 그릇 다 먹음. 세무 서류철 위에서 취침. 서류철은 다른 데로 옮길 것.'",
+          "en": "Victor Deluca dropped off a ruled slip: 'Day 4, 18:10. Barnaby ate a full bowl. Asleep on the tax binders. Binders to be moved.'"
+        },
+        "approve_days": 5,
+        "reject": {
+          "ko": "현병수 씨가 우리 볼펜을 우편으로 돌려보냈다. 실수로 들고 갔다고 한다. 어쩌다 그랬는지 적은 경위서가 같이 들어 있었다.",
+          "en": "Victor Deluca mailed back our pen. He'd walked off with it by mistake. There was a form with it, filled in, explaining how."
+        },
+        "reject_days": 3,
+        "report": {
+          "ko": "시청에서 공문이 왔다. 평가 담당자를 왜 신고했는지 경위서를 두 부 내라고 한다.",
+          "en": "City Hall sent a memo. They want a written account, in two copies, of why you reported their evaluator."
+        },
+        "report_days": 3
+      },
+      "meet_greet": {
+        "mood": "warm",
+        "dog_action": {
+          "ko": "수제비가 엉금엉금 매트까지 기어오더니 문 쪽을 바라보고 엎드렸다.",
+          "en": "Barnaby took a while to cross the floor, then lay down facing the door."
+        },
+        "applicant_reflex": {
+          "ko": "병수 씨는 수제비 목줄의 번호를 신청서와 맞춰 봤다. 번호는 맞았다.",
+          "en": "Victor checked the number on Barnaby's collar against his form. It matched."
+        }
+      },
+      "probe": {
+        "expr": "warm",
+        "question": {
+          "ko": "왜 수제비예요? 열두 살이고 세 번이나 들어왔는데요.",
+          "en": "Barnaby is twelve, and he's been brought in three times. Why him?"
+        },
+        "answer": {
+          "ko": "필수 질문입니까? 그럼 혼자 살고, 계약서상 반려동물 가능하다고 적어 주십시오.",
+          "en": "Is that a required question? Then put down that I live alone and the lease allows pets."
+        }
+      },
+      "wall_calls": {
+        "landlord": {
+          "caller": {
+            "ko": "집주인 은계숙",
+            "en": "Landlord Joyce Ashworth"
+          },
+          "text": {
+            "ko": "703호 현병수 씨? 반려동물 조항 때문에 전화를 두 번이나 하더라고요. 똑같은 질문이었어요. 두 번 다 된다고 했고, 두 번 다 고맙다고 하고.",
+            "en": "Deluca, 203? He called me twice to ask about the pet clause. Same question. I said yes both times, and he thanked me both times."
+          },
+          "flag": ""
+        },
+        "work": {
+          "caller": {
+            "ko": "시청 동물복지과 접수",
+            "en": "City Hall, Animal Welfare Front Desk"
+          },
+          "text": {
+            "ko": "동물복지과입니다. 현 주무관님은 오늘 평가 나가셨어요. 어디인지는 말씀 못 드려요. 메모 남기시겠어요? 날짜는 꼭 적어 달라고 하실 거예요.",
+            "en": "Animal Welfare. Mr. Deluca is out on a review today. I can't say which one. Do you want to leave a message? He'll want it dated."
+          },
+          "flag": ""
+        },
+        "registry": {
+          "caller": {
+            "ko": "시청 동물등록 조회",
+            "en": "City Pet Registry"
+          },
+          "text": {
+            "ko": "현병수. 등록 이력 없음, 민원 0건. 잠깐만요, 저희 현 주무관님이요? 이거 점검 전화예요?",
+            "en": "Deluca, Victor. No licenses, clean file. Hold on, is this our Mr. Deluca? Is this a test?"
+          },
+          "flag": ""
+        }
+      }
+    },
+    {
+      "id": "gi_semin",
+      "name": {
+        "ko": "기세민",
+        "en": "Lydia Sorensen"
+      },
+      "color": "e6d8bb",
+      "look": {
+        "hair": "short",
+        "hair_color": "tan",
+        "clothes": "coat",
+        "clothes_color": "cream",
+        "item": "scarf",
+        "item_color": "oatmeal",
+        "brows": "smile",
+        "height": "medium"
+      },
+      "hand": {
+        "font": "gaegu",
+        "slant": 0.03
+      },
+      "dog": "baekseolgi",
+      "accepts": {
+        "weight_kg": [
+          2,
+          12
+        ],
+        "age_years": [
+          0,
+          3
+        ]
+      },
+      "home": {
+        "hours_away": 7,
+        "area_m2": 84,
+        "kids": false
+      },
+      "fields": {
+        "app.name": {
+          "text": {
+            "ko": "기세민",
+            "en": "Lydia Sorensen"
+          }
+        },
+        "app.age": {
+          "text": {
+            "ko": "35",
+            "en": "35"
+          },
+          "years": 35
+        },
+        "app.address": {
+          "text": {
+            "ko": "해당화로 21, 908호",
+            "en": "21 Railroad Avenue, Unit 208"
+          }
+        },
+        "app.phone": {
+          "text": {
+            "ko": "4089-1175",
+            "en": "462-1175"
+          }
+        },
+        "app.housing": {
+          "text": {
+            "ko": "아파트",
+            "en": "Apartment"
+          }
+        },
+        "app.household": {
+          "text": {
+            "ko": "없음",
+            "en": "None"
+          },
+          "people": 0
+        },
+        "app.pets_ok": {
+          "text": {
+            "ko": "예",
+            "en": "Yes"
+          }
+        },
+        "app.past_pets": {
+          "text": {
+            "ko": "개 두 마리(지금은 다른 집에 있다)",
+            "en": "Two dogs (they live with other families now)"
+          }
+        },
+        "app.wanted_dog": {
+          "text": {
+            "ko": "백설기",
+            "en": "Pearl"
+          }
+        },
+        "app.hours_away": {
+          "text": {
+            "ko": "하루 7시간",
+            "en": "7 hours a day"
+          }
+        },
+        "id.name": {
+          "text": {
+            "ko": "기세민",
+            "en": "Lydia Sorensen"
+          }
+        },
+        "id.birth": {
+          "text": {
+            "ko": "1990년 8월 8일",
+            "en": "Aug 8, 1990"
+          },
+          "date": [
+            1990,
+            8,
+            8
+          ]
+        },
+        "id.address": {
+          "text": {
+            "ko": "해당화로 21, 908호",
+            "en": "21 Railroad Avenue, Unit 208"
+          }
+        },
+        "id.issued": {
+          "text": {
+            "ko": "2022년 1월 5일",
+            "en": "Jan 5, 2022"
+          }
+        },
+        "front.tenant": {
+          "text": {
+            "ko": "기세민",
+            "en": "Lydia Sorensen"
+          }
+        },
+        "front.address": {
+          "text": {
+            "ko": "해당화로 21, 908호",
+            "en": "21 Railroad Avenue, Unit 208"
+          }
+        },
+        "front.housing": {
+          "text": {
+            "ko": "아파트 84㎡",
+            "en": "Apartment, 84 m²"
+          }
+        },
+        "front.term": {
+          "text": {
+            "ko": "작년 5월 1일부터 2년",
+            "en": "May 1, 2025 - Apr 30, 2027"
+          }
+        },
+        "front.clause7": {
+          "text": {
+            "ko": "임차인은 반려동물을 기를 수 있다.",
+            "en": "The tenant may keep pets."
+          }
+        },
+        "back.special": {
+          "text": {
+            "ko": "없음",
+            "en": "None"
+          }
+        },
+        "back.landlord": {
+          "text": {
+            "ko": "감영택",
+            "en": "Martin Keller"
+          }
+        },
+        "back.landlord_phone": {
+          "text": {
+            "ko": "3910-5547",
+            "en": "248-5547"
+          }
+        },
+        "reg.owner": {
+          "text": {
+            "ko": "기세민",
+            "en": "Lydia Sorensen"
+          }
+        },
+        "reg.birth": {
+          "text": {
+            "ko": "1990년 8월 8일",
+            "en": "Aug 8, 1990"
+          }
+        },
+        "reg.records": {
+          "records": [
+            {
+              "year": 2023,
+              "month": 6,
+              "dog": {
+                "ko": "초코",
+                "en": "Mocha"
+              },
+              "breed": {
+                "ko": "포메라니안 믹스",
+                "en": "Pomeranian mix"
+              },
+              "event": "registered"
+            },
+            {
+              "year": 2023,
+              "month": 10,
+              "dog": {
+                "ko": "초코",
+                "en": "Mocha"
+              },
+              "breed": {
+                "ko": "포메라니안 믹스",
+                "en": "Pomeranian mix"
+              },
+              "event": "transferred",
+              "to": {
+                "ko": "시립 보호소",
+                "en": "Oakridge County Shelter"
+              }
+            },
+            {
+              "year": 2024,
+              "month": 9,
+              "dog": {
+                "ko": "라떼",
+                "en": "Latte"
+              },
+              "breed": {
+                "ko": "푸들 믹스",
+                "en": "Poodle mix"
+              },
+              "event": "registered"
+            },
+            {
+              "year": 2025,
+              "month": 1,
+              "dog": {
+                "ko": "라떼",
+                "en": "Latte"
+              },
+              "breed": {
+                "ko": "푸들 믹스",
+                "en": "Poodle mix"
+              },
+              "event": "transferred",
+              "to": {
+                "ko": "시립 보호소",
+                "en": "Oakridge County Shelter"
+              }
+            }
+          ]
+        },
+        "reg.issued": {
+          "text": {
+            "ko": "2026년 3월 12일",
+            "en": "Mar 12, 2026"
+          }
+        },
+        "job.name": {
+          "text": {
+            "ko": "기세민",
+            "en": "Lydia Sorensen"
+          }
+        },
+        "job.workplace": {
+          "text": {
+            "ko": "새봄증권 리서치팀",
+            "en": "Newspring Securities, Research Team"
+          }
+        },
+        "job.hours": {
+          "text": {
+            "ko": "오전 9시~오후 4시",
+            "en": "9 a.m. to 4 p.m."
+          },
+          "start": 9,
+          "end": 16
+        },
+        "job.phone": {
+          "text": {
+            "ko": "3900-8181",
+            "en": "419-8181"
+          }
+        },
+        "job.issued": {
+          "text": {
+            "ko": "2026년 3월 12일",
+            "en": "Mar 12, 2026"
+          }
+        }
+      },
+      "lines": [
+        {
+          "id": "enter",
+          "text": {
+            "ko": "안녕하세요! 백설기요, 두 살짜리 하얀 애! 제가 사진을 진짜 못 찍는데요, 하얀 애는 막 찍어도 잘 나오더라고요.",
+            "en": "Hi! Pearl, the white one, she's two? I'm terrible with a camera, and a white dog is the only thing I can't ruin."
+          },
+          "dog_gone_text": {
+            "ko": "안녕하세요! 백설기요, 두 살짜리 하얀 애! 아, 벌써 갔어요? 다른 하얀 애는요? 좀 누래도 돼요.",
+            "en": "Hi! Pearl, the white one, she's two? Oh no, she's gone? Do you have another white one? Whitish. I can live with whitish."
+          }
+        },
+        {
+          "id": "follow",
+          "text": {
+            "ko": "전에 키운 애들은 다 좋은 데로 갔어요, 서류 어디 있을 텐데, 다른 거 뒤에 끼워 놨나, 제가 서류는 영 꽝이라.",
+            "en": "The ones I had before all went to good homes, it's in there somewhere, I think I put it behind the other thing, I'm hopeless with paperwork."
+          },
+          "excerpt": {
+            "ko": "다 좋은 데로 갔어요",
+            "en": "all went to good homes"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "others",
+          "pairs": [
+            [
+              "app.past_pets",
+              "reg.records.2"
+            ],
+            [
+              "app.past_pets",
+              "reg.records.4"
+            ],
+            [
+              "say.follow",
+              "reg.records.2"
+            ],
+            [
+              "say.follow",
+              "reg.records.4"
+            ]
+          ],
+          "question": {
+            "ko": "다른 집에 있다고 쓰셨는데, 두 마리 다 보호소로 양도하셨네요.",
+            "en": "You wrote that they're with other families, but the registry says you transferred both to a shelter."
+          },
+          "answer": {
+            "ko": "네, 그리고 보호소에서 새 집을 찾아 줬을 테니까 다른 집에 있는 거고, 그럼 좋은 데로 간 거 아니에요? 저보다 잘 아시면서.",
+            "en": "Right, and then the shelter found them families, so they're with families, so isn't that the same thing as a good home? You'd know better than me."
+          }
+        },
+        {
+          "id": "puppies",
+          "kind": "check",
+          "pairs": [
+            [
+              "reg.records.*",
+              "dog.age"
+            ]
+          ],
+          "question": {
+            "ko": "전에는 다 강아지였는데, 이번엔 두 살이네요.",
+            "en": "Before, they were all puppies. This time it's a two-year-old."
+          },
+          "answer": {
+            "ko": "다 큰 거 맞죠? 더 안 크는 거죠? 그거 서류에 좀 써 주실 수 있어요?",
+            "en": "She's done growing, isn't she? You can put that in writing?"
+          }
+        },
+        {
+          "id": "fourth",
+          "pairs": [
+            [
+              "call.landlord",
+              "reg.records.*"
+            ]
+          ],
+          "question": {
+            "ko": "집주인 말로는 이번이 네 번째래요. 기록엔 두 마리인데요.",
+            "en": "Your landlord says this is the fourth. The records show two."
+          },
+          "answer": {
+            "ko": "세고 계셨대요? 어머, 귀여우셔라. 하나는 등록할 새가 없었어요. 넉 달도 안 된 애였거든요.",
+            "en": "He's been counting? That's sweet. One of them I never got around to registering. It wasn't even four months old."
+          }
+        }
+      ],
+      "calls": {
+        "landlord": {
+          "text": {
+            "ko": "908호? 강아지 소리가 몇 달 나다가 안 나. 그러면 또 새 강아지 소리가 나. 이번에 오면 네 번째지. 남은 배변 패드는 꼭 나한테 갖다줘.",
+            "en": "Unit 208? You hear a puppy for a few months, then you don't, then there's another puppy. This one would be the fourth. She brings me the pads she has left over."
+          }
+        }
+      },
+      "exit": {
+        "approve": {
+          "ko": "좋아, 백설기! 여기 보고. 한 장만 더. 됐다, 이제 가자.",
+          "en": "Okay, Pearl! Look here. One more. Okay, now we can go."
+        },
+        "reject": {
+          "ko": "아. 진짜요? 양도 때문에요? 양도는 다들 하잖아요.",
+          "en": "Aw. Really? Is it the transfers? Everybody transfers."
+        },
+        "approve_other": {
+          "ko": "어머, 안녕! 사진이 좀 어둡게 나오면 앱으로 고치지 뭐.",
+          "en": "Ooh, hello! If the pictures come out dark I'll fix it in the app."
+        },
+        "report": {
+          "ko": "네? 왜요? 저 파양한 적 없어요. 양도였다니까요!",
+          "en": "Wait, for what? I never surrendered a dog. Those were transfers!"
+        },
+        "refuse_weight_over": {
+          "ko": "와, 크다. 이거 작은 걸로는 없어요?",
+          "en": "Oh, that's a big one. Do you have it in small?"
+        },
+        "refuse_age_over": {
+          "ko": "아이고, 나이가 있네. 좀 어린 애는요?",
+          "en": "Aw, that one's old. Anything younger?"
+        },
+        "refuse_twice": {
+          "ko": "괜찮아요! 옆 도시에도 보호소 있거든요.",
+          "en": "That's okay! There's a shelter the next town over."
+        }
+      },
+      "news": {
+        "approve": {
+          "ko": "백설기가 오늘 돌아왔다. 이동장 위에 양도 서류가 붙어 있었다. 사유: '생각했던 것과 다름.'",
+          "en": "Pearl came back today, in a carrier with the papers taped on top. Reason for surrender: 'Not what I expected.'"
+        },
+        "approve_returns": true,
+        "approve_days": 4,
+        "reject": {
+          "ko": "해당화로 주민이 전화했다. 기세민 씨가 옆 도시 보호소에서 온 넉 달짜리 하얀 강아지를 산책시키고 있다고 한다.",
+          "en": "Somebody on Railroad Avenue called. Lydia Sorensen is out walking a four-month-old white puppy from Oakridge County Shelter."
+        },
+        "reject_days": 3,
+        "report": {
+          "ko": "기세민 씨는 바로 풀려났다. 옆 도시 보호소 직원이 기세민 씨 서류를 물어보려고 전화했다. 방금 하얀 강아지를 데려갔다고 한다.",
+          "en": "Lydia Sorensen was let go right away. A clerk at Oakridge County Shelter called to ask about her file. She'd just signed for a white puppy."
+        },
+        "report_days": 3
+      },
+      "meet_greet": {
+        "mood": "uneasy",
+        "dog_action": {
+          "ko": "백설기가 창가 볕 드는 자리에서 몸을 털었다. 하얀 털이 사방으로 날렸다.",
+          "en": "Pearl shook herself in the light from the window. White fur went everywhere."
+        },
+        "applicant_reflex": {
+          "ko": "세민 씨는 좋은 코트를 입은 채 벌써 바닥에 엎드려 사진을 찍고 있었다. '여기 봐, 여기! 아이고, 예쁘다.'",
+          "en": "Lydia was already on the floor in her good coat, taking pictures. 'Look at me. Look at me! Oh, you're perfect.'"
+        },
+        "bonded_hint": {
+          "ko": "백설기는 누가 웃기만 하면 꼬리를 친다. 세민 씨는 잘 웃는다.",
+          "en": "Pearl wags whenever somebody laughs. Lydia laughs a lot."
+        }
+      },
+      "probe": {
+        "expr": "smile",
+        "question": {
+          "ko": "일곱 시간 일하시는 동안 백설기는 뭘 하죠?",
+          "en": "You'll be at work seven hours a day. What does Pearl do while you're gone?"
+        },
+        "answer": {
+          "ko": "자겠죠? 이제 물어뜯고 새벽에 우는 건 끝난 거죠? 그거 또 하라면 못 해요. 저 다크서클이 여기까지 내려왔었어요.",
+          "en": "Sleep, I hope! She's past the chewing, right? And the crying at dawn? I can't do that again. I had bags down to here."
+        },
+        "question_dog_gone": {
+          "ko": "백설기는 벌써 다른 집에 갔어요. 다른 작은 개를 데려가시면, 일하시는 동안 그 애는 뭘 하죠?",
+          "en": "Pearl's already gone home with a family. If you took another small dog, what would it do while you're at work?"
+        },
+        "answer_dog_gone": {
+          "ko": "낮잠 자겠죠? 울타리도 새로 사고 패드도 잔뜩 샀어요. 장난감도요. 장난감은 너무 많이 샀어요.",
+          "en": "Nap, I hope! I bought a new pen and a whole stack of pads. And toys. Too many toys."
+        }
+      },
+      "wall_calls": {
+        "landlord": {
+          "caller": {
+            "ko": "집주인 감영택",
+            "en": "Landlord Martin Keller"
+          },
+          "text": {
+            "ko": "908호? 강아지 소리가 몇 달 나다가 안 나. 그러면 또 새 강아지 소리가 나. 이번에 오면 네 번째지. 남은 배변 패드는 꼭 나한테 갖다줘.",
+            "en": "Unit 208? You hear a puppy for a few months, then you don't, then there's another puppy. This one would be the fourth. She brings me the pads she has left over."
+          },
+          "flag": "warn"
+        },
+        "work": {
+          "caller": {
+            "ko": "새봄증권 리서치팀 동료",
+            "en": "Newspring Securities, Research Team"
+          },
+          "text": {
+            "ko": "세민 씨? 재밌는 분이에요. 네 시 되면 칼같이 가요. 봄마다 새 강아지 사진을 돌리는데, 이름은 이제 외우다 말았어요.",
+            "en": "Lydia? Oh, she's fun. Leaves at four on the dot. Every spring there's a new puppy picture going around. I've given up on the names."
+          },
+          "flag": "warn"
+        },
+        "registry": {
+          "caller": {
+            "ko": "시청 동물등록 조회",
+            "en": "City Pet Registry"
+          },
+          "text": {
+            "ko": "기세민. 초코, 라떼 두 마리. 둘 다 시립 보호소로 양도. 작년 1월 이후로는 등록된 게 없습니다.",
+            "en": "Sorensen, Lydia. Two dogs, Mocha and Latte, both transferred to Oakridge County Shelter. Nothing registered since January 2025."
+          },
+          "flag": "warn"
+        }
+      }
+    }
+  ]
+}

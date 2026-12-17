@@ -1,0 +1,1951 @@
+{
+  "id": "day07",
+  "date": {
+    "ko": "3월 10일, 7일 차",
+    "en": "March 10, Day 7"
+  },
+  "today": [
+    2026,
+    3,
+    10
+  ],
+  "goal": 2,
+  "questions_per_applicant": 3,
+  "director_note": {
+    "ko": "재직 증명서 생겼어요. 일하는 사람만 가져와요. 근무 시간 세어 보고, 오래 일하는 사람한테 뛰는 애 보내지 마요. 시청 규칙이에요. 두 마리.",
+    "en": "We've got employment letters now, and only working people bring them. Count the hours. Don't send a high-energy dog home with someone who works long days. City rule. Two dogs."
+  },
+  "director_result": {
+    "met": {
+      "ko": "됐어요. 규칙이 늘어도 두 마리는 두 마리예요.",
+      "en": "New rule or not, you still cleared two."
+    },
+    "unmet": {
+      "ko": "규칙 하나 늘었다고 숫자가 줄면, 시청은 규칙 탓 안 해요.",
+      "en": "If the number drops over one new rule, City Hall won't blame the rule."
+    }
+  },
+  "town_news": {
+    "ko": "갈대밭로 쪽에서 밤마다 개 짖는 소리가 난다는 민원이 여러 번 들어왔다고 한다.",
+    "en": "Neighbors on Reedfield Road have phoned in several complaints about dogs barking every night."
+  },
+  "rules": [
+    {
+      "id": "rule8",
+      "number": 8,
+      "text": {
+        "ko": "활동량이 많은 개는 하루 8시간 넘게 일하는 사람에게 보내지 않는다.",
+        "en": "Never send a high-energy dog to someone who works more than 8 hours a day."
+      },
+      "short": {
+        "ko": "오래 일하는 사람과 활동량 많은 개",
+        "en": "Long work hours and high-energy dogs"
+      },
+      "check": {
+        "type": "work_hours",
+        "field": "job.hours",
+        "over": 8,
+        "activity_field": "dog.activity",
+        "activity": "high"
+      },
+      "warning": {
+        "ko": "경고. 규칙 8: 오래 일하는 사람에게 활동량 많은 개를 보냈어요.",
+        "en": "Warning. Rule 8: you sent a high-energy dog to someone who works long hours."
+      }
+    }
+  ],
+  "documents": [
+    {
+      "id": "employment",
+      "title_key": "DOC_EMPLOYMENT",
+      "short_key": "DOC_SHORT_EMPLOYMENT",
+      "optional": true,
+      "pages": [
+        {
+          "fields": [
+            "job.name",
+            "job.workplace",
+            "job.hours",
+            "job.phone",
+            "job.issued"
+          ]
+        }
+      ]
+    }
+  ],
+  "applicants": [
+    {
+      "id": "sim_jaedeok",
+      "name": {
+        "ko": "심재덕",
+        "en": "Walter Simms"
+      },
+      "color": "9a8c80",
+      "look": {
+        "hair": "short",
+        "hair_color": "gray",
+        "clothes": "suit",
+        "clothes_color": "warm_gray",
+        "item": "tie",
+        "item_color": "dusty_blue",
+        "brows": "calm",
+        "height": "medium"
+      },
+      "hand": {
+        "font": "nanum_brush",
+        "slant": 0.0
+      },
+      "dog": "gimbap",
+      "crime": "forgery",
+      "accepts": {
+        "weight_kg": [
+          3,
+          15
+        ],
+        "age_years": [
+          0,
+          8
+        ]
+      },
+      "home": {
+        "hours_away": 9,
+        "area_m2": 74,
+        "kids": false
+      },
+      "fields": {
+        "app.name": {
+          "text": {
+            "ko": "심재덕",
+            "en": "Walter Simms"
+          }
+        },
+        "app.age": {
+          "text": {
+            "ko": "63",
+            "en": "63"
+          },
+          "years": 63
+        },
+        "app.address": {
+          "text": {
+            "ko": "회화나무길 12, 101동 302호",
+            "en": "12 Union Street, Unit 302"
+          }
+        },
+        "app.phone": {
+          "text": {
+            "ko": "5524-0187",
+            "en": "248-0187"
+          }
+        },
+        "app.housing": {
+          "text": {
+            "ko": "아파트",
+            "en": "Apartment"
+          }
+        },
+        "app.household": {
+          "text": {
+            "ko": "아내",
+            "en": "Wife"
+          },
+          "people": 1
+        },
+        "app.pets_ok": {
+          "text": {
+            "ko": "예",
+            "en": "Yes"
+          }
+        },
+        "app.past_pets": {
+          "text": {
+            "ko": "없음",
+            "en": "None"
+          }
+        },
+        "app.wanted_dog": {
+          "text": {
+            "ko": "김밥",
+            "en": "Ziggy"
+          }
+        },
+        "app.hours_away": {
+          "text": {
+            "ko": "거의 없음(같이 다닌다)",
+            "en": "Almost none (we go together)"
+          }
+        },
+        "id.name": {
+          "text": {
+            "ko": "심재덕",
+            "en": "Walter Simms"
+          }
+        },
+        "id.birth": {
+          "text": {
+            "ko": "1962년 8월 30일",
+            "en": "Aug 30, 1962"
+          },
+          "date": [
+            1962,
+            8,
+            30
+          ]
+        },
+        "id.address": {
+          "text": {
+            "ko": "회화나무길 12, 101동 302호",
+            "en": "12 Union Street, Unit 302"
+          }
+        },
+        "id.issued": {
+          "text": {
+            "ko": "2016년 2월 22일",
+            "en": "Feb 22, 2016"
+          }
+        },
+        "front.tenant": {
+          "text": {
+            "ko": "심재덕",
+            "en": "Walter Simms"
+          }
+        },
+        "front.address": {
+          "text": {
+            "ko": "회화나무길 12, 101동 302호",
+            "en": "12 Union Street, Unit 302"
+          }
+        },
+        "front.housing": {
+          "text": {
+            "ko": "아파트 74㎡",
+            "en": "Apartment, 74 m²"
+          }
+        },
+        "front.term": {
+          "text": {
+            "ko": "재작년 2월 1일부터 4년",
+            "en": "Feb 1, 2024 - Jan 31, 2028"
+          }
+        },
+        "front.clause7": {
+          "text": {
+            "ko": "임차인은 반려동물을 기를 수 있다.",
+            "en": "The tenant may keep pets."
+          }
+        },
+        "back.special": {
+          "text": {
+            "ko": "없음",
+            "en": "None"
+          }
+        },
+        "back.landlord": {
+          "text": {
+            "ko": "소미자",
+            "en": "Dolores Sommers"
+          }
+        },
+        "back.landlord_phone": {
+          "text": {
+            "ko": "2651-7704",
+            "en": "742-7704"
+          }
+        },
+        "consent.applicant": {
+          "text": {
+            "ko": "심재덕",
+            "en": "Walter Simms"
+          }
+        },
+        "consent.address": {
+          "text": {
+            "ko": "회화나무길 12, 101동 302호",
+            "en": "12 Union Street, Unit 302"
+          }
+        },
+        "consent.people": {
+          "people": [
+            {
+              "name": {
+                "ko": "노영애",
+                "en": "Eileen Simms"
+              },
+              "relation": {
+                "ko": "아내",
+                "en": "Wife"
+              },
+              "signature": {
+                "ko": "노영애",
+                "en": "Eileen Simms"
+              },
+              "hand": {
+                "font": "nanum_pen",
+                "slant": 0.05
+              }
+            }
+          ]
+        },
+        "consent.date": {
+          "text": {
+            "ko": "3월 9일",
+            "en": "Mar 9"
+          }
+        },
+        "reg.owner": {
+          "text": {
+            "ko": "심재덕",
+            "en": "Walter Simms"
+          }
+        },
+        "reg.birth": {
+          "text": {
+            "ko": "1962년 8월 30일",
+            "en": "Aug 30, 1962"
+          }
+        },
+        "reg.records": {
+          "records": []
+        },
+        "reg.issued": {
+          "text": {
+            "ko": "2026년 3월 9일",
+            "en": "Mar 9, 2026"
+          }
+        },
+        "job.name": {
+          "text": {
+            "ko": "심재덕",
+            "en": "Walter Simms"
+          }
+        },
+        "job.workplace": {
+          "text": {
+            "ko": "대성정밀 총무부",
+            "en": "Dalton Precision, Admin Dept"
+          }
+        },
+        "job.hours": {
+          "text": {
+            "ko": "오전 9시~오후 6시",
+            "en": "9 a.m. to 6 p.m."
+          },
+          "start": 9,
+          "end": 18
+        },
+        "job.phone": {
+          "text": {
+            "ko": "2045-8800",
+            "en": "863-8800"
+          }
+        },
+        "job.issued": {
+          "text": {
+            "ko": "2016년 1월 14일",
+            "en": "Jan 14, 2016"
+          }
+        }
+      },
+      "lines": [
+        {
+          "id": "enter",
+          "text": {
+            "ko": "안녕하십니까. 김밥이 데려가려고 왔습니다. 하루 종일 뛰어도 안 지치는 잭 러셀이라면서요. 그럼 저하고 똑같습니다.",
+            "en": "Good morning. I'm here for Ziggy, the Jack Russell, the one they tell me runs all day and never tires, which makes two of us."
+          },
+          "dog_gone_text": {
+            "ko": "김밥이가 벌써 갔습니까? 하루 종일 뛴다고 해서 왔는데요. 그럼 걷는 녀석이면 됩니다.",
+            "en": "Ziggy's gone already? I came because he runs all day. Well. Anything that walks will do."
+          }
+        },
+        {
+          "id": "follow",
+          "text": {
+            "ko": "매일 아침 아홉 시에 나가서 여섯 시에 들어옵니다. 녀석도 데리고 다니려고요.",
+            "en": "Every morning I leave at nine and come back at six. He'd come along with me."
+          },
+          "excerpt": {
+            "ko": "아홉 시에 나가서 여섯 시에 들어옵니다",
+            "en": "leave at nine and come back at six"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "hours",
+          "pairs": [
+            [
+              "app.hours_away",
+              "job.hours"
+            ],
+            [
+              "say.follow",
+              "app.hours_away"
+            ]
+          ],
+          "question": {
+            "ko": "재직 증명서엔 아홉 시부터 여섯 시까지인데, 신청서엔 집을 거의 안 비우신다고 쓰셨네요.",
+            "en": "Your employment letter says nine to six. Your form says you're almost never away."
+          },
+          "answer": {
+            "ko": "회사에 데리고 다니려고요. 사장이 개를 좋아해요.",
+            "en": "He'd come to the office. The boss loves dogs."
+          },
+          "answer_excerpt": {
+            "ko": "사장이 개를 좋아해요",
+            "en": "The boss loves dogs"
+          }
+        },
+        {
+          "id": "issued",
+          "kind": "check",
+          "pairs": [
+            [
+              "job.issued",
+              "say.follow"
+            ],
+            [
+              "job.issued",
+              "ans.hours"
+            ]
+          ],
+          "question": {
+            "ko": "재직 증명서는 십 년 전에 뗀 거네요.",
+            "en": "This employment letter was issued ten years ago."
+          },
+          "answer": {
+            "ko": "그래요? 잘 접히는데. (잠시 말이 없다) 그해 겨울에 문을 닫았습니다. 연못가 벤치가 십일월까지는 안 젖어요. 집사람이 목요일엔 달걀을 싸 주고요.",
+            "en": "Is it? It folds nicely. (a pause) They closed that winter. There's a bench by the duck pond, it's dry until about November. Eileen packs egg on Thursdays."
+          },
+          "answer_excerpt": {
+            "ko": "그해 겨울에 문을 닫았습니다",
+            "en": "They closed that winter"
+          }
+        },
+        {
+          "id": "boss",
+          "pairs": [
+            [
+              "ans.hours",
+              "ans.issued"
+            ]
+          ],
+          "question": {
+            "ko": "아까는 사장님이 개를 좋아한다고 하셨잖아요.",
+            "en": "Earlier you said your boss likes dogs."
+          },
+          "answer": {
+            "ko": "사장이 개를 좋아한 건 참말입니다. 잭 러셀이랑 하루 종일 벤치에 앉아 있을 순 없잖아요.",
+            "en": "The boss did like dogs, that part is true. And you can't sit on a bench all day with a Jack Russell."
+          }
+        },
+        {
+          "id": "number",
+          "pairs": [
+            [
+              "call.work",
+              "say.follow"
+            ],
+            [
+              "call.work",
+              "job.workplace"
+            ],
+            [
+              "call.work",
+              "ans.hours"
+            ]
+          ],
+          "question": {
+            "ko": "증명서에 있는 회사 번호로 걸어 봤는데, 없는 번호래요.",
+            "en": "I called the company number on the letter. It's not a working number."
+          },
+          "answer": {
+            "ko": "…걸어 보셨어요. 집사람도 한 번을 안 걸어 본 번호인데.",
+            "en": "You dialed it. My wife never has, not once."
+          }
+        }
+      ],
+      "calls": {
+        "work": {
+          "text": {
+            "ko": "지금 거신 번호는 없는 번호입니다.",
+            "en": "The number you have dialed is not in service. Please check the number and try again."
+          }
+        }
+      },
+      "exit": {
+        "approve": {
+          "ko": "김밥아, 가자. 출근 늦겠다.",
+          "en": "Come on, Ziggy. We'll be late for work."
+        },
+        "reject": {
+          "ko": "그렇습니까. 그럼 가 보겠습니다. 여섯 시까지는 시간이 많으니까요.",
+          "en": "I see. Well, I'm not expected home until six."
+        },
+        "approve_other": {
+          "ko": "이 녀석도 걷는 건 좋아하죠? 천천히 걸읍시다. 저도 말만큼 빠르진 않아요.",
+          "en": "This one likes a walk too, I hope. We'll go slow. I'm not as quick as I let on."
+        },
+        "report": {
+          "ko": "경찰이요. 집으로도 전화가 갑니까?",
+          "en": "The police. Will they telephone the house?"
+        },
+        "refuse_weight_over": {
+          "ko": "그 녀석은 너무 큽니다. 이제 힘이 예전 같지 않아서요.",
+          "en": "Too big for me, I'm afraid. I don't have the arms for it anymore."
+        },
+        "refuse_weight_under": {
+          "ko": "그 녀석은 너무 작습니다. 저를 못 따라오겠어요.",
+          "en": "Too small. Couldn't keep up with me."
+        },
+        "refuse_age_over": {
+          "ko": "그 녀석은 나이가 많네요. 앞으로 몇 년은 같이 걸어야 하는데요.",
+          "en": "That's an old dog. I was hoping for a good few years of walking."
+        },
+        "refuse_twice": {
+          "ko": "…됐습니다. 오늘은 혼자 걷죠.",
+          "en": "Never mind, then. I'll go on my own today."
+        },
+        "foster": {
+          "ko": "사흘이요. 좋습니다. 아홉 시에 공원까지 같이 걸어가 보겠습니다.",
+          "en": "Three days. Very good. I'll walk him down to the park at nine and see how we get along."
+        }
+      },
+      "common_answers": {
+        "active": {
+          "ko": "출근길에 같이 걷고, 퇴근길에 같이 걸으면 됩니다. 회사까지요. 회사 근처까지요.",
+          "en": "We'd walk to work and we'd walk home. All the way to the office. Well, near the office."
+        }
+      },
+      "news": {
+        "approve": {
+          "ko": "공원 관리인이 보호소에 들렀다. 아침마다 같은 벤치에 앉던 할아버지가 요즘은 거의 안 앉는다고 했다. 작은 개가 자꾸 끌고 간단다.",
+          "en": "Note from the park groundskeeper: the old man who used to sit on the third bench every morning barely touches it now. A small dog keeps pulling him toward the pond."
+        },
+        "approve_days": 5,
+        "reject": {
+          "ko": "심재덕 씨의 아내 노영애 씨가 전화를 했다. 남편이 요즘 일찍 들어온다고, 혹시 보호소에서 무슨 말을 했느냐고 물었다.",
+          "en": "Walter's wife, Eileen Simms, called. He has been coming home early, and she wanted to know if somebody at the shelter had said something to him."
+        },
+        "reject_days": 3,
+        "report": {
+          "ko": "심재덕 씨는 훈방되었다. 경찰이 집으로 전화를 했고, 노영애 씨는 그때 처음 알았다. 다음 날 아침 심재덕 씨는 아홉 시에 나가지 않았다.",
+          "en": "Walter Simms was let off with a warning. The police called the house, and that was how Eileen Simms found out. The next morning he did not leave at nine."
+        },
+        "report_days": 4
+      },
+      "meet_greet": {
+        "mood": "mixed",
+        "dog_action": {
+          "ko": "김밥이는 대기실을 전속력으로 두 바퀴 돌더니 재덕 씨한테 와서 구두끈을 물었다.",
+          "en": "Ziggy ran two flat-out laps of the waiting room, then came back and got hold of Walter's shoelace."
+        },
+        "applicant_reflex": {
+          "ko": "재덕 씨는 구두를 내려다보고는 그냥 물고 있게 두었다.",
+          "en": "Walter looked down at his shoe and let him have the lace."
+        }
+      },
+      "probe": {
+        "expr": "tense",
+        "question": {
+          "ko": "심 선생님, 평일엔 하루를 어떻게 보내세요?",
+          "en": "Mr. Simms, what does a normal weekday look like for you?"
+        },
+        "answer": {
+          "ko": "아홉 시에 나가서 여섯 시에 들어옵니다. 도시락은 집사람이 싸 주고요.",
+          "en": "Catch the eight-thirty bus to Market Street, pick up a paper, eat the sandwich Eileen packs me, and head back at six."
+        }
+      },
+      "wall_calls": {
+        "landlord": {
+          "caller": {
+            "ko": "회화나무길 12 집주인",
+            "en": "Landlord Dolores Sommers"
+          },
+          "text": {
+            "ko": "보일러 때문에 전화한 거예요? 아. 302호 심 씨요. 아홉 시에 나가서 여섯 시에 들어와요. 계단 소리가 나거든요. 개는 계약서에 된다고 돼 있어요. 그럼 보일러는 누가 봐요?",
+            "en": "Is this about the boiler? Oh. Walter Simms, 302. Out at nine, in at six, I hear him on the stairs. Pets are fine, it's in the lease. So who's coming about the boiler?"
+          },
+          "flag": ""
+        },
+        "work": {
+          "caller": {
+            "ko": "대성정밀 총무부",
+            "en": "Dalton Precision, Admin Dept"
+          },
+          "text": {
+            "ko": "지금 거신 번호는 없는 번호입니다.",
+            "en": "The number you have dialed is not in service. Please check the number and try again."
+          },
+          "flag": "crime"
+        },
+        "registry": {
+          "caller": {
+            "ko": "시청 동물등록 조회",
+            "en": "City Pet Registry"
+          },
+          "text": {
+            "ko": "심재덕. 등록 이력 없음, 민원 0건. 옛날 종이 대장도 봤는데 거기도 없어요.",
+            "en": "Simms, Walter. Nothing registered, clean file. I checked the old paper ledgers too. Not in there either."
+          },
+          "flag": ""
+        }
+      }
+    },
+    {
+      "id": "baek_mujin",
+      "name": {
+        "ko": "백무진",
+        "en": "Owen Gallagher"
+      },
+      "color": "8c9b77",
+      "look": {
+        "hair": "covered",
+        "hair_color": "dark_brown",
+        "clothes": "work_jacket",
+        "clothes_color": "sage",
+        "item": "cap",
+        "item_color": "sage",
+        "brows": "smile",
+        "height": "tall"
+      },
+      "hand": {
+        "font": "nanum_brush",
+        "slant": 0.05
+      },
+      "dog": "dubu",
+      "accepts": {
+        "weight_kg": [
+          10,
+          30
+        ],
+        "age_years": [
+          0,
+          8
+        ]
+      },
+      "home": {
+        "hours_away": 0,
+        "area_m2": 40,
+        "kids": false,
+        "with_dog": true
+      },
+      "fields": {
+        "app.name": {
+          "text": {
+            "ko": "백무진",
+            "en": "Owen Gallagher"
+          }
+        },
+        "app.age": {
+          "text": {
+            "ko": "45",
+            "en": "45"
+          },
+          "years": 45
+        },
+        "app.address": {
+          "text": {
+            "ko": "수목원길 1, 관리동 2층",
+            "en": "1 Arboretum Road, Staff Quarters, 2nd floor"
+          }
+        },
+        "app.phone": {
+          "text": {
+            "ko": "7731-4058",
+            "en": "627-4058"
+          }
+        },
+        "app.housing": {
+          "text": {
+            "ko": "관사",
+            "en": "Staff housing"
+          }
+        },
+        "app.household": {
+          "text": {
+            "ko": "없음",
+            "en": "None"
+          },
+          "people": 0
+        },
+        "app.pets_ok": {
+          "text": {
+            "ko": "예",
+            "en": "Yes"
+          }
+        },
+        "app.past_pets": {
+          "text": {
+            "ko": "진돗개 한 마리(바람, 작년에 떠났다)",
+            "en": "One Shepherd mix (Gale, passed last year)"
+          }
+        },
+        "app.wanted_dog": {
+          "text": {
+            "ko": "두부",
+            "en": "Cooper"
+          }
+        },
+        "app.hours_away": {
+          "text": {
+            "ko": "하루 11시간(개도 같이 출근)",
+            "en": "11 hours a day (dog comes to work too)"
+          }
+        },
+        "id.name": {
+          "text": {
+            "ko": "백무진",
+            "en": "Owen Gallagher"
+          }
+        },
+        "id.birth": {
+          "text": {
+            "ko": "1980년 12월 7일",
+            "en": "Dec 7, 1980"
+          },
+          "date": [
+            1980,
+            12,
+            7
+          ]
+        },
+        "id.address": {
+          "text": {
+            "ko": "수목원길 1, 관리동 2층",
+            "en": "1 Arboretum Road, Staff Quarters, 2nd floor"
+          }
+        },
+        "id.issued": {
+          "text": {
+            "ko": "2018년 4월 30일",
+            "en": "Apr 30, 2018"
+          }
+        },
+        "front.tenant": {
+          "text": {
+            "ko": "백무진",
+            "en": "Owen Gallagher"
+          }
+        },
+        "front.address": {
+          "text": {
+            "ko": "수목원길 1, 관리동 2층",
+            "en": "1 Arboretum Road, Staff Quarters, 2nd floor"
+          }
+        },
+        "front.housing": {
+          "text": {
+            "ko": "관사 40㎡",
+            "en": "Staff housing, 40 m²"
+          }
+        },
+        "front.term": {
+          "text": {
+            "ko": "작년 3월 1일부터 3년",
+            "en": "Mar 1, 2025 - Feb 28, 2028"
+          }
+        },
+        "front.clause7": {
+          "text": {
+            "ko": "임차인은 반려동물을 기를 수 있다.",
+            "en": "The tenant may keep pets."
+          }
+        },
+        "back.special": {
+          "text": {
+            "ko": "관사는 수목원 근무가 끝나면 비운다.",
+            "en": "Staff housing must be vacated when arboretum employment ends."
+          }
+        },
+        "back.landlord": {
+          "text": {
+            "ko": "시립수목원장 금동욱",
+            "en": "City Arboretum Director Carl Benson"
+          }
+        },
+        "back.landlord_phone": {
+          "text": {
+            "ko": "8013-4420",
+            "en": "627-4420"
+          }
+        },
+        "reg.owner": {
+          "text": {
+            "ko": "백무진",
+            "en": "Owen Gallagher"
+          }
+        },
+        "reg.birth": {
+          "text": {
+            "ko": "1980년 12월 7일",
+            "en": "Dec 7, 1980"
+          }
+        },
+        "reg.records": {
+          "records": [
+            {
+              "year": 2019,
+              "month": 4,
+              "dog": {
+                "ko": "바람",
+                "en": "Gale"
+              },
+              "breed": {
+                "ko": "진돗개 믹스",
+                "en": "Shepherd mix"
+              },
+              "event": "registered"
+            },
+            {
+              "year": 2025,
+              "month": 1,
+              "dog": {
+                "ko": "바람",
+                "en": "Gale"
+              },
+              "breed": {
+                "ko": "진돗개 믹스",
+                "en": "Shepherd mix"
+              },
+              "event": "died"
+            }
+          ]
+        },
+        "reg.issued": {
+          "text": {
+            "ko": "2026년 3월 9일",
+            "en": "Mar 9, 2026"
+          }
+        },
+        "job.name": {
+          "text": {
+            "ko": "백무진",
+            "en": "Owen Gallagher"
+          }
+        },
+        "job.workplace": {
+          "text": {
+            "ko": "시립 수목원 숲길 관리원",
+            "en": "Trail Keeper, City Arboretum"
+          }
+        },
+        "job.hours": {
+          "text": {
+            "ko": "오전 7시~오후 6시",
+            "en": "7 a.m. to 6 p.m."
+          },
+          "start": 7,
+          "end": 18
+        },
+        "job.phone": {
+          "text": {
+            "ko": "8013-4400",
+            "en": "742-4400"
+          }
+        },
+        "job.issued": {
+          "text": {
+            "ko": "2026년 3월 9일",
+            "en": "Mar 9, 2026"
+          }
+        }
+      },
+      "lines": [
+        {
+          "id": "enter",
+          "text": {
+            "ko": "두부 보러 왔어요. 큰 애요. 수목원 숲길 일이라 종일 걸어야 돼요. 요즘은 거의 배수로 보는 일이고요.",
+            "en": "I'm here about Cooper, the big one. It's trail work, up at the arboretum, so he'd be walking all day. Drains, mostly, this time of year."
+          },
+          "dog_gone_text": {
+            "ko": "두부 갔어요? 알겠어요. 그럼 다른 큰 애로요. 길이 길어요. 배수로는 다 저쪽 끝에 있고.",
+            "en": "Cooper's gone? All right. Another big one, then. It's a long trail, and the culverts are all at the far end."
+          }
+        },
+        {
+          "id": "follow",
+          "text": {
+            "ko": "바람이가 열세 해를 그 길을 걸었어요. 시간은 배수로가 다 잡아먹어요. 비 오고 나면 하나하나 파 줘야 돼요. 작년부턴 혼자 하고요.",
+            "en": "Gale walked that trail with me for thirteen years. It's the drainage that takes the time. Every culvert has to be dug out after rain. I've been doing it alone since last year."
+          },
+          "excerpt": {
+            "ko": "바람이가 열세 해를 그 길을 걸었어요",
+            "en": "Gale walked that trail with me for thirteen years"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "together",
+          "kind": "check",
+          "pairs": [
+            [
+              "job.hours",
+              "app.hours_away"
+            ],
+            [
+              "job.hours",
+              "dog.activity"
+            ],
+            [
+              "app.hours_away",
+              "dog.activity"
+            ]
+          ],
+          "question": {
+            "ko": "열한 시간 일하시는데, 두부는요?",
+            "en": "You work eleven hours. What about Cooper?"
+          },
+          "answer": {
+            "ko": "저랑 같이 있죠. 순찰 돌고, 배수로 보고, 또 순찰 돌고. 바람이도 똑같이 했어요.",
+            "en": "He'd be with me. Patrol, then drains, then patrol again. Gale did the same shift."
+          },
+          "answer_dog_gone": {
+            "ko": "저랑 같이 있죠. 순찰 돌고, 배수로 보고, 또 순찰 돌고. 바람이도 똑같이 했어요.",
+            "en": "With me. Patrol, then drains, then patrol again. Gale did the same shift."
+          },
+          "question_dog_gone": {
+            "ko": "열한 시간 근무하시는데, 그 동안 개는 어떻게 되나요?",
+            "en": "You work eleven hours. What happens to the dog while you're working?"
+          }
+        },
+        {
+          "id": "thirteen",
+          "kind": "check",
+          "pairs": [
+            [
+              "say.follow",
+              "reg.records.1"
+            ]
+          ],
+          "question": {
+            "ko": "기록엔 바람이를 2019년에 등록했는데요. 그걸로는 열세 해가 안 나와요.",
+            "en": "Gale was registered in 2019. I can't get thirteen years out of that."
+          },
+          "answer": {
+            "ko": "그건 시청에서 등록하라고 한 해고요. 그럼 2019년이라고 쓰세요. 마음대로 쓰세요.",
+            "en": "That's the year City Hall made me do the tag. Then write 2019. Write whatever you want."
+          }
+        }
+      ],
+      "calls": {
+        "landlord": {
+          "no_answer": true
+        },
+        "work": {
+          "text": {
+            "ko": "백 관리원이요? 한 시간 나갔다 온다던데요. 배수로 얘기 벌써 하던가요? 할 거예요. 네, 개는 순찰 같이 돌아도 돼요. 바람이도 몇 년을 돌았어요.",
+            "en": "Gallagher? He signed out for an hour. Has he got onto the drains yet? He will. Yes, the dog can go on patrol with him. Gale did it for years."
+          }
+        }
+      },
+      "exit": {
+        "approve": {
+          "ko": "가자, 두부야. 십이 킬로미터다. 배수로부터 보고.",
+          "en": "Right, Cooper. Twelve kilometers. We start with the drains."
+        },
+        "reject": {
+          "ko": "네, 열한 시간이요. 나무 쓰러지면 열두 시간. (허리에서 낡은 목줄을 풀어 들여다보더니 도로 찬다.)",
+          "en": "Eleven, yeah. Twelve if a tree's down. (He unclips the old leash from his belt, looks at it, and clips it back on.)"
+        },
+        "approve_other": {
+          "ko": "얘도 걷죠? 됐어요. 짧은 쪽부터 돌게요.",
+          "en": "Does this one walk? All right. We'll start with the short side."
+        },
+        "report": {
+          "ko": "제가요? 뭘로요. …그럼 수목원에 전화나 좀 해 주세요. 배수로 파다 말고 왔어요.",
+          "en": "Me? What for? Then somebody call the arboretum. I left a drain half dug."
+        },
+        "refuse_weight_under": {
+          "ko": "너무 작아요. 십이 킬로미터에 자갈길이에요.",
+          "en": "Too small. It's twelve kilometers, and it's gravel."
+        },
+        "refuse_age_over": {
+          "ko": "너무 늙었어요. 제가 안고 다녀야 돼요. 삽도 들어야 되는데.",
+          "en": "Too old. I'd end up carrying the dog, and I've already got the shovel."
+        },
+        "refuse_twice": {
+          "ko": "됐어요. 혼자 돌죠, 뭐.",
+          "en": "No. I'll do it on my own, then."
+        },
+        "foster": {
+          "ko": "그러죠. 사흘이면 숲길 몇 바퀴는 돌아요. 그러고도 아침밥 찾으면 된 거예요.",
+          "en": "Fine. That's the twelve-kilometer loop a few times over. If he still wants breakfast after that, he'll do."
+        }
+      },
+      "news": {
+        "approve": {
+          "ko": "수목원에서 전화해 트럭에 밴 냄새를 어떻게 빼느냐고 물었다. 백무진 씨가 삽을 내리기도 전에 두부가 배수로마다 먼저 들어간단다.",
+          "en": "The arboretum called to ask how you get the smell out of a truck. Cooper goes into every culvert before Owen Gallagher can get the shovel down."
+        },
+        "approve_days": 6,
+        "reject": {
+          "ko": "수목원 직원이 와서 큰 개가 누구누구 있느냐고 물었다. 동료 때문이라고 했다. 백무진 씨는 모르는 일이라고 한다.",
+          "en": "A guy in a forestry-service jacket stopped by asking which big dogs were left. Said it was for a coworker on trail crew, and made me promise not to tell Owen Gallagher."
+        },
+        "reject_days": 4,
+        "report": {
+          "ko": "시립수목원에서 공문이 왔다. 숲길 관리원을 왜 경찰에 넘겼는지, 배수로는 이제 누가 보는지 묻는 내용이었다.",
+          "en": "An official letter came from the City Arboretum. It asked why their trail keeper had been handed over to the police, and who was supposed to do the drains."
+        },
+        "report_days": 3,
+        "other_dogs": {
+          "songpyeon": {
+            "text": {
+              "ko": "수목원에서 엽서가 왔다. 백무진 씨가 순찰을 도는 동안 송편은 첫 쉼터에서 잔다고 한다. 돌아오는 길에 데려가고, 하루 한 번은 실컷 뛰게 해 준단다.",
+              "en": "A postcard came from the arboretum. Dash sleeps at the first rest stop while Owen Gallagher does his round, and he picks her up on the way back. Once a day she gets her run."
+            },
+            "days": 5
+          }
+        }
+      },
+      "meet_greet": {
+        "mood": "warm",
+        "dog_action": {
+          "ko": "두부가 달려와 무진 씨 가슴에 두 앞발을 얹었다. 모자가 떨어졌다.",
+          "en": "Cooper hit Owen at a run, both paws on his chest, and knocked his cap off."
+        },
+        "applicant_reflex": {
+          "ko": "무진 씨가 모자를 주워 썼다. '발바닥 굳을 때까진 자갈길은 안 되겠네.'",
+          "en": "Owen picked up his cap. 'He'll have to stay off the gravel till his pads toughen up.'"
+        },
+        "bonded_hint": {
+          "ko": "두부가 무진 씨 허리에 달린 목줄 끝을 물고 그 자리에 앉았다.",
+          "en": "Cooper took the end of the leash on Owen's belt in his mouth and sat down with it."
+        }
+      },
+      "probe": {
+        "expr": "warm",
+        "question": {
+          "ko": "열한 시간 근무면 긴데, 그동안 두부는 뭘 하나요?",
+          "en": "What about rain and cold mornings? Cooper's used to a dry kennel."
+        },
+        "answer": {
+          "ko": "저랑 걷죠. 긴 날은 십이 킬로미터요. 첫 쉼터에서 물 먹이고, 그다음엔 배수로고요.",
+          "en": "Canvas tarp in the truck bed and a dry wool blanket under the seat. Gale hated wet ears too. I keep a towel on the dash."
+        },
+        "question_dog_gone": {
+          "ko": "두부는 이미 다른 가족과 갔어요. 대신 다른 큰 아이를 데려가시면 근무 중엔 어떻게 지내게 되나요?",
+          "en": "Cooper's gone home with another family. What about rain and cold mornings if you take another big dog on patrol?"
+        },
+        "answer_dog_gone": {
+          "ko": "똑같아요. 긴 날은 십이 킬로미터요. 첫 쉼터에서 물 먹이고, 그다음엔 배수로고요.",
+          "en": "Canvas tarp in the truck bed and a dry wool blanket under the seat. Gale hated wet ears too. I keep a towel on the dash."
+        }
+      },
+      "wall_calls": {
+        "landlord": {
+          "caller": {
+            "ko": "시립수목원장 금동욱",
+            "en": "City Arboretum Director Carl Benson"
+          },
+          "text": {
+            "ko": "신호가 계속 가는데 아무도 받지 않는다.",
+            "en": "It rings and rings. Nobody picks up."
+          },
+          "flag": "warn"
+        },
+        "work": {
+          "caller": {
+            "ko": "시립 수목원 숲길 관리팀",
+            "en": "City Arboretum Trail Crew"
+          },
+          "text": {
+            "ko": "백 관리원이요? 한 시간 나갔다 온다던데요. 배수로 얘기 벌써 하던가요? 할 거예요. 네, 개는 순찰 같이 돌아도 돼요. 바람이도 몇 년을 돌았어요.",
+            "en": "Gallagher? He signed out for an hour. Has he got onto the drains yet? He will. Yes, the dog can go on patrol with him. Gale did it for years."
+          },
+          "flag": ""
+        },
+        "registry": {
+          "caller": {
+            "ko": "시청 동물등록 조회",
+            "en": "City Pet Registry"
+          },
+          "text": {
+            "ko": "백무진. 기록 두 건, 둘 다 바람이요. 진돗개 믹스. 2019년에 등록, 작년 1월에 사망. 민원 없고요.",
+            "en": "Gallagher, Owen. Two entries, both for Gale, a Shepherd mix. Registered 2019, died January of last year. No violations on record."
+          },
+          "flag": "warn"
+        }
+      }
+    },
+    {
+      "id": "kwon_doyun",
+      "name": {
+        "ko": "권도윤",
+        "en": "Devon Russo"
+      },
+      "color": "6f879e",
+      "look": {
+        "hair": "short",
+        "hair_color": "dark_brown",
+        "clothes": "shirt",
+        "clothes_color": "dusty_blue",
+        "item": "earphones",
+        "item_color": "gray",
+        "brows": "blank",
+        "height": "medium"
+      },
+      "hand": {
+        "font": "nanum_pen",
+        "slant": 0.06
+      },
+      "dog": "mandu",
+      "accepts": {
+        "weight_kg": [
+          15,
+          30
+        ],
+        "age_years": [
+          0,
+          5
+        ]
+      },
+      "home": {
+        "hours_away": 11,
+        "area_m2": 22,
+        "kids": false
+      },
+      "fields": {
+        "app.name": {
+          "text": {
+            "ko": "권도윤",
+            "en": "Devon Russo"
+          }
+        },
+        "app.age": {
+          "text": {
+            "ko": "29",
+            "en": "29"
+          },
+          "years": 29
+        },
+        "app.address": {
+          "text": {
+            "ko": "백합로 61, 1712호",
+            "en": "61 North 5th Street, Unit 312"
+          }
+        },
+        "app.phone": {
+          "text": {
+            "ko": "4630-2251",
+            "en": "462-2251"
+          }
+        },
+        "app.housing": {
+          "text": {
+            "ko": "오피스텔",
+            "en": "Studio"
+          }
+        },
+        "app.household": {
+          "text": {
+            "ko": "없음",
+            "en": "None"
+          },
+          "people": 0
+        },
+        "app.pets_ok": {
+          "text": {
+            "ko": "예",
+            "en": "Yes"
+          }
+        },
+        "app.past_pets": {
+          "text": {
+            "ko": "없음",
+            "en": "None"
+          }
+        },
+        "app.wanted_dog": {
+          "text": {
+            "ko": "만두",
+            "en": "Diesel"
+          }
+        },
+        "app.hours_away": {
+          "text": {
+            "ko": "하루 8시간",
+            "en": "8 hours a day"
+          }
+        },
+        "id.name": {
+          "text": {
+            "ko": "권도윤",
+            "en": "Devon Russo"
+          }
+        },
+        "id.birth": {
+          "text": {
+            "ko": "1996년 5월 20일",
+            "en": "May 20, 1996"
+          },
+          "date": [
+            1996,
+            5,
+            20
+          ]
+        },
+        "id.address": {
+          "text": {
+            "ko": "백합로 61, 1712호",
+            "en": "61 North 5th Street, Unit 312"
+          }
+        },
+        "id.issued": {
+          "text": {
+            "ko": "2022년 6월 9일",
+            "en": "Jun 9, 2022"
+          }
+        },
+        "front.tenant": {
+          "text": {
+            "ko": "권도윤",
+            "en": "Devon Russo"
+          }
+        },
+        "front.address": {
+          "text": {
+            "ko": "백합로 61, 1712호",
+            "en": "61 North 5th Street, Unit 312"
+          }
+        },
+        "front.housing": {
+          "text": {
+            "ko": "오피스텔 22㎡",
+            "en": "Studio, 22 m²"
+          }
+        },
+        "front.term": {
+          "text": {
+            "ko": "작년 9월 1일부터 2년",
+            "en": "Sep 1, 2025 - Aug 31, 2027"
+          }
+        },
+        "front.clause7": {
+          "text": {
+            "ko": "임차인은 반려동물을 기를 수 있다.",
+            "en": "The tenant may keep pets."
+          }
+        },
+        "back.special": {
+          "text": {
+            "ko": "없음",
+            "en": "None"
+          }
+        },
+        "back.landlord": {
+          "text": {
+            "ko": "설혜라",
+            "en": "Helen Sutter"
+          }
+        },
+        "back.landlord_phone": {
+          "text": {
+            "ko": "6127-9058",
+            "en": "863-9058"
+          }
+        },
+        "reg.owner": {
+          "text": {
+            "ko": "권도윤",
+            "en": "Devon Russo"
+          }
+        },
+        "reg.birth": {
+          "text": {
+            "ko": "1996년 5월 20일",
+            "en": "May 20, 1996"
+          }
+        },
+        "reg.records": {
+          "records": []
+        },
+        "reg.issued": {
+          "text": {
+            "ko": "2026년 3월 9일",
+            "en": "Mar 9, 2026"
+          }
+        },
+        "job.name": {
+          "text": {
+            "ko": "권도윤",
+            "en": "Devon Russo"
+          }
+        },
+        "job.workplace": {
+          "text": {
+            "ko": "한빛물류 기획팀",
+            "en": "Brightway Logistics, Planning Team"
+          }
+        },
+        "job.hours": {
+          "text": {
+            "ko": "오전 9시~오후 5시",
+            "en": "9 a.m. to 5 p.m."
+          },
+          "start": 9,
+          "end": 17
+        },
+        "job.phone": {
+          "text": {
+            "ko": "6600-2145",
+            "en": "814-2145"
+          }
+        },
+        "job.issued": {
+          "text": {
+            "ko": "2026년 3월 9일",
+            "en": "Mar 9, 2026"
+          }
+        }
+      },
+      "lines": [
+        {
+          "id": "enter",
+          "text": {
+            "ko": "만두 보러 왔어요. 허스키요. 홈페이지 사진 봤는데, 눈이 진짜 그렇게 파래요? 보정한 거예요?",
+            "en": "Hi, I'm here for Diesel, the Husky? I saw the photo on your site. Are his eyes really that blue, or did somebody edit it?"
+          },
+          "dog_gone_text": {
+            "ko": "만두 갔어요? 아, 그 사진 진짜 좋았는데. 눈 파란 애 또 없어요?",
+            "en": "Diesel's gone? Oh, man. That photo, though. Do you have another one with blue eyes?"
+          }
+        },
+        {
+          "id": "follow",
+          "text": {
+            "ko": "아홉 시부터 다섯 시까지 일하고, 길에서 세 시간이요. 버스를 두 번 갈아타는데 두 번째 게 제때를 안 와요.",
+            "en": "Sorry I'm sweaty. Hour and a half each way, two transfers, and the second bus is never on time. At least work's a straight nine to five."
+          },
+          "excerpt": {
+            "ko": "아홉 시부터 다섯 시까지 일하고, 길에서 세 시간이요",
+            "en": "Hour and a half each way"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "commute",
+          "pairs": [
+            [
+              "app.hours_away",
+              "say.follow"
+            ]
+          ],
+          "question": {
+            "ko": "일이 여덟 시간, 길에서 세 시간. 그럼 열한 시간은 집에 아무도 없는 거네요.",
+            "en": "Eight hours at work and three on the road. I make that eleven with nobody home."
+          },
+          "answer": {
+            "ko": "버스 타는 게 일은 아니잖아요. 규칙엔 일하는 시간이라고 돼 있던데요. 사진도 찍어 왔어요.",
+            "en": "Sure, but a bus isn't work. The rule says hours worked. I've got a picture of the sign."
+          }
+        },
+        {
+          "id": "rule",
+          "kind": "check",
+          "pairs": [
+            [
+              "job.hours",
+              "dog.activity"
+            ],
+            [
+              "app.hours_away",
+              "dog.activity"
+            ]
+          ],
+          "question": {
+            "ko": "만두는 활동량이 많아요. 새 규칙 아세요?",
+            "en": "Diesel is a high-energy dog. Do you know the new rule?"
+          },
+          "answer": {
+            "ko": "그래서 증명서 떼 왔죠. 여덟 시간 넘으면 안 되는 거잖아요. 전 딱 여덟 시간이에요.",
+            "en": "Yeah, that's why I got the letter. More than eight is no good. I'm eight."
+          }
+        },
+        {
+          "id": "room",
+          "kind": "check",
+          "pairs": [
+            [
+              "dog.memo",
+              "front.housing"
+            ],
+            [
+              "dog.weight",
+              "front.housing"
+            ],
+            [
+              "dog.activity",
+              "front.housing"
+            ]
+          ],
+          "question": {
+            "ko": "만두는 하루 두 시간을 뛰어야 해요. 집은 22㎡고요.",
+            "en": "Diesel needs two hours of running a day. Your studio's barely bigger than this waiting room."
+          },
+          "answer": {
+            "ko": "주말에 몰아서 뛰면 되죠. 일주일 치를요.",
+            "en": "On weekends. I'll do the whole week's worth at once."
+          }
+        }
+      ],
+      "calls": {
+        "landlord": {
+          "text": {
+            "ko": "17층이요? 설마 허스키는 아니죠? 전에 허스키 있었어요. 하루 종일 울어서 결국 그 집이 나갔어요. 계약서에 뭐라도 넣어야지 하면서 아직 못 넣었네.",
+            "en": "Russo, on the third floor? Please tell me it isn't a Husky. We had a Husky. It howled all day, and in the end that tenant had to go. I keep meaning to put something in the lease."
+          }
+        },
+        "work": {
+          "text": {
+            "ko": "기획팀 권도윤 씨요? 아홉 시부터 다섯 시요. 증명서엔 그렇게 썼어요. 요즘은 다들 밤 아홉 시까지 남는데, 증명서엔 그렇게 썼어요.",
+            "en": "Russo, in Planning? Nine to five. That's what I typed. Lately we're all here till nine at night, but nine to five is what I typed."
+          }
+        }
+      },
+      "exit": {
+        "approve": {
+          "ko": "만두야, 17층이야. 야구장도 보여. 나갈 땐 라디오 틀어 줄게. 누나가 그러면 좀 낫대.",
+          "en": "Third floor, Diesel. You can see the stadium. I'll leave the radio on for you, I asked my sister and she says that helps."
+        },
+        "reject": {
+          "ko": "여덟 시간이라니까요. 여덟 시간 넘는 게 아니고요. 다른 분이 좀 세어 주시면 안 돼요?",
+          "en": "But it's eight hours. It's not over eight. Can somebody else count it?"
+        },
+        "approve_other": {
+          "ko": "얘도 크네요. 잠깐만요, 사진 한 장만요.",
+          "en": "Big one. Nice. Hang on, let me get a picture."
+        },
+        "report": {
+          "ko": "경찰이요? 여덟 시간이라니까요. 증명서도 있잖아요.",
+          "en": "The police? It's eight hours! You've got the letter right there!"
+        },
+        "refuse_weight_under": {
+          "ko": "좀 작은데요? 같이 뛸 애를 찾거든요.",
+          "en": "Kind of small? I wanted one I could run with."
+        },
+        "refuse_age_over": {
+          "ko": "몇 살이라고요? 아, 아직 뛰는 애였으면 좋겠는데.",
+          "en": "How old? Yeah, no, I wanted one that still runs."
+        },
+        "refuse_twice": {
+          "ko": "됐어요. 분양 광고 보면 돼요. 눈 파란 애로.",
+          "en": "Okay, forget it. I'll go through the puppy ads. Blue-eyed ones."
+        }
+      },
+      "news": {
+        "approve": {
+          "ko": "만두가 돌아왔다. 오피스텔 복도에서 낮마다 길게 울었다고 한다. 관리인은 늑대인 줄 알았다고 했다.",
+          "en": "Diesel is back at the shelter. He howled for hours every day, out in the hallway. The building superintendent said he thought it was a wolf."
+        },
+        "approve_returns": true,
+        "approve_days": 6,
+        "reject": {
+          "ko": "권도윤 씨가 메일을 보냈다. 분양 광고에 전화해서 눈이 파란 허스키를 찾았다고 한다. 사진이 잔뜩 붙어 있었다.",
+          "en": "Devon Russo emailed. He called about a breeder's ad and found a blue-eyed Husky. He attached a lot of photos."
+        },
+        "reject_days": 3,
+        "report": {
+          "ko": "권도윤 씨가 보호소 후기 게시판에 글을 올렸다. '규칙 지켰더니 경찰 부름.' 댓글이 많이 달렸다.",
+          "en": "Devon Russo posted on the shelter's review board: 'Followed the rules, got the cops.' There are a lot of comments."
+        },
+        "report_days": 3
+      },
+      "meet_greet": {
+        "mood": "uneasy",
+        "dog_action": {
+          "ko": "만두는 도윤 씨를 지나쳐 창가로 가더니 마당을 내다보며 길게 한 번 울었다.",
+          "en": "Diesel walked past Devon to the window, looked out at the yard, and howled once, for a long time."
+        },
+        "applicant_reflex": {
+          "ko": "도윤 씨는 벌써 휴대폰을 들고 있었다. '만두야. 만두, 여기. 여기 봐. 여기.'",
+          "en": "Devon already had his phone out. 'Diesel. Diesel, over here. Buddy. Over here.'"
+        }
+      },
+      "probe": {
+        "expr": "smile",
+        "question": {
+          "ko": "하루 열한 시간을 나가 계시면, 그동안 만두는 누가 봐 주나요?",
+          "en": "You're out eleven hours a day. Who looks after Diesel?"
+        },
+        "answer": {
+          "ko": "카메라 달고, 자동 급식기 놓고, 창가 자리 줄 거예요. 개는 거의 자잖아요. 진짜 깔끔할 거예요.",
+          "en": "I looked it up. Huskies sleep twelve hours if you run 'em early, so I'm doing 6 a.m. jogs, a treat cam for lunch, and white noise for the hall. The breed forum said it's fine."
+        },
+        "nudge": {
+          "ko": "도윤 씨는 말하면서 휴대폰으로 허스키 강아지 사진을 넘겨 보고 있었다.",
+          "en": "Devon was scrolling through pictures of Husky puppies while he talked."
+        }
+      },
+      "wall_calls": {
+        "landlord": {
+          "caller": {
+            "ko": "백합로 61 집주인",
+            "en": "Landlord Helen Sutter"
+          },
+          "text": {
+            "ko": "17층이요? 설마 허스키는 아니죠? 전에 허스키 있었어요. 하루 종일 울어서 결국 그 집이 나갔어요. 계약서에 뭐라도 넣어야지 하면서 아직 못 넣었네.",
+            "en": "Russo, on the third floor? Please tell me it isn't a Husky. We had a Husky. It howled all day, and in the end that tenant had to go. I keep meaning to put something in the lease."
+          },
+          "flag": "warn"
+        },
+        "work": {
+          "caller": {
+            "ko": "한빛물류 기획팀",
+            "en": "Brightway Logistics, Planning Team"
+          },
+          "text": {
+            "ko": "기획팀 권도윤 씨요? 아홉 시부터 다섯 시요. 증명서엔 그렇게 썼어요. 요즘은 다들 밤 아홉 시까지 남는데, 증명서엔 그렇게 썼어요.",
+            "en": "Russo, in Planning? Nine to five. That's what I typed. Lately we're all here till nine at night, but nine to five is what I typed."
+          },
+          "flag": "warn"
+        },
+        "registry": {
+          "caller": {
+            "ko": "시청 동물등록 조회",
+            "en": "City Pet Registry"
+          },
+          "text": {
+            "ko": "권도윤. 등록 이력 없음. 민원 0건.",
+            "en": "Russo, Devon. Nothing registered, nothing in the log."
+          },
+          "flag": ""
+        }
+      }
+    },
+    {
+      "id": "choi_hangyeol_2",
+      "name": {
+        "ko": "최한결",
+        "en": "Trevor Coyle"
+      },
+      "color": "c9b695",
+      "look": {
+        "hair": "covered",
+        "hair_color": "dark_brown",
+        "clothes": "hoodie",
+        "clothes_color": "oatmeal",
+        "item": "beanie",
+        "item_color": "dusty_blue",
+        "brows": "worried",
+        "height": "medium"
+      },
+      "hand": {
+        "font": "nanum_pen",
+        "slant": 0.08
+      },
+      "dog": "kuki",
+      "comes_if_rejected": "choi_hangyeol",
+      "accepts": {
+        "weight_kg": [
+          0,
+          10
+        ],
+        "age_years": [
+          0,
+          15
+        ]
+      },
+      "home": {
+        "hours_away": 8,
+        "area_m2": 20,
+        "kids": false
+      },
+      "fields": {
+        "app.name": {
+          "text": {
+            "ko": "최한결",
+            "en": "Trevor Coyle"
+          }
+        },
+        "app.age": {
+          "text": {
+            "ko": "24",
+            "en": "24"
+          },
+          "years": 24
+        },
+        "app.address": {
+          "text": {
+            "ko": "오동나무길 14, 301호",
+            "en": "14 Foundry Street, Unit 301"
+          }
+        },
+        "app.phone": {
+          "text": {
+            "ko": "5530-2817",
+            "en": "248-2817"
+          }
+        },
+        "app.housing": {
+          "text": {
+            "ko": "원룸",
+            "en": "Studio"
+          }
+        },
+        "app.household": {
+          "text": {
+            "ko": "없음",
+            "en": "None"
+          },
+          "people": 0
+        },
+        "app.pets_ok": {
+          "text": {
+            "ko": "예",
+            "en": "Yes"
+          }
+        },
+        "app.past_pets": {
+          "text": {
+            "ko": "할머니 댁 백구(같이 컸다)",
+            "en": "Snowball, Grandma's dog in Millbrook County (grew up together)"
+          }
+        },
+        "app.wanted_dog": {
+          "text": {
+            "ko": "쿠키",
+            "en": "Wally"
+          }
+        },
+        "app.hours_away": {
+          "text": {
+            "ko": "하루 8시간(밤에 편의점)",
+            "en": "8 hours a day (nights at Corner Mart)"
+          }
+        },
+        "id.name": {
+          "text": {
+            "ko": "최한결",
+            "en": "Trevor Coyle"
+          }
+        },
+        "id.birth": {
+          "text": {
+            "ko": "2001년 11월 2일",
+            "en": "Nov 2, 2001"
+          },
+          "date": [
+            2001,
+            11,
+            2
+          ]
+        },
+        "id.address": {
+          "text": {
+            "ko": "오동나무길 14, 301호",
+            "en": "14 Foundry Street, Unit 301"
+          }
+        },
+        "id.issued": {
+          "text": {
+            "ko": "2026년 3월 6일",
+            "en": "Mar 6, 2026"
+          }
+        },
+        "front.tenant": {
+          "text": {
+            "ko": "최한결",
+            "en": "Trevor Coyle"
+          }
+        },
+        "front.address": {
+          "text": {
+            "ko": "오동나무길 14, 301호",
+            "en": "14 Foundry Street, Unit 301"
+          }
+        },
+        "front.housing": {
+          "text": {
+            "ko": "원룸 20㎡",
+            "en": "Studio, 20 m²"
+          }
+        },
+        "front.term": {
+          "text": {
+            "ko": "올해 1월 1일부터 1년",
+            "en": "Jan 1, 2026 - Dec 31, 2026"
+          }
+        },
+        "front.clause7": {
+          "text": {
+            "ko": "임차인은 집주인의 허락 없이 반려동물을 기를 수 없다.",
+            "en": "The tenant may not keep pets without the landlord's consent."
+          },
+          "flags": [
+            "pet_ban"
+          ]
+        },
+        "back.special": {
+          "text": {
+            "ko": "10kg 이하 소형견 1마리 허용. 계단 청소는 임차인이 한다.",
+            "en": "1 small dog of 10 kg or under allowed. Tenant cleans the hallway."
+          },
+          "flags": [
+            "pet_allowed"
+          ],
+          "max_weight_kg": 10
+        },
+        "back.landlord": {
+          "text": {
+            "ko": "도복희",
+            "en": "Beatrice Dawson"
+          }
+        },
+        "back.landlord_phone": {
+          "text": {
+            "ko": "4096-3371",
+            "en": "419-3371"
+          }
+        },
+        "reg.owner": {
+          "text": {
+            "ko": "최한결",
+            "en": "Trevor Coyle"
+          }
+        },
+        "reg.birth": {
+          "text": {
+            "ko": "2001년 11월 2일",
+            "en": "Nov 2, 2001"
+          }
+        },
+        "reg.records": {
+          "records": []
+        },
+        "reg.issued": {
+          "text": {
+            "ko": "2026년 3월 9일",
+            "en": "Mar 9, 2026"
+          }
+        },
+        "job.name": {
+          "text": {
+            "ko": "최한결",
+            "en": "Trevor Coyle"
+          }
+        },
+        "job.workplace": {
+          "text": {
+            "ko": "별빛편의점 오동나무점",
+            "en": "Corner Mart, Foundry Street"
+          }
+        },
+        "job.hours": {
+          "text": {
+            "ko": "오후 10시~오전 6시",
+            "en": "10 p.m. to 6 a.m."
+          },
+          "start": 22,
+          "end": 6
+        },
+        "job.phone": {
+          "text": {
+            "ko": "4090-2424",
+            "en": "248-2424"
+          }
+        },
+        "job.issued": {
+          "text": {
+            "ko": "2026년 3월 9일",
+            "en": "Mar 9, 2026"
+          }
+        }
+      },
+      "lines": [
+        {
+          "id": "enter",
+          "text": {
+            "ko": "저 기억하세요? 지난주에 쿠키 신청했던 사람이요. 주소 옮겼어요. 신분증도 새로 나왔어요. 보세요.",
+            "en": "Hi, it's me again. From last week, about Wally? I changed my address. Look, new ID and everything."
+          },
+          "dog_gone_text": {
+            "ko": "저 또 왔어요. 쿠키 때문에요. 없어요? 좋은 데로 갔죠? 그럼 됐어요. 주소는 옮긴 김에 그냥 둘게요. 어차피 거기 사니까.",
+            "en": "Hi, it's me again, about Wally. He's gone? Somewhere good, though? Okay. That's good. I changed my address for him, but it's fine. I do live there."
+          }
+        },
+        {
+          "id": "follow",
+          "text": {
+            "ko": "주소 옮긴 거 엄마한텐 말 안 하려고 했는데요. 엄마가 제일 먼저 알더라고요. 지난주에 올라와서 같이 지내요.",
+            "en": "I wasn't going to tell my mom I'd changed it, but she found out first. She came up last week and is staying with me."
+          },
+          "excerpt": {
+            "ko": "지난주에 올라와서 같이 지내요",
+            "en": "came up last week and is staying with me"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "mother",
+          "pairs": [
+            [
+              "app.household",
+              "say.follow"
+            ]
+          ],
+          "question": {
+            "ko": "어머니랑 같이 지내시면 함께 사는 사람이 있는 거 아니에요?",
+            "en": "If your mother's staying with you, isn't that someone living with you?"
+          },
+          "answer": {
+            "ko": "엄마는 사는 게 아니라 다니러 온 거래요. 금요일부터요. 쿠키 얘기 했더니 엄마가 먼저 가자고 했어요. 지금 밖에 있어요. 안 들어온대요.",
+            "en": "She says she's visiting, that's not living here. Since Friday. I told her about Wally and she's the one who said let's go. She's outside. She won't come in."
+          }
+        },
+        {
+          "id": "stairs",
+          "kind": "check",
+          "pairs": [
+            [
+              "dog.memo",
+              "app.address"
+            ],
+            [
+              "dog.memo",
+              "front.address"
+            ]
+          ],
+          "question": {
+            "ko": "쿠키는 계단을 안아서 올려야 해요. 3층이시죠?",
+            "en": "Someone has to carry Wally up to your unit. You're on the third floor, right?"
+          },
+          "answer": {
+            "ko": "7kg이잖아요. 밤새 나르는 우유 상자가 더 무거워요. 이젠 엄마도 있고요. 엄마도 들어요.",
+            "en": "He's 7 kg. I haul milk crates heavier than that all night. And my mom can carry him too now."
+          }
+        }
+      ],
+      "calls": {
+        "landlord": {
+          "text": {
+            "ko": "301호? 요새 어머니가 와 계셔. 금요일부터. 나한테 반찬을 갖다줬는데 통을 아직 못 돌려줬네. 거기 같이 있어요? 통 씻어 놨다고 좀 전해 줘요.",
+            "en": "301? Oh, his mother's here. Since Friday. She brought me a casserole and I've still got her dish. Is she there with you? Tell her I've washed it."
+          }
+        },
+        "work": {
+          "text": {
+            "ko": "한결이요? 우리 밤 담당이죠. 개 데려와도 돼요. 계산대 밑에 방석도 깔아 놨어요. 오늘 밤에 데려와요? 아무도 말을 안 해 줘서요.",
+            "en": "Trevor, yeah, he's nights. The dog's fine by me, there's a cushion under the counter already. Is it tonight? Nobody's told me if it's tonight."
+          }
+        }
+      },
+      "exit": {
+        "approve": {
+          "ko": "엄마, 된대. 엄마. 전화 끊어 봐, 된대.",
+          "en": "Mom, they said yes. Mom. Put the phone down, they said yes."
+        },
+        "reject": {
+          "ko": "…또요? 이번엔 뭘 옮겨 와야 돼요?",
+          "en": "Again? What do I have to move this time?"
+        },
+        "approve_other": {
+          "ko": "얘도 좋아요. 엄마가 아무 애나 데려오래요. 다 예쁘대요.",
+          "en": "This one's good too. Mom said any dog. She thinks they're all cute."
+        },
+        "report": {
+          "ko": "주소 옮겨 왔는데요? 엄마 밖에 있는데.",
+          "en": "But I changed my address. My mom's right outside."
+        },
+        "refuse_weight_over": {
+          "ko": "그 애는 10kg 넘잖아요. 집주인 할머니가 이번엔 진짜 쫓아내요.",
+          "en": "That's over 10 kg. Beatrice will throw me out for real this time."
+        },
+        "refuse_twice": {
+          "ko": "엄마가 쿠키 어디 있냐고 할 텐데. 오늘은 그냥 갈게요.",
+          "en": "Mom's going to ask me where Wally is. I think I'll just go home."
+        }
+      },
+      "news": {
+        "approve": {
+          "ko": "편의점 점장이 전화했다. 계산대 밑에서 쿠키가 자고 있고, 한결 씨 어머니가 라면을 다시 진열하고 있단다.",
+          "en": "The Corner Mart manager called. There's a dog asleep under the counter, and Trevor's mother is straightening the soup aisle."
+        },
+        "approve_days": 3,
+        "reject": {
+          "ko": "최한결 씨 어머니가 시골로 내려갔다고 한다. 내려가는 버스에서 쿠키 사진을 내내 들여다봤다고 한다.",
+          "en": "Trevor Coyle's mother has gone home to Millbrook. Trevor says she looked at the photo of Wally most of the way on the bus."
+        },
+        "reject_days": 3,
+        "report": {
+          "ko": "최한결 씨 어머니는 아들이 경찰서에서 나올 때까지 밖에서 기다렸다가, 버스를 타고 시골로 내려갔다고 한다.",
+          "en": "Trevor Coyle's mother waited outside the police station until he came out, then took the bus home to Millbrook."
+        },
+        "report_days": 3
+      },
+      "meet_greet": {
+        "mood": "warm",
+        "dog_action": {
+          "ko": "쿠키가 조심조심 걸어와 한결 씨 신발 냄새를 맡았다. 한 짝 맡고, 다른 짝도 맡았다.",
+          "en": "Wally walked over at his own speed and sniffed Trevor's shoes, first one, then the other."
+        },
+        "applicant_reflex": {
+          "ko": "한결 씨가 쿠키 옆에 주저앉아 하품을 했다.",
+          "en": "Trevor sat down on the floor with Wally and yawned."
+        },
+        "bonded_hint": {
+          "ko": "한결 씨는 쿠키 귀 밑을 긁어 주다가 저도 졸 뻔했다.",
+          "en": "Trevor found the spot under Wally's ear and nearly fell asleep scratching it."
+        }
+      },
+      "probe": {
+        "expr": "warm",
+        "question": {
+          "ko": "한결 씨가 근무하는 동안 쿠키는 어디서 지내요?",
+          "en": "Trevor, where will Wally stay while you're at work?"
+        },
+        "answer": {
+          "ko": "저랑 같이 가요. 점장님이 계산대 밑에 방석 깔아 놨어요. 이제 밤 열 시부터 여섯 시라서 껌 사는 손님밖에 없어요.",
+          "en": "He comes with me. My manager put a cushion under the counter. I'm on 10 to 6 now, so it's mostly people buying gum."
+        },
+        "question_dog_gone": {
+          "ko": "쿠키는 이미 입양됐어요. 다른 작은 애를 데려가시면 근무하는 동안 어디에 있게 되나요?",
+          "en": "Wally already found a home. If you take another small dog, where will it be while you're on shift?"
+        },
+        "answer_dog_gone": {
+          "ko": "저랑 같이요. 점장님이 계산대 밑에 방석 깔아 놨어요. 이제 10시부터 6시라서 껌 사는 손님밖에 없어요.",
+          "en": "With me. My manager put a cushion under the counter. I'm on 10 to 6 now, so it's mostly people buying gum."
+        }
+      },
+      "wall_calls": {
+        "landlord": {
+          "caller": {
+            "ko": "오동나무길 14 집주인",
+            "en": "Landlady Beatrice Dawson"
+          },
+          "text": {
+            "ko": "301호? 요새 어머니가 와 계셔. 금요일부터. 나한테 반찬을 갖다줬는데 통을 아직 못 돌려줬네. 거기 같이 있어요? 통 씻어 놨다고 좀 전해 줘요.",
+            "en": "301? Oh, his mother's here. Since Friday. She brought me a casserole and I've still got her dish. Is she there with you? Tell her I've washed it."
+          },
+          "flag": "warn"
+        },
+        "work": {
+          "caller": {
+            "ko": "별빛편의점 오동나무점",
+            "en": "Corner Mart, Foundry Street"
+          },
+          "text": {
+            "ko": "한결이요? 우리 밤 담당이죠. 개 데려와도 돼요. 계산대 밑에 방석도 깔아 놨어요. 오늘 밤에 데려와요? 아무도 말을 안 해 줘서요.",
+            "en": "Trevor, yeah, he's nights. The dog's fine by me, there's a cushion under the counter already. Is it tonight? Nobody's told me if it's tonight."
+          },
+          "flag": ""
+        },
+        "registry": {
+          "caller": {
+            "ko": "시청 동물등록 조회",
+            "en": "City Pet Registry"
+          },
+          "text": {
+            "ko": "최한결. 3월 6일에 주소 변경됐고요. 등록 이력 없음, 민원 0건.",
+            "en": "Coyle, Trevor. Address changed March 6. No pets registered, clear record."
+          },
+          "flag": ""
+        }
+      }
+    }
+  ]
+}
